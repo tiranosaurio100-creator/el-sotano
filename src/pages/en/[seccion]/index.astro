@@ -1,0 +1,11 @@
+---
+import Lista from '../../[seccion]/index.astro';
+import { RUTAS_EN } from '../../../lib/idioma';
+import { IDS_SECCION } from '../../../lib/secciones';
+
+export function getStaticPaths() {
+  return IDS_SECCION.map((seccion) => ({ params: { seccion: RUTAS_EN[seccion] }, props: { seccion } }));
+}
+---
+
+<Lista {...Astro.props} />

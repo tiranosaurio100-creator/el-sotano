@@ -1,0 +1,23 @@
+---
+import { guia, type Ficha } from '../lib/secciones';
+import Estampa from './Estampa.astro';
+
+/** `discreto` quita el recuadro: para datos secundarios, como el logro de un premio. */
+interface Props { fichas: Ficha[]; discreto?: boolean }
+const { t, ruta } = guia(Astro.url);
+const { fichas, discreto = false } = Astro.props;
+---
+
+<ul class:list={['enlaces', { discreto }]}>
+  {fichas.map((f) => (
+    <li><a class="losa" href={ruta(f.collection, f.id)}><Estampa ficha={f} tamano={discreto ? 22 : 28} /><span>{discreto && f.collection === 'logros' && `${t('Logro')}: `}{f.data.nombre}</span></a></li>
+  ))}
+</ul>
+
+<style>
+  .enlaces { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  a { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; padding: 0.35rem 0.75rem; background: var(--losa) var(--brillo); box-shadow: var(--relieve); border: 2px solid var(--junta); color: var(--hueso); text-decoration: none; line-height: 1.25; }
+  a:hover, a:focus-visible { background-color: var(--losa-clara); border-color: var(--acento); }
+  .discreto a { min-height: 2rem; padding: 0.15rem 0; background: none; box-shadow: none; border: 0; color: var(--ceniza); }
+  .discreto a:hover, .discreto a:focus-visible { color: var(--acento); text-decoration: underline; }
+</style>

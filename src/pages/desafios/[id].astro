@@ -1,0 +1,43 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import Bloque from '../../components/Bloque.astro';
+import Enlaces from '../../components/Enlaces.astro';
+import Recompensa from '../../components/Recompensa.astro';
+import { guia, rutasDe, type Ficha } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('desafios');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t, buscar, buscarTodas } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+const jefe = data.jefe && (await buscar(data.jefe));
+const personaje = await buscar(data.personaje);
+const iniciales: Ficha[] = [...(await buscarTodas(data.itemsIniciales)), ...(await buscarTodas(data.trinketsIniciales))];
+const requisitos = await buscarTodas(data.requisitos);
+---
+
+<Detalle {ficha} {anterior} {siguiente}>
+  <Bloque titulo={t('Objetivo')}>
+    <p>{data.objetivo}</p>
+    {jefe && <Enlaces fichas={[jefe]} />}
+  </Bloque>
+  <Bloque titulo={t('Personaje')}><Enlaces fichas={[personaje]} /></Bloque>
+  <Bloque titulo={t('Con qué empieza')}>
+    {iniciales.length > 0 && <Enlaces fichas={iniciales} />}
+    {data.otrosIniciales.length > 0 && <ul>{data.otrosIniciales.map((o) => <li>{o}</li>)}</ul>}
+    {iniciales.length + data.otrosIniciales.length === 0 && <p>{t('Sin nada especial.')}</p>}
+  </Bloque>
+  <Bloque titulo={t('Reglas')}>
+    {data.reglas.length > 0 ? <ul>{data.reglas.map((r) => <li>{r}</li>)}</ul> : <p>{t('Las de una partida normal.')}</p>}
+  </Bloque>
+  <Bloque titulo={t('Cómo se desbloquea')}>
+    <p>{data.comoSeDesbloquea}</p>
+    {requisitos.length > 0 && (
+      <><p class="tenue">{t('Logros necesarios:')}</p><Enlaces fichas={requisitos} /></>
+    )}
+  </Bloque>
+  <Bloque titulo={t('Qué desbloquea al superarlo')}>
+    {data.logro ? <Recompensa logro={data.logro} /> : <p>{t('No desbloquea nada.')}</p>}
+  </Bloque>
+</Detalle>

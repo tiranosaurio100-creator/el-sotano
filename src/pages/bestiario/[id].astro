@@ -1,0 +1,86 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import Bloque from '../../components/Bloque.astro';
+import Enlaces from '../../components/Enlaces.astro';
+import Recompensa from '../../components/Recompensa.astro';
+import { guia, rutasDe, type Ficha } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('bestiario');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t, ruta, buscar, buscarTodas, fichasDe } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+const esJefe = data.tipo !== 'enemigo';
+const requisito = data.logroAparece && await buscar(data.logroAparece);
+const botin: Ficha[] = [...(await buscarTodas(data.itemsQueDa)), ...(await buscarTodas(data.trinketsQueDa))];
+
+// La tabla sale de los desbloqueos de cada personaje, así no hay datos repetidos.
+const porPersonaje = data.principal
+  ? await Promise.all(
+      (await fichasDe('personajes')).map(async (personaje) => ({
+        personaje,
+        desbloqueos: await Promise.all(
+          personaje.data.desbloqueos
+            .filter((d) => d.jefes.some((j) => j.id === ficha.id))
+            .map(async (d) => ({ ...d, otrosJefes: await buscarTodas(d.jefes.filter((j) => j.id !== ficha.id)) })),
+        ),
+      })),
+    )
+  : [];
+const datos = [
+  ...(data.nombreEs ? [{ nombre: t('En español'), valor: data.nombreEs }] : []),
+  { nombre: t('Tipo'), valor: t(data.principal ? 'Boss principal' : { jefe: 'Boss', miniboss: 'Miniboss', enemigo: 'Enemigo' }[data.tipo]) },
+];
+---
+
+<Detalle {ficha} {anterior} {siguiente} {datos} estadisticas={data.estadisticas}>
+  <Bloque titulo={t('Dónde aparece')}>
+    <ul>{data.apareceEn.map((lugar) => <li>{lugar}</li>)}</ul>
+    {requisito && <><p class="tenue">{t('Solo aparece después de conseguir este logro:')}</p><Enlaces fichas={[requisito]} /></>}
+  </Bloque>
+  {esJefe && (
+      <Bloque titulo={t('Qué puede dar')}>
+        {botin.length > 0 ? <Enlaces fichas={botin} /> : <p>{t('Ningún item propio.')}</p>}
+        {data.tipo === 'jefe' && !data.principal && <p class="tenue" set:html={t('Los bosses de final de piso dejan además un item del <a href="{url}">grupo «Sala del boss»</a>.', { url: `${ruta('items')}?sala=boss` })} />}
+      </Bloque>
+  )}
+  {(esJefe || data.logros.length > 0) && (
+      <Bloque titulo={t('Qué desbloquea al derrotarlo')}>
+        {data.logros.length > 0
+          ? data.logros.map(({ logro, veces, condicion }) => (
+              <div class="desbloqueo">
+                {veces > 1 && <p class="tenue">{t('Al derrotarlo {n} veces', { n: veces })}</p>}
+                {condicion && <p class="tenue">{condicion}</p>}
+                <Recompensa {logro} />
+              </div>
+            ))
+          : <p>{t(data.principal ? 'Solo lo que consigue cada personaje.' : 'No desbloquea nada.')}</p>}
+      </Bloque>
+  )}
+  {data.principal && (
+    <Bloque titulo={t('Qué desbloquea con cada personaje')}>
+      <table>
+        <thead><tr><th scope="col">{t('Personaje')}</th><th scope="col">{t('Desbloquea')}</th></tr></thead>
+        <tbody>
+          {porPersonaje.map(({ personaje, desbloqueos }) => (
+            <tr>
+              <th scope="row"><Enlaces fichas={[personaje]} /></th>
+              <td>
+                {desbloqueos.length === 0 && <span class="tenue">{t('Nada')}</span>}
+                {desbloqueos.map((d) => (
+                  <div class="desbloqueo">
+                    {d.otrosJefes.length > 0 && <p class="tenue">{t('Junto con {otros}', { otros: d.otrosJefes.map((j) => j.data.nombre).join(', ') })}</p>}
+                    {d.condicion && <p class="tenue">{d.condicion === 'Boss Rush' ? t('Junto con {otros}', { otros: d.condicion }) : d.condicion}</p>}
+                    {d.modo === 'dificil' && <p class="tenue">{t('En modo difícil')}</p>}
+                    <Recompensa logro={d.logro} />
+                  </div>
+                ))}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </Bloque>
+  )}
+</Detalle>

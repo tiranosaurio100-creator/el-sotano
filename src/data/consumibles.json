@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "pildoras",
+    "nombre": "Píldoras",
+    "numero": 0,
+    "anadidoEn": "rebirth",
+    "tipo": "pildora",
+    "resumen": "Sus colores cambian en cada partida, así que no sabes qué hace cada una hasta probarla.",
+    "pildoras": [
+      {
+        "numero": 0,
+        "nombre": "Bad Gas",
+        "nombreEs": "Gases",
+        "clase": "buena",
+        "efecto": "Isaac se tira un pedo que hace 5 de daño y envenena a los enemigos cercanos.",
+        "gigante": "Afecta a todos los enemigos de la sala."
+      },
+      {
+        "numero": 1,
+        "nombre": "Bad Trip",
+        "nombreEs": "Mal viaje",
+        "clase": "mala",
+        "efecto": "Isaac pierde 1 corazón. Si le queda 1 o menos, cura toda la vida.",
+        "gigante": "Pierde 2 corazones. Si eso fuera a matarlo, cura toda la vida."
+      },
+      {
+        "numero": 2,
+        "nombre": "Balls of Steel",
+        "nombreEs": "Bolas de acero",
+        "clase": "buena",
+        "efecto": "Da 2 corazones de alma.",
+        "gigante": "Da 4 corazones de alma."
+      },
+      {
+        "numero": 3,
+        "nombre": "Bombs are Key",
+        "nombreEs": "Bombas son Llaves",
+        "clase": "neutra",
+        "efecto": "Intercambia el número de bombas y de llaves.",
+        "gigante": "Además, aumenta las dos cantidades un 50 %."
+      },
+      {
+        "numero": 4,
+        "nombre": "Explosive Diarrhea",
+        "nombreEs": "Diarrea explosiva",
+        "clase": "neutra",
+        "efecto": "Isaac suelta 1 bomba encendida por segundo durante 5 segundos.",
+        "gigante": "Suelta bombas Mr. Mega que persiguen a los enemigos."
+      },
+      {
+        "numero": 5,
+        "nombre": "Full Health",
+        "nombreEs": "Salud completa",
+        "clase": "buena",
+        "efecto": "Cura todos los corazones rojos.",
+        "gigante": "Además da 3 corazones de alma."
+      },
+      {
+        "numero": 6,
+        "nombre": "Health Down",
+        "nombreEs": "- Vida",
+        "clase": "mala",
+        "efecto": "Quita 1 contenedor de corazón. Si tienes 1 o menos, da 1.",
+        "gigante": "Quita 2 contenedores. Si tienes 2 o menos, los da."
+      },
+      {
+        "numero": 7,
+        "nombre": "Health Up",
+        "nombreEs": "+ Vida",
+        "clase": "buena",
+        "efecto": "Da 1 contenedor de corazón.",
+        "gigante": "Da 2 contenedores de corazón."
+      },
+      {
+        "numero": 8,
+        "nombre": "I Found Pills",
+        "nombreEs": "Encontré Píldoras",
+        "clase": "neutra",
+        "efecto": "Solo cambia la cara de Isaac."
+      },
+      {
+        "numero": 9,
+        "nombre": "Puberty",
+        "nombreEs": "Pubertad",
+        "clase": "neutra",
+        "efecto": "Solo cambia el aspecto de Isaac. Al tomar 3 se consigue la transformación Adult."
+      },
+      {
+        "numero": 10,
+        "nombre": "Pretty Fly",
+        "nombreEs": "Linda Mosca",
+        "clase": "buena",
+        "efecto": "Da una mosca que gira alrededor de Isaac y bloquea disparos.",
+        "gigante": "Da una mosca grande (Big Fan)."
+      },
+      {
+        "numero": 11,
+        "nombre": "Range Down",
+        "nombreEs": "- Alcance",
+        "clase": "mala",
+        "efecto": "Alcance -1.",
+        "gigante": "Alcance -2."
+      },
+      {
+        "numero": 12,
+        "nombre": "Range Up",
+        "nombreEs": "+ Alcance",
+        "clase": "buena",
+        "efecto": "Alcance +1,25.",
+        "gigante": "Alcance +2,5."
+      },
+      {
+        "numero": 13,
+        "nombre": "Speed Down",
+        "nombreEs": "- Velocidad",
+        "clase": "mala",
+        "efecto": "Velocidad -0,12.",
+        "gigante": "Velocidad -0,24."
+      },
+      {
+        "numero": 14,
+        "nombre": "Speed Up",
+        "nombreEs": "+ Velocidad",
+        "clase": "buena",
+        "efecto": "Velocidad +0,15.",
+        "gigante": "Velocidad +0,3."
+      },
+      {
+        "numero": 15,
+        "nombre": "Tears Down",
+        "nombreEs": "- Lágrimas",
+        "clase": "mala",
+        "efecto": "Lágrimas -0,28.",
+        "gigante": "Lágrimas -0,56."
+      },
+      {
+        "numero": 16,
+        "nombre": "Tears Up",
+        "nombreEs": "+ Lágrimas",
+        "clase": "buena",
+        "efecto": "Lágrimas +0,35.",
+        "gigante": "Lágrimas +0,7."
+      },
+      {
+        "numero": 17,
+        "nombre": "Luck Down",
+        "nombreEs": "- Suerte",
+        "clase": "mala",
+        "efecto": "Suerte -1.",
+        "gigante": "Suerte -2."
+      },
+      {
+        "numero": 18,
+        "nombre": "Luck Up",
+        "nombreEs": "+ Suerte",
+        "clase": "buena",
+        "efecto": "Suerte +1.",
+        "gigante": "Suerte +2."
+      },
+      {
+        "numero": 19,
+        "nombre": "Telepills",
+        "nombreEs": "Telepíldoras",
+        "clase": "neutra",
+        "efecto": "Teletransporta a Isaac a una sala al azar.",
+        "gigante": "Lo lleva a una sala especial al azar."
+      },
+      {
+        "numero": 20,
+        "nombre": "48 Hour Energy!",
+        "nombreEs": "¡48 Horas de Energía!",
+        "clase": "buena",
+        "efecto": "Carga por completo tu item activo y crea 1 o 2 baterías.",
+        "gigante": "Crea 3 o 4 baterías."
+      },
+      {
+        "numero": 21,
+        "nombre": "Hematemesis",
+        "clase": "neutra",
+        "efecto": "Deja a Isaac con 1 solo corazón rojo y crea de 1 a 4 corazones rojos.",
+        "gigante": "Crea de 4 a 7 corazones rojos."
+      },
+      {
+        "numero": 22,
+        "nombre": "Paralysis",
+        "nombreEs": "Parálisis",
+        "clase": "mala",
+        "efecto": "Isaac no puede moverse durante 2 segundos.",
+        "gigante": "Dura 4 segundos."
+      },
+      {
+        "numero": 23,
+        "nombre": "I can see forever!",
+        "nombreEs": "¡Puedo ver por siempre!",
+        "clase": "buena",
+        "efecto": "Abre las entradas a las salas secretas del piso.",
+        "gigante": "Además, muestra el mapa entero."
+      },
+      {
+        "numero": 24,
+        "nombre": "Pheromones",
+        "nombreEs": "Feromonas",
+        "clase": "buena",
+        "efecto": "Hechiza a todos los enemigos de la sala.",
+        "gigante": "Los hechiza para siempre."
+      },
+      {
+        "numero": 25,
+        "nombre": "Amnesia",
+        "clase": "mala",
+        "efecto": "Oculta el mapa durante el piso actual, como la maldición del perdido.",
+        "gigante": "Además, olvidas qué hace cada píldora."
+      },
+      {
+        "numero": 26,
+        "nombre": "Lemon Party",
+        "nombreEs": "Fiesta de Limonada",
+        "clase": "buena",
+        "efecto": "Crea un charco grande que daña a los enemigos.",
+        "gigante": "El charco es gigante."
+      },
+      {
+        "numero": 27,
+        "nombre": "R U A Wizard?",
+        "nombreEs": "¿Eres 1 Mago?",
+        "clase": "mala",
+        "efecto": "Isaac dispara en diagonal durante 30 segundos.",
+        "gigante": "Dura 60 segundos."
+      },
+      {
+        "numero": 28,
+        "nombre": "Percs!",
+        "nombreEs": "¡Percs!",
+        "clase": "buena",
+        "efecto": "Durante la sala actual, cada golpe quita como máximo medio corazón.",
+        "gigante": "Además, cura toda la vida.",
+        "logro": "2-new-pills"
+      },
+      {
+        "numero": 29,
+        "nombre": "Addicted!",
+        "nombreEs": "¡Adicto!",
+        "clase": "mala",
+        "efecto": "Durante la sala actual, cada golpe quita 1 corazón entero.",
+        "gigante": "Además, añade 1 corazón roto, que reduce la vida máxima.",
+        "logro": "2-new-pills"
+      },
+      {
+        "numero": 30,
+        "nombre": "Re-Lax",
+        "clase": "neutra",
+        "efecto": "Isaac deja varias cacas al andar.",
+        "gigante": "Deja muchas más.",
+        "logro": "2-new-pills-228"
+      },
+      {
+        "numero": 31,
+        "nombre": "???",
+        "clase": "mala",
+        "efecto": "Da la maldición del laberinto confuso (Curse of the Maze) durante el piso actual.",
+        "gigante": "Además, añade otra maldición.",
+        "logro": "2-new-pills-228"
+      },
+      {
+        "numero": 32,
+        "nombre": "One makes you larger",
+        "nombreEs": "Una te hace grande",
+        "clase": "neutra",
+        "efecto": "Isaac se hace más grande. Cuenta para la transformación Stompy.",
+        "gigante": "Se hace mucho más grande."
+      },
+      {
+        "numero": 33,
+        "nombre": "One makes you small",
+        "nombreEs": "Una te hace pequeño",
+        "clase": "neutra",
+        "efecto": "Isaac se hace más pequeño.",
+        "gigante": "Se hace mucho más pequeño."
+      },
+      {
+        "numero": 34,
+        "nombre": "Infested!",
+        "nombreEs": "¡Infestado!",
+        "clase": "buena",
+        "efecto": "Destruye las cacas de la sala y crea una araña azul por cada una.",
+        "gigante": "Crea 2 arañas por cada una."
+      },
+      {
+        "numero": 35,
+        "nombre": "Infested?",
+        "nombreEs": "¿Infestado?",
+        "clase": "buena",
+        "efecto": "Crea una araña azul por cada enemigo de la sala, o de 1 a 3 si no hay ninguno.",
+        "gigante": "Crea 2 por cada enemigo, o de 2 a 6 si no hay ninguno."
+      },
+      {
+        "numero": 36,
+        "nombre": "Power Pill!",
+        "nombreEs": "¡Píldora de PODER!",
+        "clase": "buena",
+        "efecto": "Durante 6,5 segundos Isaac es invencible, asusta a los enemigos y los daña al contacto, pero no puede disparar. Cada 2 enemigos que mata curan medio corazón.",
+        "gigante": "Además, durante la sala actual crece y tiene daño +7 y alcance +3."
+      },
+      {
+        "numero": 37,
+        "nombre": "Retro Vision",
+        "nombreEs": "Visión retro",
+        "clase": "mala",
+        "efecto": "La pantalla se ve pixelada 3 veces durante 30 segundos.",
+        "gigante": "Se ve pixelada durante 90 segundos seguidos."
+      },
+      {
+        "numero": 38,
+        "nombre": "Friends Till The End!",
+        "nombreEs": "¡Amigos hasta el fin!",
+        "clase": "buena",
+        "efecto": "Crea 3 moscas azules.",
+        "gigante": "Crea 12 moscas azules."
+      },
+      {
+        "numero": 39,
+        "nombre": "X-Lax",
+        "clase": "mala",
+        "efecto": "Crea un charco resbaladizo.",
+        "gigante": "El charco dura mucho más."
+      },
+      {
+        "numero": 40,
+        "nombre": "Something's wrong...",
+        "nombreEs": "Algo va mal...",
+        "clase": "buena",
+        "efecto": "Crea un charco negro que ralentiza a los enemigos.",
+        "gigante": "El charco dura mucho más."
+      },
+      {
+        "numero": 41,
+        "nombre": "I'm Drowsy...",
+        "nombreEs": "Tengo sueño...",
+        "clase": "neutra",
+        "efecto": "Todo va más lento durante la sala actual.",
+        "gigante": "Dura todo el piso."
+      },
+      {
+        "numero": 42,
+        "nombre": "I'm Excited!!!",
+        "nombreEs": "¡¡¡Estoy Agitado!!!",
+        "clase": "neutra",
+        "efecto": "Todo va más rápido durante la sala actual, y se repite 3 veces más.",
+        "gigante": "Dura todo el piso."
+      },
+      {
+        "numero": 43,
+        "nombre": "Gulp!",
+        "nombreEs": "¡Gulp!",
+        "clase": "buena",
+        "efecto": "Isaac se traga el trinket que lleva y conserva su efecto para siempre.",
+        "gigante": "Conserva el efecto de su versión dorada.",
+        "logro": "once-more-with-feeling"
+      },
+      {
+        "numero": 44,
+        "nombre": "Horf!",
+        "nombreEs": "¡Puaj!",
+        "clase": "neutra",
+        "efecto": "Isaac dispara un proyectil explosivo y venenoso que hace mucho daño.",
+        "gigante": "Dispara 6, todavía más fuertes.",
+        "logro": "dedication"
+      },
+      {
+        "numero": 45,
+        "nombre": "Feels like I'm walking on sunshine!",
+        "nombreEs": "¡Siento que camino sobre el sol!",
+        "clase": "buena",
+        "efecto": "Isaac es invencible durante 6 segundos, pero no puede disparar.",
+        "gigante": "Dura 6,5 segundos. Además asusta y daña al contacto, y cada 2 enemigos que mata curan medio corazón.",
+        "logro": "sin-collector"
+      },
+      {
+        "numero": 46,
+        "nombre": "Vurp!",
+        "nombreEs": "¡Vurp!",
+        "clase": "buena",
+        "efecto": "Da una copia de la última píldora que tomaste.",
+        "gigante": "La copia es gigante.",
+        "logro": "u-broke-it"
+      },
+      {
+        "numero": 47,
+        "nombre": "Shot Speed Down",
+        "nombreEs": "- Velocidad de lágrimas",
+        "clase": "mala",
+        "efecto": "Velocidad de disparo -0,15.",
+        "gigante": "Velocidad de disparo -0,3."
+      },
+      {
+        "numero": 48,
+        "nombre": "Shot Speed Up",
+        "nombreEs": "+ Velocidad de lágrimas",
+        "clase": "buena",
+        "efecto": "Velocidad de disparo +0,15.",
+        "gigante": "Velocidad de disparo +0,3."
+      },
+      {
+        "numero": 49,
+        "nombre": "Experimental Pill",
+        "nombreEs": "Píldora experimental",
+        "clase": "neutra",
+        "efecto": "Sube una estadística al azar y baja otra."
+      }
+    ],
+    "variantes": [
+      {
+        "nombre": "Píldora dorada (Gold Pill)",
+        "texto": "Da un efecto al azar cada vez que la usas. Se puede usar varias veces, hasta que desaparece.",
+        "logro": "gold-pill"
+      },
+      {
+        "nombre": "Píldora gigante (Horse Pill)",
+        "texto": "Versión más grande y rara de cualquier píldora, con el efecto más fuerte.",
+        "logro": "horse-pill"
+      }
+    ],
+    "efectos": [
+      "Al tomarla ocurre uno de los efectos de la lista de abajo.",
+      "Cada color tiene siempre el mismo efecto durante toda la partida. Cuando lo descubres, el juego muestra su nombre."
+    ],
+    "sinergias": [
+      {
+        "tipo": "items",
+        "ficha": "lucky-foot",
+        "texto": "Convierte las píldoras malas en buenas. No afecta a las neutras ni te dice cuál es cada una."
+      },
+      {
+        "tipo": "items",
+        "ficha": "phd",
+        "texto": "Convierte las malas en buenas y las identifica antes de tomarlas. Con Experimental Pill solo sube una estadística."
+      },
+      {
+        "tipo": "items",
+        "ficha": "virgo",
+        "texto": "Convierte las malas en buenas: por ejemplo, Bad Trip pasa a ser Balls of Steel, y Amnesia, I can see forever!"
+      },
+      {
+        "tipo": "items",
+        "ficha": "false-phd",
+        "texto": "Identifica las píldoras, pero convierte casi todas las buenas en malas. A cambio, las que bajan estadísticas o vida dan daño +0,6 (+1,2 si son gigantes), y muchas otras malas crean 1 corazón negro."
+      },
+      {
+        "tipo": "items",
+        "ficha": "placebo",
+        "texto": "Usa el efecto de la píldora que llevas sin gastarla. Con 48 Hour Energy! puedes conseguir baterías sin fin."
+      },
+      {
+        "tipo": "items",
+        "ficha": "moms-bottle-of-pills",
+        "texto": "Da una píldora al azar cada vez que lo usas."
+      },
+      {
+        "tipo": "items",
+        "ficha": "little-baggy",
+        "texto": "Permite llevar 2 píldoras y convierte en píldoras las cartas y runas que aparezcan."
+      },
+      {
+        "tipo": "items",
+        "ficha": "starter-deck",
+        "texto": "Hace lo contrario que Little Baggy: las píldoras que aparezcan serán cartas."
+      },
+      {
+        "tipo": "items",
+        "ficha": "polydactyly",
+        "texto": "Permite llevar 2 píldoras, cartas o runas a la vez."
+      },
+      {
+        "tipo": "items",
+        "ficha": "acid-baby",
+        "texto": "Suelta píldoras cada pocas salas. Al tomar cualquiera, daña y envenena a todos los enemigos."
+      },
+      {
+        "tipo": "items",
+        "ficha": "lil-spewer",
+        "texto": "Cambia de ataque cada vez que tomas una píldora."
+      },
+      {
+        "tipo": "items",
+        "ficha": "echo-chamber",
+        "texto": "Al tomar una píldora, repite también las 3 últimas cartas, píldoras o runas que usaste."
+      },
+      {
+        "tipo": "items",
+        "ficha": "rock-bottom",
+        "texto": "Tus estadísticas no pueden bajar, así que las píldoras que las bajan no hacen nada."
+      },
+      {
+        "tipo": "items",
+        "ficha": "black-candle",
+        "texto": "Anula la maldición que da Amnesia."
+      },
+      {
+        "tipo": "items",
+        "ficha": "midas-touch",
+        "texto": "Con Re-Lax es muy probable que las cacas sean doradas."
+      },
+      {
+        "tipo": "trinkets",
+        "ficha": "safety-cap",
+        "texto": "Aumenta la probabilidad de encontrar píldoras."
+      },
+      {
+        "tipo": "trinkets",
+        "ficha": "endless-nameless",
+        "texto": "Al tomar una píldora hay un 25 % de probabilidad de que aparezca una copia."
+      },
+      {
+        "tipo": "trinkets",
+        "ficha": "safety-scissors",
+        "texto": "Con Explosive Diarrhea, las bombas se desactivan y puedes recogerlas."
+      },
+      {
+        "tipo": "consumibles",
+        "ficha": "temperance-invertida",
+        "texto": "Isaac toma 5 píldoras al azar seguidas."
+      },
+      {
+        "tipo": "consumibles",
+        "ficha": "wild-card",
+        "texto": "Repite la última píldora si es lo último que has usado."
+      }
+    ],
+    "imagen": "/img/consumibles/pildoras.png"
+  },
+  {
+    "id": "the-fool",
+    "nombre": "0 - The Fool",
+    "nombreEs": "0 - El Bufón",
+    "numero": 1,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Donde inicia el viaje",
+    "resumenEn": "Where journey begins",
+    "efectos": [
+      "Teletransporta a Isaac a la primera sala del piso.",
+      "También sirve para salir de un combate, como el del pie de Mom."
+    ],
+    "imagen": "/img/consumibles/the-fool.png"
+  },
+  {
+    "id": "the-magician",
+    "nombre": "I - The Magician",
+    "nombreEs": "I - El Mago",
+    "numero": 2,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Nunca pierdas tu objetivo",
+    "resumenEn": "May you never miss your goal",
+    "efectos": [
+      "Durante la sala actual, las lágrimas persiguen a los enemigos y tienen alcance +3."
+    ],
+    "imagen": "/img/consumibles/the-magician.png"
+  },
+  {
+    "id": "the-high-priestess",
+    "nombre": "II - The High Priestess",
+    "nombreEs": "II - La Gran Sacerdotisa",
+    "numero": 3,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Mamá te observa",
+    "resumenEn": "Mother is watching you",
+    "efectos": [
+      "El pie de Mom pisa a un enemigo al azar y le hace 300 de daño.",
+      "Si no hay enemigos, pisa donde está Isaac y puede herirlo."
+    ],
+    "imagen": "/img/consumibles/the-high-priestess.png"
+  },
+  {
+    "id": "the-empress",
+    "nombre": "III - The Empress",
+    "nombreEs": "III - La Emperatriz",
+    "numero": 4,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que tu ira traiga poder",
+    "resumenEn": "May your rage bring power",
+    "efectos": [
+      "Daño +1,5 y velocidad +0,3 durante la sala actual."
+    ],
+    "imagen": "/img/consumibles/the-empress.png"
+  },
+  {
+    "id": "the-emperor",
+    "nombre": "IV - The Emperor",
+    "nombreEs": "IV - El Emperador",
+    "numero": 5,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "¡Desafíame!",
+    "resumenEn": "Challenge me!",
+    "efectos": [
+      "Teletransporta a Isaac a la sala del boss."
+    ],
+    "imagen": "/img/consumibles/the-emperor.png"
+  },
+  {
+    "id": "the-hierophant",
+    "nombre": "V - The Hierophant",
+    "nombreEs": "V - El Sumo Sacerdote",
+    "numero": 6,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Dos plegarias por el perdido",
+    "resumenEn": "Two prayers for the lost",
+    "efectos": [
+      "Crea 2 corazones de alma."
+    ],
+    "imagen": "/img/consumibles/the-hierophant.png"
+  },
+  {
+    "id": "the-lovers",
+    "nombre": "VI - The Lovers",
+    "nombreEs": "VI - Los Enamorados",
+    "numero": 7,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que prosperes y tengas salud",
+    "resumenEn": "May you prosper and be in good health",
+    "efectos": [
+      "Crea 2 corazones rojos."
+    ],
+    "imagen": "/img/consumibles/the-lovers.png"
+  },
+  {
+    "id": "the-chariot",
+    "nombre": "VII - The Chariot",
+    "nombreEs": "VII - El Carruaje",
+    "numero": 8,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que nada te detenga",
+    "resumenEn": "May nothing stand before you",
+    "efectos": [
+      "Durante 6 segundos, Isaac es invencible, corre más y hace 40 de daño por segundo al contacto."
+    ],
+    "imagen": "/img/consumibles/the-chariot.png"
+  },
+  {
+    "id": "justice",
+    "nombre": "VIII - Justice",
+    "nombreEs": "VIII - Justicia",
+    "numero": 9,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que tu futuro sea equilibrado",
+    "resumenEn": "May your future become balanced",
+    "efectos": [
+      "Crea 1 corazón, 1 llave, 1 bomba y 1 moneda."
+    ],
+    "imagen": "/img/consumibles/justice.png"
+  },
+  {
+    "id": "the-hermit",
+    "nombre": "IX - The Hermit",
+    "nombreEs": "IX - El Ermitaño",
+    "numero": 10,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Observa lo que la vida te ofrece",
+    "resumenEn": "May you see what life has to offer",
+    "efectos": [
+      "Teletransporta a Isaac a la tienda.",
+      "Si el piso no tiene tienda, lo lleva a una sala al azar."
+    ],
+    "imagen": "/img/consumibles/the-hermit.png"
+  },
+  {
+    "id": "wheel-of-fortune",
+    "nombre": "X - Wheel of Fortune",
+    "nombreEs": "X - La Rueda de la Fortuna",
+    "numero": 11,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Gira la rueda del destino",
+    "resumenEn": "Spin the wheel of destiny",
+    "efectos": [
+      "Crea una máquina de apuestas: tragaperras (74 %), adivina (25 %) o máquina de gancho (1 %)."
+    ],
+    "imagen": "/img/consumibles/wheel-of-fortune.png"
+  },
+  {
+    "id": "strength",
+    "nombre": "XI - Strength",
+    "nombreEs": "XI - Fuerza",
+    "numero": 12,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que tu poder traiga ira",
+    "resumenEn": "May your power bring rage",
+    "efectos": [
+      "Durante la sala actual da 1 contenedor de corazón, daño +0,3 y velocidad +0,3, y alcance +2,5.",
+      "También multiplica el daño por 1,5."
+    ],
+    "imagen": "/img/consumibles/strength.png"
+  },
+  {
+    "id": "the-hanged-man",
+    "nombre": "XII - The Hanged Man",
+    "nombreEs": "XII - El Colgado",
+    "numero": 13,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que encuentres la iluminación",
+    "resumenEn": "May you find enlightenment",
+    "efectos": [
+      "Isaac puede volar durante la sala actual."
+    ],
+    "imagen": "/img/consumibles/the-hanged-man.png"
+  },
+  {
+    "id": "death",
+    "nombre": "XIII - Death",
+    "nombreEs": "XIII - Muerte",
+    "numero": 14,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Deshazte de los que se te oponen",
+    "resumenEn": "Lay waste to all that oppose you",
+    "efectos": [
+      "Hace 40 de daño a todos los enemigos de la sala."
+    ],
+    "imagen": "/img/consumibles/death.png"
+  },
+  {
+    "id": "temperance",
+    "nombre": "XIV - Temperance",
+    "nombreEs": "XIV - Templanza",
+    "numero": 15,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que seas puro de corazón",
+    "resumenEn": "May you be pure in heart",
+    "efectos": [
+      "Crea una máquina de donación de sangre."
+    ],
+    "imagen": "/img/consumibles/temperance.png"
+  },
+  {
+    "id": "the-devil",
+    "nombre": "XV - The Devil",
+    "nombreEs": "XV - El Diablo",
+    "numero": 16,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Disfruta el poder de la oscuridad",
+    "resumenEn": "Revel in the power of darkness",
+    "efectos": [
+      "Daño +2 durante la sala actual."
+    ],
+    "imagen": "/img/consumibles/the-devil.png"
+  },
+  {
+    "id": "the-tower",
+    "nombre": "XVI - The Tower",
+    "nombreEs": "XVI - La Torre",
+    "numero": 17,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Destrucción trae creación",
+    "resumenEn": "Destruction brings creation",
+    "efectos": [
+      "Crea 6 bombas trampa por la sala.",
+      "También pueden herir a Isaac."
+    ],
+    "imagen": "/img/consumibles/the-tower.png"
+  },
+  {
+    "id": "the-stars",
+    "nombre": "XVII - The Stars",
+    "nombreEs": "XVII - Las Estrellas",
+    "numero": 18,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que encuentres lo que deseas",
+    "resumenEn": "May you find what you desire",
+    "efectos": [
+      "Teletransporta a Isaac a la sala del tesoro.",
+      "Si el piso tiene un planetario, lo lleva allí."
+    ],
+    "imagen": "/img/consumibles/the-stars.png"
+  },
+  {
+    "id": "the-moon",
+    "nombre": "XVIII - The Moon",
+    "nombreEs": "XVIII - La Luna",
+    "numero": 19,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que encuentres todo lo que perdiste",
+    "resumenEn": "May you find all you have lost",
+    "efectos": [
+      "Teletransporta a Isaac a la sala secreta."
+    ],
+    "imagen": "/img/consumibles/the-moon.png"
+  },
+  {
+    "id": "the-sun",
+    "nombre": "XIX - The Sun",
+    "nombreEs": "XIX - El Sol",
+    "numero": 20,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Que la luz te sane e ilumine",
+    "resumenEn": "May the light heal and enlighten you",
+    "efectos": [
+      "Cura todos los corazones rojos y hace 100 de daño a los enemigos de la sala.",
+      "Muestra el mapa del piso y quita la maldición de oscuridad."
+    ],
+    "imagen": "/img/consumibles/the-sun.png"
+  },
+  {
+    "id": "judgement",
+    "nombre": "XX - Judgement",
+    "nombreEs": "XX - El Juicio",
+    "numero": 21,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Juzga para no ser juzgado",
+    "resumenEn": "Judge lest ye be judged",
+    "efectos": [
+      "Crea un mendigo."
+    ],
+    "imagen": "/img/consumibles/judgement.png"
+  },
+  {
+    "id": "the-world",
+    "nombre": "XXI - The World",
+    "nombreEs": "XXI - El Mundo",
+    "numero": 22,
+    "anadidoEn": "rebirth",
+    "tipo": "tarot",
+    "resumen": "Abre los ojos y observa",
+    "resumenEn": "Open your eyes and see",
+    "efectos": [
+      "Muestra el mapa del piso, con los iconos de las salas especiales."
+    ],
+    "imagen": "/img/consumibles/the-world.png"
+  },
+  {
+    "id": "2-of-clubs",
+    "nombre": "2 of Clubs",
+    "nombreEs": "2 de Tréboles",
+    "numero": 23,
+    "anadidoEn": "rebirth",
+    "tipo": "baraja",
+    "resumen": "Multiplicador de objetos",
+    "resumenEn": "Item multiplier",
+    "efectos": [
+      "Duplica tus bombas.",
+      "Si no tienes ninguna, da 2."
+    ],
+    "imagen": "/img/consumibles/2-of-clubs.png"
+  },
+  {
+    "id": "2-of-diamonds",
+    "nombre": "2 of Diamonds",
+    "nombreEs": "2 de Diamantes",
+    "numero": 24,
+    "anadidoEn": "rebirth",
+    "tipo": "baraja",
+    "resumen": "Multiplicador de objetos",
+    "resumenEn": "Item multiplier",
+    "efectos": [
+      "Duplica tus monedas.",
+      "Si no tienes ninguna, da 2."
+    ],
+    "imagen": "/img/consumibles/2-of-diamonds.png"
+  },
+  {
+    "id": "2-of-spades",
+    "nombre": "2 of Spades",
+    "nombreEs": "2 de Espadas",
+    "numero": 25,
+    "anadidoEn": "rebirth",
+    "tipo": "baraja",
+    "resumen": "Multiplicador de objetos",
+    "resumenEn": "Item multiplier",
+    "efectos": [
+      "Duplica tus llaves.",
+      "Si no tienes ninguna, da 2."
+    ],
+    "imagen": "/img/consumibles/2-of-spades.png"
+  },
+  {
+    "id": "2-of-hearts",
+    "nombre": "2 of Hearts",
+    "nombreEs": "2 de Corazones",
+    "numero": 26,
+    "anadidoEn": "rebirth",
+    "tipo": "baraja",
+    "resumen": "Multiplicador de objetos",
+    "resumenEn": "Item multiplier",
+    "efectos": [
+      "Duplica los corazones rojos que tengas llenos, sin pasar de tu vida máxima.",
+      "Si están todos vacíos, cura 1."
+    ],
+    "imagen": "/img/consumibles/2-of-hearts.png"
+  },
+  {
+    "id": "ace-of-clubs",
+    "nombre": "Ace of Clubs",
+    "nombreEs": "As de Tréboles",
+    "numero": 27,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "baraja",
+    "resumen": "Convierte todo",
+    "resumenEn": "Convert all",
+    "logro": "hat-trick",
+    "efectos": [
+      "Convierte en bombas todos los objetos, cofres, trinkets y enemigos de la sala.",
+      "No afecta a los bosses."
+    ],
+    "imagen": "/img/consumibles/ace-of-clubs.png"
+  },
+  {
+    "id": "ace-of-diamonds",
+    "nombre": "Ace of Diamonds",
+    "nombreEs": "As de Diamantes",
+    "numero": 28,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "baraja",
+    "resumen": "Convierte todo",
+    "resumenEn": "Convert all",
+    "logro": "zip",
+    "efectos": [
+      "Convierte en monedas todos los objetos, cofres, trinkets y enemigos de la sala.",
+      "No afecta a los bosses."
+    ],
+    "imagen": "/img/consumibles/ace-of-diamonds.png"
+  },
+  {
+    "id": "ace-of-spades",
+    "nombre": "Ace of Spades",
+    "nombreEs": "As de Espadas",
+    "numero": 29,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "baraja",
+    "resumen": "Cuestión de azar",
+    "resumenEn": "Luck of the draw",
+    "logro": "its-the-key",
+    "efectos": [
+      "Convierte en llaves todos los objetos, cofres, trinkets y enemigos de la sala.",
+      "No afecta a los bosses."
+    ],
+    "imagen": "/img/consumibles/ace-of-spades.png"
+  },
+  {
+    "id": "ace-of-hearts",
+    "nombre": "Ace of Hearts",
+    "nombreEs": "As de Corazones",
+    "numero": 30,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "baraja",
+    "resumen": "Convierte todo",
+    "resumenEn": "Convert all",
+    "logro": "living-on-the-edge",
+    "efectos": [
+      "Convierte en corazones todos los objetos, cofres, trinkets y enemigos de la sala.",
+      "No afecta a los bosses."
+    ],
+    "imagen": "/img/consumibles/ace-of-hearts.png"
+  },
+  {
+    "id": "joker",
+    "nombre": "Joker",
+    "nombreEs": "Joker",
+    "numero": 31,
+    "anadidoEn": "rebirth",
+    "tipo": "baraja",
+    "resumen": "",
+    "efectos": [
+      "Teletransporta a Isaac a la sala del diablo o del ángel."
+    ],
+    "imagen": "/img/consumibles/joker.png"
+  },
+  {
+    "id": "hagalaz",
+    "nombre": "Hagalaz",
+    "nombreEs": "Hagalaz",
+    "numero": 32,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Destrucción",
+    "resumenEn": "Destruction",
+    "logro": "rune-of-hagalaz",
+    "efectos": [
+      "Destruye todos los obstáculos que se pueden romper y abre las salas secretas contiguas.",
+      "También mata o deja sin armadura a muchos enemigos de piedra."
+    ],
+    "imagen": "/img/consumibles/hagalaz.png"
+  },
+  {
+    "id": "jera",
+    "nombre": "Jera",
+    "nombreEs": "Jera",
+    "numero": 33,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Abundancia",
+    "resumenEn": "Abundance",
+    "logro": "rune-of-jera",
+    "efectos": [
+      "Duplica todos los objetos y cofres de la sala.",
+      "En una tienda, las copias son gratis.",
+      "No duplica trinkets ni otras runas Jera."
+    ],
+    "imagen": "/img/consumibles/jera.png"
+  },
+  {
+    "id": "ehwaz",
+    "nombre": "Ehwaz",
+    "nombreEs": "Ehwaz",
+    "numero": 34,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Paso",
+    "resumenEn": "Passage",
+    "logro": "rune-of-ehwaz",
+    "efectos": [
+      "Abre una trampilla al piso siguiente.",
+      "Sobre algunas decoraciones del suelo abre un sótano."
+    ],
+    "imagen": "/img/consumibles/ehwaz.png"
+  },
+  {
+    "id": "dagaz",
+    "nombre": "Dagaz",
+    "nombreEs": "Dagaz",
+    "numero": 35,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Pureza",
+    "resumenEn": "Purity",
+    "logro": "rune-of-dagaz",
+    "efectos": [
+      "Quita las maldiciones del piso y da 1 corazón de alma.",
+      "No quita la del laberinto."
+    ],
+    "imagen": "/img/consumibles/dagaz.png"
+  },
+  {
+    "id": "ansuz",
+    "nombre": "Ansuz",
+    "nombreEs": "Ansuz",
+    "numero": 36,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Visión",
+    "resumenEn": "Vision",
+    "logro": "rune-of-ansuz",
+    "efectos": [
+      "Muestra el mapa entero, con las salas secretas."
+    ],
+    "imagen": "/img/consumibles/ansuz.png"
+  },
+  {
+    "id": "perthro",
+    "nombre": "Perthro",
+    "nombreEs": "Perthro",
+    "numero": 37,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Cambio",
+    "resumenEn": "Change",
+    "logro": "rune-of-perthro",
+    "efectos": [
+      "Cambia todos los items de la sala por otros."
+    ],
+    "imagen": "/img/consumibles/perthro.png"
+  },
+  {
+    "id": "berkano",
+    "nombre": "Berkano",
+    "nombreEs": "Berkano",
+    "numero": 38,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Compañia",
+    "resumenEn": "Companionship",
+    "logro": "rune-of-berkano",
+    "efectos": [
+      "Da 3 langostas que atacan a los enemigos durante la sala actual."
+    ],
+    "imagen": "/img/consumibles/berkano.png"
+  },
+  {
+    "id": "algiz",
+    "nombre": "Algiz",
+    "nombreEs": "Algiz",
+    "numero": 39,
+    "anadidoEn": "rebirth",
+    "tipo": "runa",
+    "resumen": "Resistencia",
+    "resumenEn": "Resistance",
+    "logro": "rune-of-algiz",
+    "efectos": [
+      "Isaac es invencible durante 20 segundos."
+    ],
+    "imagen": "/img/consumibles/algiz.png"
+  },
+  {
+    "id": "blank-rune",
+    "nombre": "Blank Rune",
+    "nombreEs": "Runa en blanco",
+    "numero": 40,
+    "anadidoEn": "afterbirth",
+    "tipo": "runa",
+    "resumen": "",
+    "logro": "blank-rune",
+    "efectos": [
+      "Da el efecto de una runa al azar.",
+      "Hay un 25 % de probabilidad de que aparezca otra Blank Rune."
+    ],
+    "imagen": "/img/consumibles/blank-rune.png"
+  },
+  {
+    "id": "black-rune",
+    "nombre": "Black Rune",
+    "nombreEs": "Runa negra",
+    "numero": 41,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "runa",
+    "resumen": "Vacío",
+    "resumenEn": "Void",
+    "logro": "black-rune",
+    "efectos": [
+      "Hace 40 de daño a los enemigos de la sala.",
+      "Convierte los objetos en moscas y arañas azules.",
+      "Destruye los items y, por cada uno, mejora una estadística al azar."
+    ],
+    "imagen": "/img/consumibles/black-rune.png"
+  },
+  {
+    "id": "chaos-card",
+    "nombre": "Chaos Card",
+    "nombreEs": "Carta del caos",
+    "numero": 42,
+    "anadidoEn": "rebirth",
+    "tipo": "especial",
+    "resumen": "",
+    "logro": "chaos-card",
+    "efectos": [
+      "Isaac lanza la carta en la dirección en la que se mueve, y mata al instante casi todo lo que toca.",
+      "Con los bosses de varias formas solo mata la actual.",
+      "No mata a Delirium ni a The Beast."
+    ],
+    "imagen": "/img/consumibles/chaos-card.png"
+  },
+  {
+    "id": "credit-card",
+    "nombre": "Credit Card",
+    "nombreEs": "Tarjeta de crédito",
+    "numero": 43,
+    "anadidoEn": "rebirth",
+    "tipo": "especial",
+    "resumen": "¡Cárgalo!",
+    "resumenEn": "Charge it!",
+    "logro": "credit-card",
+    "efectos": [
+      "Hace gratis todo lo que está a la venta en la sala.",
+      "Sirve en tiendas y en tratos con el diablo."
+    ],
+    "imagen": "/img/consumibles/credit-card.png"
+  },
+  {
+    "id": "rules-card",
+    "nombre": "Rules Card",
+    "nombreEs": "Carta de reglas",
+    "numero": 44,
+    "anadidoEn": "rebirth",
+    "tipo": "especial",
+    "resumen": "",
+    "logro": "rules-card",
+    "efectos": [
+      "Muestra una pista al azar sobre el juego."
+    ],
+    "imagen": "/img/consumibles/rules-card.png"
+  },
+  {
+    "id": "a-card-against-humanity",
+    "nombre": "A Card Against Humanity",
+    "nombreEs": "Una Carta Contra la Humanidad",
+    "numero": 45,
+    "anadidoEn": "rebirth",
+    "tipo": "especial",
+    "resumen": "Algo apesta...",
+    "resumenEn": "Something stinks...",
+    "logro": "card-against-humanity",
+    "efectos": [
+      "Llena de cacas todo el suelo de la sala."
+    ],
+    "imagen": "/img/consumibles/a-card-against-humanity.png"
+  },
+  {
+    "id": "suicide-king",
+    "nombre": "Suicide King",
+    "nombreEs": "Rey suicida",
+    "numero": 46,
+    "anadidoEn": "rebirth",
+    "tipo": "especial",
+    "resumen": "¿Un digno final?",
+    "resumenEn": "A true ending?",
+    "logro": "suicide-king",
+    "efectos": [
+      "Mata a Isaac y deja 10 premios entre objetos e items.",
+      "Sirve si tienes una vida extra para recogerlos."
+    ],
+    "imagen": "/img/consumibles/suicide-king.png"
+  },
+  {
+    "id": "get-out-of-jail-free-card",
+    "nombre": "Get Out Of Jail Free Card",
+    "nombreEs": "Carta Sal Libre de Prisión",
+    "numero": 47,
+    "anadidoEn": "afterbirth",
+    "tipo": "especial",
+    "resumen": "Ábrete, sésamo",
+    "resumenEn": "Open Sesame",
+    "logro": "get-out-of-jail-free-card",
+    "efectos": [
+      "Abre todas las puertas de la sala."
+    ],
+    "imagen": "/img/consumibles/get-out-of-jail-free-card.png"
+  },
+  {
+    "id": "question-card",
+    "nombre": "? Card",
+    "nombreEs": "¿? Carta",
+    "numero": 48,
+    "anadidoEn": "afterbirth",
+    "tipo": "especial",
+    "resumen": "Doblemente Activo",
+    "resumenEn": "Double active",
+    "efectos": [
+      "Usa gratis el efecto de tu item activo."
+    ],
+    "imagen": "/img/consumibles/question-card.png"
+  },
+  {
+    "id": "dice-shard",
+    "nombre": "Dice Shard",
+    "nombreEs": "Fragmento de Dado",
+    "numero": 49,
+    "anadidoEn": "afterbirth",
+    "tipo": "objeto",
+    "resumen": "D6 + D20",
+    "resumenEn": "D6 + D20",
+    "efectos": [
+      "Cambia todos los items y objetos de la sala por otros."
+    ],
+    "imagen": "/img/consumibles/dice-shard.png"
+  },
+  {
+    "id": "emergency-contact",
+    "nombre": "Emergency Contact",
+    "nombreEs": "Contacto de emergencia",
+    "numero": 50,
+    "anadidoEn": "afterbirth",
+    "tipo": "objeto",
+    "resumen": "Ayuda de arriba",
+    "resumenEn": "Help from above",
+    "efectos": [
+      "Dos manos de Mom bajan, sujetan a enemigos y los dañan."
+    ],
+    "imagen": "/img/consumibles/emergency-contact.png"
+  },
+  {
+    "id": "holy-card",
+    "nombre": "Holy Card",
+    "nombreEs": "Carta sagrada",
+    "numero": 51,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "especial",
+    "resumen": "Te sientes protegido",
+    "resumenEn": "You feel protected",
+    "logro": "holy-card",
+    "efectos": [
+      "Da un escudo que anula el siguiente golpe.",
+      "Se conserva al cambiar de sala."
+    ],
+    "imagen": "/img/consumibles/holy-card.png"
+  },
+  {
+    "id": "huge-growth",
+    "nombre": "Huge Growth",
+    "nombreEs": "Gran Crecimiento",
+    "numero": 52,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "especial",
+    "resumen": "¡Hazte Inmenso!",
+    "resumenEn": "Become immense!",
+    "logro": "huge-growth",
+    "efectos": [
+      "Isaac se vuelve enorme durante la sala actual: daño +7 y alcance +3.",
+      "Rompe las rocas al pisarlas."
+    ],
+    "imagen": "/img/consumibles/huge-growth.png"
+  },
+  {
+    "id": "ancient-recall",
+    "nombre": "Ancient Recall",
+    "nombreEs": "Recuerdo Antiguo",
+    "numero": 53,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "especial",
+    "resumen": "Toma 3 cartas",
+    "resumenEn": "Draw 3 cards",
+    "logro": "ancient-recall",
+    "efectos": [
+      "Crea 3 cartas al azar."
+    ],
+    "imagen": "/img/consumibles/ancient-recall.png"
+  },
+  {
+    "id": "era-walk",
+    "nombre": "Era Walk",
+    "nombreEs": "Caminando una Era",
+    "numero": 54,
+    "anadidoEn": "afterbirth-plus",
+    "tipo": "especial",
+    "resumen": "Saborea el momento",
+    "resumenEn": "Savor the moment",
+    "logro": "era-walk",
+    "efectos": [
+      "Ralentiza a los enemigos durante la sala actual.",
+      "Isaac tiene velocidad +0,5 y velocidad de disparo -1."
+    ],
+    "imagen": "/img/consumibles/era-walk.png"
+  },
+  {
+    "id": "rune-shard",
+    "nombre": "Rune Shard",
+    "nombreEs": "Fragmento de runa",
+    "numero": 55,
+    "anadidoEn": "repentance",
+    "tipo": "runa",
+    "resumen": "Aún brilla levemente",
+    "resumenEn": "It still glows faintly",
+    "efectos": [
+      "Da el efecto de una runa al azar, pero más débil.",
+      "Solo aparece si te quedan runas por desbloquear."
+    ],
+    "imagen": "/img/consumibles/rune-shard.png"
+  },
+  {
+    "id": "the-fool-invertida",
+    "nombre": "0 - The Fool?",
+    "nombreEs": "0 - ¿El Bufón?",
+    "numero": 56,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Déjalo y prosigue",
+    "resumenEn": "Let go and move on",
+    "logro": "the-fool",
+    "efectos": [
+      "Isaac suelta toda su vida menos medio corazón, y también sus monedas, bombas, llaves y trinkets.",
+      "Puedes volver a recogerlos."
+    ],
+    "imagen": "/img/consumibles/the-fool-invertida.png"
+  },
+  {
+    "id": "the-magician-invertida",
+    "nombre": "I - The Magician?",
+    "nombreEs": "I - ¿El Mago?",
+    "numero": 57,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que el dolor no venga hacia ti",
+    "resumenEn": "May no harm come to you",
+    "logro": "the-magician",
+    "efectos": [
+      "Durante 1 minuto, un aura aparta de Isaac a los enemigos y sus disparos."
+    ],
+    "imagen": "/img/consumibles/the-magician-invertida.png"
+  },
+  {
+    "id": "the-high-priestess-invertida",
+    "nombre": "II - The High Priestess?",
+    "nombreEs": "II - ¿La Gran Sacerdotisa?",
+    "numero": 58,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "¡Corre!",
+    "resumenEn": "Run",
+    "logro": "the-high-priestess",
+    "efectos": [
+      "Durante 1 minuto, el pie de Mom pisa una y otra vez donde está Isaac.",
+      "Puede herir a los enemigos y también a Isaac."
+    ],
+    "imagen": "/img/consumibles/the-high-priestess-invertida.png"
+  },
+  {
+    "id": "the-empress-invertida",
+    "nombre": "III - The Empress?",
+    "nombreEs": "III - ¿La Emperatriz?",
+    "numero": 59,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que tu amor traiga protección",
+    "resumenEn": "May your love bring protection",
+    "logro": "the-empress",
+    "efectos": [
+      "Durante 1 minuto da 2 contenedores de corazón, lágrimas +1,5 y velocidad -0,1."
+    ],
+    "imagen": "/img/consumibles/the-empress-invertida.png"
+  },
+  {
+    "id": "the-emperor-invertida",
+    "nombre": "IV - The Emperor?",
+    "nombreEs": "IV - ¿El Emperador?",
+    "numero": 60,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que encuentres un buen oponente",
+    "resumenEn": "May you find a worthy opponent",
+    "logro": "the-emperor",
+    "efectos": [
+      "Teletransporta a Isaac a la sala de un boss extra, propio de 2 pisos más abajo.",
+      "Al vencerlo da un item, y al salir vuelves a donde estabas."
+    ],
+    "imagen": "/img/consumibles/the-emperor-invertida.png"
+  },
+  {
+    "id": "the-hierophant-invertida",
+    "nombre": "V - The Hierophant?",
+    "nombreEs": "V - ¿El Sumo Sacerdote?",
+    "numero": 61,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Dos plegarias por el olvidado",
+    "resumenEn": "Two prayers for the forgotten",
+    "logro": "the-hierophant",
+    "efectos": [
+      "Crea 2 corazones de hueso."
+    ],
+    "imagen": "/img/consumibles/the-hierophant-invertida.png"
+  },
+  {
+    "id": "the-lovers-invertida",
+    "nombre": "VI - The Lovers?",
+    "nombreEs": "VI - ¿Los Enamorados?",
+    "numero": 62,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que tu corazón se parta en pedazos",
+    "resumenEn": "May your heart shatter into pieces",
+    "logro": "the-lovers",
+    "efectos": [
+      "Crea un item del mismo tipo de sala en la que estés.",
+      "A cambio, 1 corazón rojo o 2 de alma se convierten en 1 corazón roto, que reduce la vida máxima."
+    ],
+    "imagen": "/img/consumibles/the-lovers-invertida.png"
+  },
+  {
+    "id": "the-chariot-invertida",
+    "nombre": "VII - The Chariot?",
+    "nombreEs": "VII - ¿El Carruaje?",
+    "numero": 63,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que nada pase sobre ti",
+    "resumenEn": "May nothing walk past you",
+    "logro": "the-chariot",
+    "efectos": [
+      "Isaac se convierte en estatua durante 10 segundos.",
+      "No puede moverse, pero dispara 4 veces más rápido."
+    ],
+    "imagen": "/img/consumibles/the-chariot-invertida.png"
+  },
+  {
+    "id": "justice-invertida",
+    "nombre": "VIII - Justice?",
+    "nombreEs": "VIII - ¿Justicia?",
+    "numero": 64,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que tus pecados regresen a atormentarte",
+    "resumenEn": "May your sins come back to torment you",
+    "logro": "justice",
+    "efectos": [
+      "Crea entre 2 y 4 cofres cerrados.",
+      "Si llevas el trinket The Left Hand, son cofres rojos."
+    ],
+    "imagen": "/img/consumibles/justice-invertida.png"
+  },
+  {
+    "id": "the-hermit-invertida",
+    "nombre": "IX - The Hermit?",
+    "nombreEs": "IX - ¿El Ermitaño?",
+    "numero": 65,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que veas el valor de todo en la vida",
+    "resumenEn": "May you see the value of all things in life",
+    "logro": "the-hermit",
+    "efectos": [
+      "Convierte en monedas los objetos, trinkets e items de la sala, según su precio en la tienda."
+    ],
+    "imagen": "/img/consumibles/the-hermit-invertida.png"
+  },
+  {
+    "id": "wheel-of-fortune-invertida",
+    "nombre": "X - Wheel of Fortune?",
+    "nombreEs": "X - ¿La Rueda de la Fortuna?",
+    "numero": 66,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Lanza el dado de la fortuna",
+    "resumenEn": "Throw the dice of fate",
+    "logro": "wheel-of-fortune",
+    "efectos": [
+      "Activa el efecto al azar de una sala de dados."
+    ],
+    "imagen": "/img/consumibles/wheel-of-fortune-invertida.png"
+  },
+  {
+    "id": "strength-invertida",
+    "nombre": "XI - Strength?",
+    "nombreEs": "XI - ¿Fuerza?",
+    "numero": 67,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que destroces su convicción",
+    "resumenEn": "May you break their resolve",
+    "logro": "strength",
+    "efectos": [
+      "Durante 30 segundos, los enemigos van más lentos y reciben el doble de daño."
+    ],
+    "imagen": "/img/consumibles/strength-invertida.png"
+  },
+  {
+    "id": "the-hanged-man-invertida",
+    "nombre": "XII - The Hanged Man?",
+    "nombreEs": "XII - ¿El Colgado?",
+    "numero": 68,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que tu codicia no tenga limites",
+    "resumenEn": "May your greed know no bounds",
+    "logro": "the-hanged-man",
+    "efectos": [
+      "Isaac se convierte en Keeper durante 30 segundos.",
+      "Mientras tanto, los enemigos sueltan monedas al morir."
+    ],
+    "imagen": "/img/consumibles/the-hanged-man-invertida.png"
+  },
+  {
+    "id": "death-invertida",
+    "nombre": "XIII - Death?",
+    "nombreEs": "XIII - ¿Muerte?",
+    "numero": 69,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que la vida brote de los caídos",
+    "resumenEn": "May life spring forth from the fallen",
+    "logro": "death",
+    "efectos": [
+      "Por cada enemigo muerto en la sala, aparece un esqueleto aliado o un hueso que gira alrededor de Isaac."
+    ],
+    "imagen": "/img/consumibles/death-invertida.png"
+  },
+  {
+    "id": "temperance-invertida",
+    "nombre": "XIV - Temperance?",
+    "nombreEs": "XIV - ¿Templanza?",
+    "numero": 70,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que tu hambre esté saciada",
+    "resumenEn": "May your hunger be satiated",
+    "logro": "temperance",
+    "efectos": [
+      "Isaac toma 5 píldoras al azar, una tras otra."
+    ],
+    "imagen": "/img/consumibles/temperance-invertida.png"
+  },
+  {
+    "id": "the-devil-invertida",
+    "nombre": "XV - The Devil?",
+    "nombreEs": "XV - ¿El Diablo?",
+    "numero": 71,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Disfruta la luz de tu misericordia",
+    "resumenEn": "Bask in the light of your mercy",
+    "logro": "the-devil",
+    "efectos": [
+      "Durante 30 segundos, Isaac puede volar y lo acompaña un Seraphim.",
+      "Mata al instante a Mom, Mom's Heart e It Lives.",
+      "Si la usas contra Satan, muere Isaac."
+    ],
+    "imagen": "/img/consumibles/the-devil-invertida.png"
+  },
+  {
+    "id": "the-tower-invertida",
+    "nombre": "XVI - The Tower?",
+    "nombreEs": "XVI - ¿La Torre?",
+    "numero": 72,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Creación trae destrucción",
+    "resumenEn": "Creation brings destruction",
+    "logro": "the-tower",
+    "efectos": [
+      "Crea 7 grupos de rocas y otros obstáculos en la sala."
+    ],
+    "imagen": "/img/consumibles/the-tower-invertida.png"
+  },
+  {
+    "id": "the-stars-invertida",
+    "nombre": "XVII - The Stars?",
+    "nombreEs": "XVII - ¿Las Estrellas?",
+    "numero": 73,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que tu perdida traiga fortuna",
+    "resumenEn": "May your loss bring fortune",
+    "logro": "the-stars",
+    "efectos": [
+      "Quita tu item pasivo más antiguo y crea 2 del mismo tipo de sala en la que estés.",
+      "No quita los items iniciales del personaje."
+    ],
+    "imagen": "/img/consumibles/the-stars-invertida.png"
+  },
+  {
+    "id": "the-moon-invertida",
+    "nombre": "XVIII - The Moon?",
+    "nombreEs": "XVIII - ¿La Luna?",
+    "numero": 74,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que revivas recuerdos perdidos",
+    "resumenEn": "May you remember lost memories",
+    "logro": "the-sun-and-the-moon",
+    "efectos": [
+      "Teletransporta a Isaac a la sala ultrasecreta del piso.",
+      "Al salir, un camino de salas rojas lleva de vuelta."
+    ],
+    "imagen": "/img/consumibles/the-moon-invertida.png"
+  },
+  {
+    "id": "the-sun-invertida",
+    "nombre": "XIX - The Sun?",
+    "nombreEs": "XIX - ¿El Sol?",
+    "numero": 75,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que la oscuridad cubra todo a tu alrededor",
+    "resumenEn": "May the darkness swallow all around you",
+    "logro": "the-sun-and-the-moon",
+    "efectos": [
+      "Durante el piso actual, Isaac vuela, sus lágrimas atraviesan obstáculos y tiene daño +1,5.",
+      "Convierte los corazones rojos en corazones de hueso y añade la maldición de oscuridad."
+    ],
+    "imagen": "/img/consumibles/the-sun-invertida.png"
+  },
+  {
+    "id": "judgement-invertida",
+    "nombre": "XX - Judgement?",
+    "nombreEs": "XX - ¿El Juicio?",
+    "numero": 76,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Que redimas a los que necesitan",
+    "resumenEn": "May you redeem those found wanting",
+    "logro": "judgement",
+    "efectos": [
+      "Crea una máquina para cambiar los items de la sala."
+    ],
+    "imagen": "/img/consumibles/judgement-invertida.png"
+  },
+  {
+    "id": "the-world-invertida",
+    "nombre": "XXI - The World?",
+    "nombreEs": "XXI - ¿El Mundo?",
+    "numero": 77,
+    "anadidoEn": "repentance",
+    "tipo": "tarot-invertido",
+    "resumen": "Ve hacia el abismo",
+    "resumenEn": "Step into the abyss",
+    "logro": "the-world",
+    "efectos": [
+      "Abre la entrada a un sótano."
+    ],
+    "imagen": "/img/consumibles/the-world-invertida.png"
+  },
+  {
+    "id": "cracked-key",
+    "nombre": "Cracked Key",
+    "nombreEs": "Llave rota",
+    "numero": 78,
+    "anadidoEn": "repentance",
+    "tipo": "objeto",
+    "resumen": "",
+    "logro": "red-key",
+    "efectos": [
+      "Abre la puerta de una sala roja oculta si la usas junto a una pared donde pueda haberla.",
+      "En Home sirve para abrir el armario del personaje corrupto."
+    ],
+    "imagen": "/img/consumibles/cracked-key.png"
+  },
+  {
+    "id": "queen-of-hearts",
+    "nombre": "Queen of Hearts",
+    "nombreEs": "Reina de corazones",
+    "numero": 79,
+    "anadidoEn": "repentance",
+    "tipo": "baraja",
+    "resumen": "<3",
+    "resumenEn": "<3",
+    "logro": "queen-of-hearts",
+    "efectos": [
+      "Crea entre 1 y 20 corazones rojos."
+    ],
+    "imagen": "/img/consumibles/queen-of-hearts.png"
+  },
+  {
+    "id": "wild-card",
+    "nombre": "Wild Card",
+    "nombreEs": "Comodín",
+    "numero": 80,
+    "anadidoEn": "repentance",
+    "tipo": "especial",
+    "resumen": "Otra vez",
+    "resumenEn": "Again",
+    "logro": "wild-card",
+    "efectos": [
+      "Repite el efecto del último item activo, carta, píldora o runa que hayas usado."
+    ],
+    "imagen": "/img/consumibles/wild-card.png"
+  },
+  {
+    "id": "soul-of-isaac",
+    "nombre": "Soul of Isaac",
+    "nombreEs": "Alma de Isaac",
+    "numero": 81,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Cambiarlo... o no",
+    "resumenEn": "Reroll... or not",
+    "logro": "soul-of-isaac",
+    "efectos": [
+      "Cada item de la sala alterna entre el original y otro al azar, para que elijas."
+    ],
+    "imagen": "/img/consumibles/soul-of-isaac.png"
+  },
+  {
+    "id": "soul-of-magdalene",
+    "nombre": "Soul of Magdalene",
+    "nombreEs": "Alma de Magdalena",
+    "numero": 82,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "¡Dame tu amor!",
+    "resumenEn": "Give me your love!",
+    "logro": "soul-of-magdalene",
+    "efectos": [
+      "Durante la sala actual, los enemigos sueltan medio corazón rojo al morir.",
+      "Desaparece a los 2 segundos."
+    ],
+    "imagen": "/img/consumibles/soul-of-magdalene.png"
+  },
+  {
+    "id": "soul-of-cain",
+    "nombre": "Soul of Cain",
+    "nombreEs": "Alma de Caín",
+    "numero": 83,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Abre lo que no se puede abrir",
+    "resumenEn": "Opens the unopenable",
+    "logro": "soul-of-cain",
+    "efectos": [
+      "Abre todas las puertas de la sala y crea salas rojas donde sea posible."
+    ],
+    "imagen": "/img/consumibles/soul-of-cain.png"
+  },
+  {
+    "id": "soul-of-judas",
+    "nombre": "Soul of Judas",
+    "nombreEs": "Alma de Judas",
+    "numero": 84,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Justo detrás de ti",
+    "resumenEn": "Right behind you",
+    "logro": "soul-of-judas",
+    "efectos": [
+      "Durante 3 segundos, Isaac atraviesa a los enemigos y los marca.",
+      "Al terminar los daña, y gana daño temporal por cada uno."
+    ],
+    "imagen": "/img/consumibles/soul-of-judas.png"
+  },
+  {
+    "id": "soul-of-blue-baby",
+    "nombre": "Soul of ???",
+    "nombreEs": "Alma de ???",
+    "numero": 85,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Guerra química",
+    "resumenEn": "Chemical warfare",
+    "logro": "soul-of",
+    "efectos": [
+      "Isaac se tira 8 pedos venenosos y suelta 8 bombas de caca seguidas.",
+      "Deja un charco que da más daño y lágrimas mientras lo pisa."
+    ],
+    "imagen": "/img/consumibles/soul-of-blue-baby.png"
+  },
+  {
+    "id": "soul-of-eve",
+    "nombre": "Soul of Eve",
+    "nombreEs": "Alma de Eva",
+    "numero": 86,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Tu propia matanza",
+    "resumenEn": "Your very own murder",
+    "logro": "soul-of-eve",
+    "efectos": [
+      "Durante la sala actual, 14 pájaros atacan a los enemigos."
+    ],
+    "imagen": "/img/consumibles/soul-of-eve.png"
+  },
+  {
+    "id": "soul-of-samson",
+    "nombre": "Soul of Samson",
+    "nombreEs": "Alma de Sansón",
+    "numero": 87,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Mata a miles",
+    "resumenEn": "Slay a thousand",
+    "logro": "soul-of-samson",
+    "efectos": [
+      "Durante 10 segundos Isaac ataca cuerpo a cuerpo, con más daño y velocidad.",
+      "Cada enemigo que mata alarga el efecto 1 segundo."
+    ],
+    "imagen": "/img/consumibles/soul-of-samson.png"
+  },
+  {
+    "id": "soul-of-azazel",
+    "nombre": "Soul of Azazel",
+    "nombreEs": "Alma de Azazel",
+    "numero": 88,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "¡Ira de demonio!",
+    "resumenEn": "Demon rage!",
+    "logro": "soul-of-azazel",
+    "efectos": [
+      "Isaac dispara un rayo de sangre gigante durante 7,5 segundos."
+    ],
+    "imagen": "/img/consumibles/soul-of-azazel.png"
+  },
+  {
+    "id": "soul-of-lazarus",
+    "nombre": "Soul of Lazarus",
+    "nombreEs": "Alma de Lázaro",
+    "numero": 89,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Vida después de la muerte",
+    "resumenEn": "Life after death",
+    "logro": "soul-of-lazarus",
+    "efectos": [
+      "Isaac muere y revive con medio corazón.",
+      "Se usa sola si Isaac muere mientras la lleva, así que funciona como una vida extra."
+    ],
+    "imagen": "/img/consumibles/soul-of-lazarus.png"
+  },
+  {
+    "id": "soul-of-eden",
+    "nombre": "Soul of Eden",
+    "nombreEs": "Alma de Edén",
+    "numero": 90,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Abraza el caos",
+    "resumenEn": "Embrace chaos",
+    "logro": "soul-of-eden",
+    "efectos": [
+      "Cambia todos los items, trinkets y objetos de la sala.",
+      "Los items nuevos pueden ser de cualquier tipo de sala."
+    ],
+    "imagen": "/img/consumibles/soul-of-eden.png"
+  },
+  {
+    "id": "soul-of-the-lost",
+    "nombre": "Soul of the Lost",
+    "nombreEs": "Alma del perdido",
+    "numero": 91,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Deja tu cuerpo atrás",
+    "resumenEn": "Leave your body behind",
+    "logro": "soul-of-the-lost",
+    "efectos": [
+      "Isaac se convierte en The Lost durante la sala actual.",
+      "Vuela y un escudo anula el primer golpe, pero el segundo lo mata."
+    ],
+    "imagen": "/img/consumibles/soul-of-the-lost.png"
+  },
+  {
+    "id": "soul-of-lilith",
+    "nombre": "Soul of Lilith",
+    "nombreEs": "Alma de Lilith",
+    "numero": 92,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Maternidad",
+    "resumenEn": "Motherhood",
+    "logro": "soul-of-lilith",
+    "efectos": [
+      "Da un familiar al azar para toda la partida."
+    ],
+    "imagen": "/img/consumibles/soul-of-lilith.png"
+  },
+  {
+    "id": "soul-of-the-keeper",
+    "nombre": "Soul of the Keeper",
+    "nombreEs": "Alma de Keeper",
+    "numero": 93,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "$$$",
+    "resumenEn": "$$$",
+    "logro": "soul-of-the-keeper",
+    "efectos": [
+      "Crea entre 1 y 25 monedas."
+    ],
+    "imagen": "/img/consumibles/soul-of-the-keeper.png"
+  },
+  {
+    "id": "soul-of-apollyon",
+    "nombre": "Soul of Apollyon",
+    "nombreEs": "Alma de Apolión",
+    "numero": 94,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Portador de calamidad",
+    "resumenEn": "Bringer of calamity",
+    "logro": "soul-of-apollyon",
+    "efectos": [
+      "Crea 15 langostas con efectos al azar que atacan a los enemigos."
+    ],
+    "imagen": "/img/consumibles/soul-of-apollyon.png"
+  },
+  {
+    "id": "soul-of-the-forgotten",
+    "nombre": "Soul of the Forgotten",
+    "nombreEs": "Alma del olvidado",
+    "numero": 95,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Protector esquelético",
+    "resumenEn": "Skeletal protector",
+    "logro": "soul-of-the-forgotten",
+    "efectos": [
+      "The Forgotten acompaña a Isaac durante la sala actual, copia sus movimientos y lucha con su hueso."
+    ],
+    "imagen": "/img/consumibles/soul-of-the-forgotten.png"
+  },
+  {
+    "id": "soul-of-bethany",
+    "nombre": "Soul of Bethany",
+    "nombreEs": "Alma de Bethany",
+    "numero": 96,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Amigos del más allá",
+    "resumenEn": "Friends from beyond",
+    "logro": "soul-of-bethany",
+    "efectos": [
+      "Crea 6 llamas que giran alrededor de Isaac, como las de Book of Virtues."
+    ],
+    "imagen": "/img/consumibles/soul-of-bethany.png"
+  },
+  {
+    "id": "soul-of-jacob-and-esau",
+    "nombre": "Soul of Jacob and Esau",
+    "nombreEs": "Alma de Jacob y Esaú",
+    "numero": 97,
+    "anadidoEn": "repentance",
+    "tipo": "alma",
+    "resumen": "Unidos por la sangre",
+    "resumenEn": "Bound by blood",
+    "logro": "soul-of-jacob",
+    "efectos": [
+      "Esau acompaña a Isaac durante la sala actual y copia sus movimientos.",
+      "Lleva tantos items como Isaac."
+    ],
+    "imagen": "/img/consumibles/soul-of-jacob-and-esau.png"
+  }
+]

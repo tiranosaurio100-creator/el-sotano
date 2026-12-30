@@ -1,0 +1,8 @@
+---
+// Marca un texto que aún no se ha redactado, para no dar por bueno un dato que falta.
+import { guia } from '../lib/secciones';
+
+const { t } = guia(Astro.url);
+---
+
+<p class="tenue">{t('Falta por redactar.')}</p>

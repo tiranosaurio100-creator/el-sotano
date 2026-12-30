@@ -1,0 +1,85 @@
+---
+import '@fontsource/jersey-15/latin-400.css';
+import '@fontsource/atkinson-hyperlegible/latin-400.css';
+import '@fontsource/atkinson-hyperlegible/latin-700.css';
+import '../styles/global.css';
+import Icono from '../components/Icono.astro';
+import { situar } from '../lib/idioma';
+import { IDS_SECCION, SECCIONES, guia } from '../lib/secciones';
+
+interface Props { titulo?: string; descripcion: string }
+const { titulo, descripcion } = Astro.props;
+const { idioma, t, ruta } = guia(Astro.url);
+const { zona: actual, traducida } = situar(Astro.url);
+const otro = idioma === 'es' ? { codigo: 'en', nombre: 'English' } : { codigo: 'es', nombre: 'Español' };
+---
+
+<!doctype html>
+<html lang={idioma}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={descripcion} />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <title>{titulo ? `${titulo} · ${t('El Sótano')}` : t('El Sótano · Guía de The Binding of Isaac: Rebirth')}</title>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">{t('Saltar al contenido')}</a>
+    <header>
+      <div class="ancho barra">
+        <a class="marca" href={ruta()}><img src="/logo.svg" alt="" width="56" height="48" />{t('El Sótano')}</a>
+        <a class:list={['progreso', { activa: actual === 'progreso' }]} href={ruta('progreso')} aria-current={actual === 'progreso' ? 'page' : undefined}><span class="icono"><Icono seccion="progreso" /></span>{t('Progreso de página')}</a>
+        <a id="idioma" class="idioma" href={traducida} hreflang={otro.codigo} lang={otro.codigo}>{otro.nombre}</a>
+        <nav aria-label={t('Secciones')}>
+          <ul>
+            {IDS_SECCION.map((id) => (
+              <li><a href={ruta(id)} class:list={{ activa: id === actual }} aria-current={id === actual ? 'true' : undefined}><span class="icono"><Icono seccion={id} /></span>{t(SECCIONES[id].titulo)}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" class="ancho" tabindex="-1"><slot /></main>
+    <footer>
+      <p class="ancho">{t('Proyecto de fans gratuito, no oficial y sin ánimo de lucro, sin relación con los autores ni la editora de The Binding of Isaac. Las imágenes y los textos del juego pertenecen a sus dueños.')}</p>
+    </footer>
+  </body>
+</html>
+
+<script>
+  // Los filtros van en la dirección: así se conservan al cambiar de idioma.
+  const enlace = document.querySelector<HTMLAnchorElement>('#idioma');
+  enlace?.addEventListener('click', () => { enlace.search = location.search; });
+</script>
+
+<style>
+  header, footer { background: var(--pared) url('../assets/muro.svg') center top / 96px; }
+  header { border-bottom: 4px solid var(--losa-clara); box-shadow: 0 6px 0 rgb(0 0 0 / 0.3); }
+  .barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1rem; padding-block: 0.6rem; }
+  .marca { display: flex; align-items: center; gap: 0.6rem; font: 400 1.9rem/1.2 var(--pixel); color: var(--hueso); text-decoration: none; margin-right: auto; }
+  .idioma { display: flex; align-items: center; min-height: 2.75rem; padding: 0.3rem 0.85rem; background: var(--losa) var(--brillo); border: 2px solid var(--control); color: var(--hueso); text-decoration: none; }
+  .idioma:hover, .idioma:focus-visible { background-color: var(--losa-clara); border-color: var(--acento); }
+  nav { width: 100%; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 0 0.25rem; }
+  .icono { flex: none; width: 28px; height: 28px; }
+  nav a, .progreso { display: flex; align-items: center; gap: 0.4rem; padding: 0.55rem 0.5rem; color: var(--ceniza); text-decoration: none; border-bottom: 3px solid transparent; }
+  nav a.activa, .progreso { color: var(--hueso); }
+  nav a:hover, .progreso:hover { color: var(--acento); }
+  nav a.activa, .progreso.activa { border-color: var(--acento); }
+  main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3rem) 4rem; }
+  main:focus { outline: none; }
+  footer { border-top: 4px solid var(--losa-clara); color: var(--ceniza); font-size: 0.9375rem; padding-block: 1.25rem; }
+  footer p { max-width: 72rem; }
+  @media (max-width: 40rem) {
+    /* El botón de idioma sube junto al logo para no gastar una línea. */
+    .progreso { order: 1; }
+    nav { order: 2; }
+    .barra { column-gap: 0.5rem; }
+    .marca { gap: 0.4rem; font-size: 1.6rem; }
+    .marca img { width: 44px; height: auto; }
+    .idioma { padding-inline: 0.6rem; }
+    nav .icono { display: none; }
+    nav ul { gap: 0 1.1rem; }
+    nav a { padding-inline: 0; }
+  }
+</style>

@@ -1,0 +1,222 @@
+---
+import Base from '../../layouts/Base.astro';
+import Estampa from '../../components/Estampa.astro';
+import { IDS_SECCION, NOMBRES, SECCIONES, guia, type Ficha, type Seccion } from '../../lib/secciones';
+import { TIPOS_CONSUMIBLE } from '../../content.config';
+import { SALAS, iconoSala, salasDe } from '../../lib/lugares';
+import { NOMBRE_VERSION, VERSIONES_CON_ICONO, iconoVersion } from '../../lib/versiones';
+
+export function getStaticPaths() {
+  return IDS_SECCION.map((seccion) => ({ params: { seccion }, props: { seccion } }));
+}
+
+interface Props { seccion: Seccion }
+const { seccion } = Astro.props;
+const { t, ruta, fichasDe } = guia(Astro.url);
+const titulo = t(SECCIONES[seccion].titulo), descripcion = t(SECCIONES[seccion].descripcion);
+const varios = t(NOMBRES[seccion].varios), ninguno = t(NOMBRES[seccion].ninguno);
+const fichas: Ficha[] = await fichasDe(seccion);
+
+interface Filtro { id: string; etiqueta: string; opciones: [valor: string, texto: string, icono?: string][] }
+const filtros: Filtro[] = [
+  { id: 'version', etiqueta: 'Añadido en', opciones: VERSIONES_CON_ICONO.map((v) => [v, NOMBRE_VERSION[v], iconoVersion(v)]) },
+];
+if (seccion === 'items') {
+  filtros.push(
+    { id: 'tipo', etiqueta: 'Tipo', opciones: [['pasivo', 'Pasivo'], ['activo', 'Activo']] },
+    { id: 'calidad', etiqueta: 'Calidad', opciones: ['4', '3', '2', '1', '0'].map((c) => [c, c]) },
+    { id: 'sala', etiqueta: 'Sala donde aparece (modo normal)', opciones: Object.entries(SALAS).map(([id, nombre]) => [id, nombre, iconoSala(id)]) },
+  );
+}
+if (seccion === 'consumibles') {
+  filtros.push({ id: 'tipo', etiqueta: 'Tipo', opciones: Object.entries(TIPOS_CONSUMIBLE) });
+}
+if (seccion === 'bestiario') {
+  filtros.push({ id: 'tipo', etiqueta: 'Tipo', opciones: [['jefe', 'Bosses'], ['miniboss', 'Minibosses'], ['enemigo', 'Enemigos']] });
+}
+if (seccion === 'personajes') {
+  filtros.push({ id: 'tipo', etiqueta: 'Tipo', opciones: [['normal', 'Normales'], ['corrupto', 'Corruptos']] });
+}
+
+function tipoDe(f: Ficha) {
+  if (f.collection === 'personajes') return f.data.corrupto ? 'corrupto' : 'normal';
+  if (f.collection === 'items' || f.collection === 'consumibles' || f.collection === 'bestiario') return f.data.tipo;
+  return undefined;
+}
+
+// Cada tipo lleva la imagen de su primera ficha.
+for (const opcion of filtros.find((f) => f.id === 'tipo')?.opciones ?? []) {
+  opcion[2] = fichas.find((f) => tipoDe(f) === opcion[0])?.data.imagen;
+}
+
+/** Nombres por los que se encuentra la ficha. La de las píldoras responde al de cualquiera de ellas. */
+function nombresDe(f: Ficha) {
+  const nombres = [f.data.nombre, 'nombreEs' in f.data && f.data.nombreEs];
+  if (f.collection === 'consumibles') nombres.push(...f.data.pildoras.flatMap((p) => [p.nombre, p.nombreEs ?? '']));
+  return nombres.filter(Boolean).join(' ');
+}
+
+// Los desafíos y logros se entienden por su texto; el resto, por su imagen.
+const enFilas = seccion === 'desafios' || seccion === 'logros';
+---
+
+<Base titulo={titulo} descripcion={descripcion}>
+  <h1>{titulo}</h1>
+  <p class="tenue intro">{descripcion}</p>
+  {fichas.some((f) => f.data.ejemplo) && <p class="aviso">{t('Aquí hay datos de ejemplo que todavía no son del juego.')}</p>}
+
+  {fichas.length === 0 ? <p>{t('Todavía no hay {varios} en esta sección.', { varios })}</p> : (
+    <>
+      <form id="filtros" role="search" aria-label={t('Filtrar {titulo}', { titulo: titulo.toLowerCase() })} hidden>
+        <label class="buscar">{t(['items', 'trinkets', 'consumibles', 'personajes', 'bestiario'].includes(seccion) ? 'Buscar por nombre (inglés o español) o número' : 'Buscar por nombre o número')}
+          <input type="search" name="q" autocomplete="off" />
+        </label>
+        <button type="reset">{t('Quitar filtros')}</button>
+        <details id="mas-filtros" open>
+          <summary>{t('Filtros')}</summary>
+          <div class="grupos">
+            {filtros.map((f) => (
+              <fieldset>
+                <legend>{t(f.etiqueta)}</legend>
+                <div class="opciones">
+                  {[['', f.id === 'version' || f.id === 'tipo' ? 'Todos' : 'Todas'] as Filtro['opciones'][number], ...f.opciones].map(([valor, texto, icono]) => (
+                    <label class="opcion">
+                      <input type="radio" name={f.id} value={valor} checked={valor === ''} />
+                      {icono && <img src={icono} alt="" width="24" height="24" />}
+                      {f.id === 'calidad' && valor ? <span class={`calidad calidad-${valor}`}>{texto}</span> : f.id === 'version' && valor ? texto : t(texto)}
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            ))}
+          </div>
+        </details>
+      </form>
+      <p id="recuento" class="tenue" role="status" data-varios={varios} data-parte={t('{n} de {total}')}>{fichas.length} {varios}</p>
+      <p id="vacio" class="aviso" hidden>{t('{ninguno} coincide. Prueba con otro nombre o quita algún filtro.', { ninguno })}</p>
+
+      <ul id="fichas" class={enFilas ? 'filas' : 'casillas'}>
+        {fichas.map((f) => (
+          <li
+            data-nombre={nombresDe(f)}
+            data-numero={f.data.numero}
+            data-version={f.data.anadidoEn}
+            data-tipo={tipoDe(f)}
+            data-calidad={f.collection === 'items' ? String(f.data.calidad) : undefined}
+            data-sala={f.collection === 'items' ? salasDe(f.data.dondeSeObtiene).join(' ') : undefined}
+          >
+            <a class="losa" href={ruta(seccion, f.id)}>
+              <Estampa ficha={f} tamano={seccion === 'logros' ? 64 : enFilas ? 40 : 56} />
+              <span class="nombre">{f.data.nombre}</span>
+              {enFilas && <span class="tenue resumen">{(f.collection === 'logros' && f.data.comoSeConsigue) || f.data.resumen}</span>}
+              <span class="numero"><span class="solo-lector">{t('Número')} </span>{f.data.numero}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filtros');
+  const recuento = document.querySelector<HTMLElement>('#recuento');
+  const vacio = document.querySelector<HTMLElement>('#vacio');
+  const fichas = [...document.querySelectorAll<HTMLElement>('#fichas > li')];
+
+  const masFiltros = document.querySelector<HTMLDetailsElement>('#mas-filtros');
+
+  if (form && recuento && vacio && masFiltros) {
+    const { varios, parte = '' } = recuento.dataset;
+    const normalizar = (t: string) => t.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().trim();
+    const nombres = new Map(fichas.map((li) => [li, normalizar(li.dataset.nombre ?? '')]));
+
+    const filtrar = () => {
+      const datos = [...new FormData(form)].map(([k, v]) => [k, String(v)]).filter(([, v]) => v);
+      let visibles = 0;
+      for (const li of fichas) {
+        const coincide = datos.every(([campo, valor]) =>
+          campo === 'q'
+            ? nombres.get(li)!.includes(normalizar(valor)) || li.dataset.numero === valor.trim()
+            : (li.dataset[campo] ?? '').split(' ').includes(valor), // un item puede salir en varias salas
+        );
+        li.hidden = !coincide;
+        if (coincide) visibles++;
+      }
+      recuento.textContent = visibles === fichas.length ? `${visibles} ${varios}` : `${parte.replace('{n}', String(visibles)).replace('{total}', String(fichas.length))} ${varios}`;
+      vacio.hidden = visibles > 0;
+      // Los filtros se guardan en la dirección: se conservan al volver atrás y se pueden compartir.
+      const consulta = new URLSearchParams(datos).toString();
+      history.replaceState(null, '', consulta ? `?${consulta}` : location.pathname);
+    };
+
+    for (const [campo, valor] of new URLSearchParams(location.search)) {
+      const control = form.elements.namedItem(campo);
+      if (control instanceof HTMLInputElement) control.value = valor;
+      if (control instanceof RadioNodeList) control.value = valor;
+    }
+    // En el móvil los filtros empiezan plegados, salvo que ya haya alguno puesto.
+    const movil = matchMedia('(max-width: 40rem)');
+    const plegar = () => { masFiltros.open = !movil.matches || [...new FormData(form)].some(([k, v]) => k !== 'q' && v); };
+    movil.addEventListener('change', plegar);
+    plegar();
+    form.hidden = false;
+    form.addEventListener('input', filtrar);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () => setTimeout(filtrar));
+    filtrar();
+  }
+</script>
+
+<style>
+  .intro { margin-block: 0.5rem 1.25rem; }
+  form, .grupos { display: flex; flex-wrap: wrap; align-items: end; gap: 0.75rem 1.5rem; }
+  form { margin-top: 1.25rem; }
+  details { flex: 1 1 100%; min-width: 0; }
+  summary { display: none; }
+  .buscar { flex: 1 1 60%; display: grid; gap: 0.25rem; }
+  .buscar, legend { font-size: 0.9375rem; color: var(--ceniza); }
+  fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  legend { padding: 0; margin-bottom: 0.25rem; }
+  .opciones { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .opcion { position: relative; display: flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.3rem 0.75rem; white-space: nowrap; background: var(--pared); border: 2px solid var(--junta); cursor: pointer; }
+  .opcion img { object-fit: contain; image-rendering: pixelated; }
+  .opcion input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+  .opcion:hover { background: var(--losa); border-color: var(--acento); }
+  .opcion:has(:checked) { background: var(--losa-clara); border-color: var(--acento); box-shadow: inset 0 -3px 0 var(--acento); }
+  .opcion:has(:focus-visible) { outline: 3px solid var(--acento); outline-offset: 2px; }
+  .buscar input, button { min-height: 2.75rem; width: 100%; padding: 0.4rem 0.75rem; font: inherit; font-size: 1rem; color: var(--hueso); background: var(--pared); border: 2px solid var(--control); border-radius: 0; }
+  button { width: auto; background: var(--losa) var(--brillo); box-shadow: var(--relieve); cursor: pointer; }
+  button:hover { background-color: var(--losa-clara); border-color: var(--acento); }
+  #recuento { margin-block: 1rem; }
+
+  .casillas { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.75rem, 1fr)); gap: 0.5rem; }
+  .casillas li, .filas li { display: grid; min-width: 0; }
+  .losa { position: relative; display: flex; align-items: center; background: var(--losa) var(--brillo); box-shadow: var(--relieve); border: 2px solid var(--junta); color: var(--hueso); text-decoration: none; }
+  .losa:hover, .losa:focus-visible { background-color: var(--losa-clara); border-color: var(--acento); }
+  .numero { color: var(--ceniza); font-size: 0.875rem; }
+  .nombre { overflow-wrap: anywhere; line-height: 1.25; }
+  .casillas .losa { flex-direction: column; gap: 0.6rem; padding: 1.75rem 0.4rem 0.75rem; text-align: center; font-size: 0.9375rem; }
+  .casillas .numero { position: absolute; top: 0.2rem; left: 0.45rem; }
+
+  .filas { display: grid; gap: 0.5rem; }
+  .filas .losa { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0 1rem; padding: 0.75rem 1rem; }
+  .filas .losa > :global(:first-child) { grid-row: 1 / 3; }
+  .filas .nombre { font-weight: 700; }
+  .filas .resumen { grid-column: 2; grid-row: 2; }
+  .filas .numero { grid-column: 3; grid-row: 1 / 3; }
+  .filas .resumen { overflow-wrap: anywhere; }
+  @media (max-width: 40rem) {
+    /* En el móvil cada filtro ocupa una sola línea, que se desliza de lado. */
+    summary { display: list-item; min-height: 2.75rem; padding: 0.5rem 0.75rem; background: var(--losa) var(--brillo); border: 2px solid var(--junta); cursor: pointer; }
+    [open] summary { margin-bottom: 0.75rem; }
+    .buscar, fieldset { flex: 1 1 100%; }
+    .opciones { flex-wrap: nowrap; overflow-x: auto; padding: 0.3rem 0.3rem 0.5rem; scrollbar-width: thin; scrollbar-color: var(--control) transparent; }
+    .opcion { flex: none; }
+  }
+  @media (max-width: 26rem) {
+    .filas .losa { gap: 0 0.75rem; padding: 0.6rem; }
+    /* !important: el tamaño normal va escrito en la propia etiqueta. */
+    .filas .losa > :global(.nota) { width: 72px !important; height: 48px !important; }
+  }
+</style>

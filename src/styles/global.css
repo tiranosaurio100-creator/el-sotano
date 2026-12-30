@@ -1,0 +1,82 @@
+:root {
+  color-scheme: dark;
+  --pared: #15100f;
+  --suelo: #231c1a;
+  --losa: #332925;
+  --losa-clara: #3b2f29;
+  --junta: #64524a;
+  --control: #927d6f;
+  --hueso: #f1e6d0;
+  --ceniza: #c0b09b;
+  /* Dorado: enlaces, lo seleccionado y lo que se señala con el ratón o el teclado. */
+  --acento: #f7c948;
+  /* Marrón claro de las flechas para cambiar de página. */
+  --cuero: #c08a55;
+  --jefe: #f0857a;
+  /* Volumen de las piezas: luz arriba a la izquierda y sombra abajo a la derecha. */
+  --brillo: linear-gradient(160deg, rgb(255 226 190 / 0.09), transparent 45%, rgb(0 0 0 / 0.16));
+  --relieve: inset 3px 3px 0 rgb(255 226 190 / 0.07), inset -3px -3px 0 rgb(0 0 0 / 0.25), 0 5px 0 rgb(0 0 0 / 0.35);
+  --pixel: 'Jersey 15', 'Courier New', monospace;
+  --texto: 'Atkinson Hyperlegible', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { background: var(--suelo) url('../assets/suelo.svg') center top / 256px; }
+
+/* Luz de antorcha desde arriba y esquinas en penumbra. No se mueve al desplazarse. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 65% 60% at 50% 12%, rgb(255 178 96 / 0.11), transparent),
+    radial-gradient(ellipse 85% 85% at 50% 40%, transparent 45%, rgb(0 0 0 / 0.5));
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  color: var(--hueso);
+  font: 400 1.0625rem/1.6 var(--texto);
+}
+
+h1, h2, h3 { font-family: var(--pixel); font-weight: 400; line-height: 1.05; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.5rem, 1.9rem + 2.6vw, 4rem); }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.4rem; color: var(--ceniza); }
+p { margin: 0; max-width: 65ch; overflow-wrap: anywhere; }
+ul { margin: 0; padding: 0; list-style: none; }
+a { color: var(--acento); text-underline-offset: 0.2em; }
+a:hover { color: var(--hueso); }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+
+.ancho { width: 100%; max-width: 72rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2rem); }
+.tenue { color: var(--ceniza); }
+.saltar { position: absolute; left: 1rem; top: -5rem; z-index: 1; padding: 0.5rem 1rem; background: var(--hueso); color: var(--pared); }
+.saltar:focus { top: 1rem; }
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.aviso { border: 2px dashed var(--control); padding: 0.6rem 1rem; background: rgb(0 0 0 / 0.25); color: var(--ceniza); max-width: none; }
+
+/* Calidad de un item, de 0 a 4. */
+.calidad { display: inline-grid; place-items: center; min-width: 1.75rem; height: 1.75rem; font-weight: 700; line-height: 1; color: var(--tono); border: 2px solid; background: rgb(0 0 0 / 0.3); }
+.calidad-0 { --tono: #b5aaa0; }
+.calidad-1 { --tono: #a9cbe8; }
+.calidad-2 { --tono: #2fd6c8; }
+.calidad-3 { --tono: #c3a2ee; }
+.calidad-4 { --tono: #ff5cc8; }
+
+table { width: 100%; border-collapse: collapse; }
+thead th { color: var(--ceniza); font-weight: 400; }
+th, td { padding: 0.75rem 1rem 0.75rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--junta); overflow-wrap: anywhere; }
+thead th:first-child { width: 38%; }
+.modo { display: block; font-weight: 400; }
+.desbloqueo + .desbloqueo { margin-top: 1rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  a { transition: background-color 0.12s, border-color 0.12s, color 0.12s; }
+}

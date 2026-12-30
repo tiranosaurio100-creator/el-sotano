@@ -1,0 +1,87 @@
+---
+import Base from './Base.astro';
+import Estampa from '../components/Estampa.astro';
+import Flecha from '../components/Flecha.astro';
+import Volver from '../components/Volver.astro';
+import { NOMBRES, SECCIONES, guia, type Ficha } from '../lib/secciones';
+import { NOMBRE_VERSION, iconoVersion } from '../lib/versiones';
+
+interface Props {
+  ficha: Ficha;
+  anterior?: Ficha;
+  siguiente?: Ficha;
+  /** Datos cortos que van bajo la imagen. */
+  datos?: { nombre: string; valor: string; clase?: string }[];
+  /** Segunda imagen, junto a la principal. */
+  retrato?: string;
+  tituloEstadisticas?: string;
+  estadisticas?: { nombre: string; valor: string }[];
+}
+const { t, ruta } = guia(Astro.url);
+const { ficha, anterior, siguiente, datos = [], retrato, tituloEstadisticas = t('Estadísticas'), estadisticas = [] } = Astro.props;
+const seccion = SECCIONES[ficha.collection];
+const vecinos = t('{uno} anterior y siguiente', { uno: t(NOMBRES[ficha.collection].uno) });
+const lista: NonNullable<Props['datos']> = [{ nombre: t('Número'), valor: String(ficha.data.numero) }, ...datos];
+const version = ficha.data.anadidoEn;
+const cruz = iconoVersion(version);
+---
+
+<Base titulo={ficha.data.nombre} descripcion={[ficha.data.nombre, ficha.data.resumen].filter(Boolean).join(': ')}>
+  <Volver href={ruta(ficha.collection)} texto={t(seccion.titulo)} seccion={ficha.collection} />
+  {ficha.data.ejemplo && <p class="aviso">{t('Página de ejemplo: el texto y los números no son datos del juego.')}</p>}
+
+  <article>
+    <header>
+      <h1>{ficha.data.nombre}</h1>
+      {ficha.data.resumen && <p class="tenue">{ficha.data.resumen}</p>}
+    </header>
+    <aside aria-label={t('Datos básicos')}>
+      <div class="marco"><Estampa ficha={ficha} tamano={retrato ? 96 : 120} />{retrato && <img src={retrato} alt="" width="96" height="96" />}</div>
+      <dl>
+        {lista.map((d) => <div><dt>{d.nombre}</dt><dd>{d.clase ? <span class={d.clase}>{d.valor}</span> : d.valor}</dd></div>)}
+        <div><dt>{t('Añadido en')}</dt><dd class="version">{cruz && <img src={cruz} alt="" width="20" height="24" />}{NOMBRE_VERSION[version]}</dd></div>
+      </dl>
+      {estadisticas.length > 0 && (
+        <>
+          <h2>{tituloEstadisticas}</h2>
+          <dl>{estadisticas.map((d) => <div><dt>{d.nombre}</dt><dd>{d.valor}</dd></div>)}</dl>
+        </>
+      )}
+    </aside>
+    <div class="cuerpo"><slot /></div>
+  </article>
+
+  <nav aria-label={vecinos[0].toUpperCase() + vecinos.slice(1)}>
+    {anterior && <a href={ruta(anterior.collection, anterior.id)} rel="prev"><Flecha hacia="izquierda" /><Estampa ficha={anterior} tamano={40} /><span class="nombre"><span class="solo-lector">{t('Anterior')}: </span>{anterior.data.nombre}</span></a>}
+    {siguiente && <a class="siguiente" href={ruta(siguiente.collection, siguiente.id)} rel="next"><span class="nombre"><span class="solo-lector">{t('Siguiente')}: </span>{siguiente.data.nombre}</span><Estampa ficha={siguiente} tamano={40} /><Flecha hacia="derecha" /></a>}
+  </nav>
+</Base>
+
+<style>
+  article { --velo: rgb(12 8 7 / 0.5); background: var(--velo); box-shadow: 0 0 0 1rem var(--velo); display: grid; grid-template-columns: 17rem minmax(0, 1fr); grid-template-areas: 'lado cabeza' 'lado cuerpo'; grid-template-rows: auto 1fr; gap: 2rem clamp(1.5rem, 5vw, 4rem); margin-top: 2.25rem; }
+  header { grid-area: cabeza; }
+  header p { margin-top: 0.5rem; font-size: 1.1875rem; }
+  aside { grid-area: lado; align-self: start; }
+  .cuerpo { grid-area: cuerpo; min-width: 0; }
+  .marco img { object-fit: contain; image-rendering: pixelated; }
+  .marco { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; padding: 1.75rem; background: radial-gradient(circle at 50% 42%, rgb(255 190 120 / 0.24), transparent 62%) var(--losa); box-shadow: var(--relieve); border: 4px solid var(--junta); }
+  aside h2 { margin-top: 1.75rem; }
+  dl { margin: 0.75rem 0 0; }
+  dl div { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.45rem; border-bottom: 1px solid var(--junta); }
+  dt { color: var(--ceniza); }
+  dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+  .version { display: flex; align-items: center; gap: 0.5rem; }
+  .version img { object-fit: contain; image-rendering: pixelated; }
+  nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 3.5rem; padding-top: 1.25rem; border-top: 4px solid var(--losa-clara); }
+  nav a { display: flex; align-items: center; gap: 0.9rem; min-height: 4rem; padding: 0.6rem 1rem; background: var(--losa) var(--brillo); box-shadow: var(--relieve); border: 2px solid var(--junta); color: var(--hueso); text-decoration: none; }
+  nav a:hover, nav a:focus-visible { background-color: var(--losa-clara); border-color: var(--acento); --flecha: var(--acento); }
+  .nombre { min-width: 0; overflow-wrap: anywhere; line-height: 1.25; }
+  .siguiente { grid-column: 2; justify-content: end; text-align: right; }
+  @media (max-width: 34rem) {
+    nav { grid-template-columns: minmax(0, 1fr); }
+    .siguiente { grid-column: 1; }
+  }
+  @media (max-width: 48rem) {
+    article { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'cabeza' 'lado' 'cuerpo'; grid-template-rows: none; gap: 1.5rem; }
+  }
+</style>

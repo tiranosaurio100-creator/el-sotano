@@ -1,0 +1,8 @@
+---
+import Pagina from '../../items/[id].astro';
+import { rutasDe } from '../../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('items', 'en');
+---
+
+<Pagina {...Astro.props} />

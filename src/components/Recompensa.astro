@@ -1,0 +1,30 @@
+---
+import { guia, type Ficha } from '../lib/secciones';
+import Enlaces from './Enlaces.astro';
+
+/** Lo que da un logro y, si se pide, el enlace al propio logro. */
+interface Props { logro: { collection: 'logros'; id: string }; conLogro?: boolean }
+const { t, buscar } = guia(Astro.url);
+const { conLogro = true } = Astro.props;
+const logro = await buscar(Astro.props.logro);
+
+const fichas: Ficha[] = [];
+const otros: string[] = [];
+for (const premio of logro.data.desbloquea) {
+  if (premio.tipo === 'otro') otros.push(premio.texto);
+  else fichas.push(await buscar<typeof premio.ficha.collection>(premio.ficha));
+}
+---
+
+<div>
+  {fichas.length > 0 && <Enlaces fichas={fichas} />}
+  {otros.map((texto) => <p>{texto}</p>)}
+  {fichas.length + otros.length === 0 && (
+    <p>{logro.data.resumen || t('Solo el logro.')}</p>
+  )}
+  {conLogro && <Enlaces fichas={[logro]} discreto />}
+</div>
+
+<style>
+  div { display: grid; gap: 0.4rem; justify-items: start; }
+</style>

@@ -1,0 +1,3027 @@
+[
+  {
+    "id": "swallowed-penny",
+    "nombre": "Swallowed Penny",
+    "nombreEs": "Moneda Tragada",
+    "numero": 1,
+    "resumen": "¡Gulp!",
+    "resumenEn": "Gulp!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "swallowed-penny",
+    "efectos": [
+      "Suelta 1 moneda cada vez que Isaac recibe daño."
+    ],
+    "imagen": "/img/trinkets/1.png"
+  },
+  {
+    "id": "petrified-poop",
+    "nombre": "Petrified Poop",
+    "nombreEs": "Popó Petrificado",
+    "numero": 2,
+    "resumen": "¿Se siente con suerte?",
+    "resumenEn": "It feels lucky?",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al destruir una caca hay un 50 % de probabilidad de que salga un objeto."
+    ],
+    "imagen": "/img/trinkets/2.png"
+  },
+  {
+    "id": "aaa-battery",
+    "nombre": "AAA Battery",
+    "nombreEs": "Batería AAA",
+    "numero": 3,
+    "resumen": "Algo de carga",
+    "resumenEn": "Trickle charge",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Tu item activo necesita 1 carga menos: la última se completa sola."
+    ],
+    "imagen": "/img/trinkets/3.png"
+  },
+  {
+    "id": "broken-remote",
+    "nombre": "Broken Remote",
+    "nombreEs": "Control Remoto Roto",
+    "numero": 4,
+    "resumen": "Está roto",
+    "resumenEn": "It's broken",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cada vez que usas tu item activo, también te teletransporta a una sala al azar."
+    ],
+    "imagen": "/img/trinkets/4.png"
+  },
+  {
+    "id": "purple-heart",
+    "nombre": "Purple Heart",
+    "nombreEs": "Corazón Purpura",
+    "numero": 5,
+    "resumen": "+ Desafío",
+    "resumenEn": "Challenge up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aparecen más enemigos y bosses campeones.",
+      "Los campeones tienen un 50 % de probabilidad de soltar su premio especial, y sueltan el doble."
+    ],
+    "imagen": "/img/trinkets/5.png"
+  },
+  {
+    "id": "broken-magnet",
+    "nombre": "Broken Magnet",
+    "nombreEs": "Imán Roto",
+    "numero": 6,
+    "resumen": "Parece que sirve",
+    "resumenEn": "It kinda works",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Atrae las monedas hacia Isaac."
+    ],
+    "imagen": "/img/trinkets/6.png"
+  },
+  {
+    "id": "rosary-bead",
+    "nombre": "Rosary Bead",
+    "nombreEs": "Cuenta de rosario",
+    "numero": 7,
+    "resumen": "+ Fe",
+    "resumenEn": "Faith up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cuando iba a aparecer una sala del diablo, aparece una del ángel en su lugar.",
+      "Es más fácil encontrar The Bible."
+    ],
+    "imagen": "/img/trinkets/7.png"
+  },
+  {
+    "id": "cartridge",
+    "nombre": "Cartridge",
+    "nombreEs": "Cartucho",
+    "numero": 8,
+    "resumen": "Recuerdo esto",
+    "resumenEn": "I remember these",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recibir daño hay un 5 % de probabilidad de activar The Gamekid: Isaac es invencible unos segundos y daña al contacto."
+    ],
+    "imagen": "/img/trinkets/8.png"
+  },
+  {
+    "id": "pulse-worm",
+    "nombre": "Pulse Worm",
+    "nombreEs": "Gusano de Pulso",
+    "numero": 9,
+    "resumen": "¡Wub wub!",
+    "resumenEn": "Wub wub!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas crecen y encogen mientras avanzan."
+    ],
+    "imagen": "/img/trinkets/9.png"
+  },
+  {
+    "id": "wiggle-worm",
+    "nombre": "Wiggle Worm",
+    "nombreEs": "Gusano Ondulante",
+    "numero": 10,
+    "resumen": "¡Wiggle waggle!",
+    "resumenEn": "Wiggle waggle!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas avanzan en ondas y atraviesan obstáculos.",
+      "Lágrimas +0,4."
+    ],
+    "imagen": "/img/trinkets/10.png"
+  },
+  {
+    "id": "ring-worm",
+    "nombre": "Ring Worm",
+    "nombreEs": "Gusano Circular",
+    "numero": 11,
+    "resumen": "¡Woop woop!",
+    "resumenEn": "Woop woop!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas avanzan haciendo espirales rápidas y atraviesan obstáculos.",
+      "Lágrimas +0,4."
+    ],
+    "imagen": "/img/trinkets/11.png"
+  },
+  {
+    "id": "flat-worm",
+    "nombre": "Flat Worm",
+    "nombreEs": "Gusano plano",
+    "numero": 12,
+    "resumen": "¡Blub blub!",
+    "resumenEn": "Blub blub!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas son un 50 % más anchas y empujan un poco más."
+    ],
+    "imagen": "/img/trinkets/12.png"
+  },
+  {
+    "id": "store-credit",
+    "nombre": "Store Credit",
+    "nombreEs": "Crédito de Tienda",
+    "numero": 13,
+    "resumen": "¡SÍ!",
+    "resumenEn": "YES!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "store-credit",
+    "efectos": [
+      "Tu próxima compra en la tienda es gratis.",
+      "Se gasta al comprar."
+    ],
+    "imagen": "/img/trinkets/13.png"
+  },
+  {
+    "id": "callus",
+    "nombre": "Callus",
+    "nombreEs": "Callo",
+    "numero": 14,
+    "resumen": "Tus pies se sienten fuertes",
+    "resumenEn": "Your feet feel stronger",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Isaac no recibe daño de los pinchos ni de los charcos del suelo."
+    ],
+    "imagen": "/img/trinkets/14.png"
+  },
+  {
+    "id": "lucky-rock",
+    "nombre": "Lucky Rock",
+    "nombreEs": "Roca de la suerte",
+    "numero": 15,
+    "resumen": "Hay algo dentro",
+    "resumenEn": "There's something inside it",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "lucky-rock",
+    "efectos": [
+      "Las rocas y otros obstáculos pueden soltar 1 moneda al romperse."
+    ],
+    "imagen": "/img/trinkets/15.png"
+  },
+  {
+    "id": "moms-toenail",
+    "nombre": "Mom's Toenail",
+    "nombreEs": "Uña del pie de Mamá",
+    "numero": 16,
+    "resumen": "???",
+    "resumenEn": "???",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Si sueltas el trinket durante un combate, el pie de Mom pisa ese lugar."
+    ],
+    "imagen": "/img/trinkets/16.png"
+  },
+  {
+    "id": "black-lipstick",
+    "nombre": "Black Lipstick",
+    "nombreEs": "Labial negro",
+    "numero": 17,
+    "resumen": "+ Maldad",
+    "resumenEn": "Evil up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "black-lipstick",
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de encontrar corazones negros."
+    ],
+    "imagen": "/img/trinkets/17.png"
+  },
+  {
+    "id": "bible-tract",
+    "nombre": "Bible Tract",
+    "nombreEs": "Folleto Biblico",
+    "numero": 18,
+    "resumen": "+ Fe",
+    "resumenEn": "Faith up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 3 % la probabilidad de encontrar corazones eternos."
+    ],
+    "imagen": "/img/trinkets/18.png"
+  },
+  {
+    "id": "paper-clip",
+    "nombre": "Paper Clip",
+    "nombreEs": "Clip de Papel",
+    "numero": 19,
+    "resumen": "Maestro en abrir cerraduras",
+    "resumenEn": "Master of lockpicking",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Abre los cofres cerrados sin gastar llaves."
+    ],
+    "imagen": "/img/trinkets/19.png"
+  },
+  {
+    "id": "monkey-paw",
+    "nombre": "Monkey Paw",
+    "nombreEs": "Pata de Mono",
+    "numero": 20,
+    "resumen": "Deseo complido",
+    "resumenEn": "Wish granted",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cuando Isaac se queda con medio corazón, aparece 1 corazón negro.",
+      "Se gasta tras activarse 3 veces."
+    ],
+    "imagen": "/img/trinkets/20.png"
+  },
+  {
+    "id": "mysterious-paper",
+    "nombre": "Mysterious Paper",
+    "nombreEs": "Papel misterioso",
+    "numero": 21,
+    "resumen": "???",
+    "resumenEn": "???",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "mysterious-paper",
+    "efectos": [
+      "Al recibir daño, activa el efecto de The Polaroid, The Negative, Missing Poster o A Missing Page."
+    ],
+    "dondeSeObtiene": [
+      "Al coger el item Divorce Papers",
+      "También al azar, como el resto de trinkets"
+    ],
+    "imagen": "/img/trinkets/21.png"
+  },
+  {
+    "id": "daemons-tail",
+    "nombre": "Daemon's Tail",
+    "nombreEs": "Cola de Demonio",
+    "numero": 22,
+    "resumen": "+ Maldad",
+    "resumenEn": "Evil up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "daemons-tail",
+    "efectos": [
+      "El 80 % de los corazones que aparecen se convierten en llaves.",
+      "El resto son corazones negros."
+    ],
+    "imagen": "/img/trinkets/22.png"
+  },
+  {
+    "id": "missing-poster",
+    "nombre": "Missing Poster",
+    "nombreEs": "Cartel de Desaparecido",
+    "numero": 23,
+    "resumen": "???",
+    "resumenEn": "???",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "the-lost-poster",
+    "efectos": [
+      "Tiene un 33 % de probabilidad de mostrar dónde está la sala supersecreta.",
+      "Si mueres en una sala de sacrificio mientras lo llevas, avanzas para desbloquear a The Lost.",
+      "Con The Lost ya desbloqueado, al morir revives como él y el trinket se gasta."
+    ],
+    "imagen": "/img/trinkets/23.png"
+  },
+  {
+    "id": "butt-penny",
+    "nombre": "Butt Penny",
+    "nombreEs": "Moneda de Trasero",
+    "numero": 24,
+    "resumen": "Repleto de gas",
+    "resumenEn": "Wealth of gas",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recoger una moneda, Isaac se tira un pedo que envenena a los enemigos cercanos.",
+      "Las cacas sueltan monedas un 20 % más a menudo."
+    ],
+    "imagen": "/img/trinkets/24.png"
+  },
+  {
+    "id": "mysterious-candy",
+    "nombre": "Mysterious Candy",
+    "nombreEs": "Dulce misterioso",
+    "numero": 25,
+    "resumen": "Oh, oh...",
+    "resumenEn": "Uh-oh!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cada 30 segundos, Isaac se tira un pedo o deja una caca."
+    ],
+    "imagen": "/img/trinkets/25.png"
+  },
+  {
+    "id": "hook-worm",
+    "nombre": "Hook Worm",
+    "nombreEs": "Gusano Cuadrado",
+    "numero": 26,
+    "resumen": "¡Zip zoop!",
+    "resumenEn": "Zip zoop!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas avanzan en zigzag, con giros en ángulo recto, y atraviesan obstáculos.",
+      "Lágrimas +0,4 y más alcance."
+    ],
+    "imagen": "/img/trinkets/26.png"
+  },
+  {
+    "id": "whip-worm",
+    "nombre": "Whip Worm",
+    "nombreEs": "Gusano Fugáz",
+    "numero": 27,
+    "resumen": "¡Wooosh!",
+    "resumenEn": "Wooosh!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Velocidad de disparo +0,5."
+    ],
+    "imagen": "/img/trinkets/27.png"
+  },
+  {
+    "id": "broken-ankh",
+    "nombre": "Broken Ankh",
+    "nombreEs": "Anj roto",
+    "numero": 28,
+    "resumen": "¿Vida eterna?",
+    "resumenEn": "Eternal life?",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "broken-ankh",
+    "efectos": [
+      "Al morir hay un 22 % de probabilidad de revivir como ???."
+    ],
+    "imagen": "/img/trinkets/28.png"
+  },
+  {
+    "id": "fish-head",
+    "nombre": "Fish Head",
+    "nombreEs": "Cabeza de Pez",
+    "numero": 29,
+    "resumen": "Apesta",
+    "resumenEn": "It stinks",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aparece una mosca azul cada vez que Isaac recibe daño."
+    ],
+    "imagen": "/img/trinkets/29.png"
+  },
+  {
+    "id": "pinky-eye",
+    "nombre": "Pinky Eye",
+    "nombreEs": "Ojo Rojo",
+    "numero": 30,
+    "resumen": "Disparos tóxicos",
+    "resumenEn": "Poison shots",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas tienen un 10 % de probabilidad de envenenar.",
+      "La probabilidad sube con la suerte: con 18 ocurre siempre."
+    ],
+    "imagen": "/img/trinkets/30.png"
+  },
+  {
+    "id": "push-pin",
+    "nombre": "Push Pin",
+    "nombreEs": "Chincheta",
+    "numero": 31,
+    "resumen": "Lágrimas perforantes",
+    "resumenEn": "Piercing shots",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Un 10 % de las lágrimas atraviesan enemigos y obstáculos.",
+      "La probabilidad sube con la suerte: con 18 ocurre siempre."
+    ],
+    "imagen": "/img/trinkets/31.png"
+  },
+  {
+    "id": "liberty-cap",
+    "nombre": "Liberty Cap",
+    "nombreEs": "Monguis",
+    "numero": 32,
+    "resumen": "Maréate con Fuzzy...",
+    "resumenEn": "Touch fuzzy, get dizzy",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "En cada sala hay un 25 % de probabilidad de tener el efecto de un item de setas al azar."
+    ],
+    "imagen": "/img/trinkets/32.png"
+  },
+  {
+    "id": "umbilical-cord",
+    "nombre": "Umbilical Cord",
+    "nombreEs": "Cordón umbilical",
+    "numero": 33,
+    "resumen": "Protección fetal",
+    "resumenEn": "Fetal protection",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Si entras en una sala con medio corazón rojo o menos, te acompaña Little Steven, que dispara lágrimas teledirigidas.",
+      "Al recibir daño hay un 30 % de probabilidad de que aparezca Gemini hasta el final de la sala. Sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/33.png"
+  },
+  {
+    "id": "childs-heart",
+    "nombre": "Child's Heart",
+    "nombreEs": "Corazón de niño",
+    "numero": 34,
+    "resumen": "Está llamando a sus hermanos",
+    "resumenEn": "It calls out to its brothers",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de que salgan corazones rojos al limpiar una sala.",
+      "Los cofres, las rocas marcadas y las máquinas destruidas tienen un 33 % de probabilidad de dar uno más."
+    ],
+    "imagen": "/img/trinkets/34.png"
+  },
+  {
+    "id": "curved-horn",
+    "nombre": "Curved Horn",
+    "nombreEs": "Cuerno Curvo",
+    "numero": 35,
+    "resumen": "+ Daño",
+    "resumenEn": "DMG up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "curved-horn",
+    "efectos": [
+      "Daño +2."
+    ],
+    "imagen": "/img/trinkets/35.png"
+  },
+  {
+    "id": "rusted-key",
+    "nombre": "Rusted Key",
+    "nombreEs": "Llave oxidada",
+    "numero": 36,
+    "resumen": "¿Se siente con suerte?",
+    "resumenEn": "It feels lucky?",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de que salgan llaves al limpiar una sala.",
+      "Los cofres, las rocas marcadas y las máquinas destruidas tienen un 33 % de probabilidad de dar una más."
+    ],
+    "imagen": "/img/trinkets/36.png"
+  },
+  {
+    "id": "goat-hoof",
+    "nombre": "Goat Hoof",
+    "nombreEs": "Pezuña de cabra",
+    "numero": 37,
+    "resumen": "+ Velocidad",
+    "resumenEn": "Speed up",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Velocidad +0,15."
+    ],
+    "imagen": "/img/trinkets/37.png"
+  },
+  {
+    "id": "moms-pearl",
+    "nombre": "Mom's Pearl",
+    "nombreEs": "Perla de Mamá",
+    "numero": 38,
+    "resumen": "Emana pureza",
+    "resumenEn": "It emanates purity",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de encontrar corazones de alma, negros y de hueso."
+    ],
+    "imagen": "/img/trinkets/38.png"
+  },
+  {
+    "id": "cancer",
+    "nombre": "Cancer",
+    "nombreEs": "Cáncer",
+    "numero": 39,
+    "resumen": "¡Sí, cáncer!",
+    "resumenEn": "Yay, cancer!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta la cadencia, incluso por encima del límite normal."
+    ],
+    "imagen": "/img/trinkets/39.png"
+  },
+  {
+    "id": "red-patch",
+    "nombre": "Red Patch",
+    "nombreEs": "Parche rojo",
+    "numero": 40,
+    "resumen": "Tu ira aumenta",
+    "resumenEn": "Your rage grows",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recibir daño hay un 20 % de probabilidad de ganar daño +1,8 durante la sala actual.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/40.png"
+  },
+  {
+    "id": "match-stick",
+    "nombre": "Match Stick",
+    "nombreEs": "Fósforo",
+    "numero": 41,
+    "resumen": "Sabe a quemado",
+    "resumenEn": "Tastes like burning",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de que salgan bombas al limpiar una sala.",
+      "Los cofres, las rocas marcadas y las máquinas destruidas tienen un 33 % de probabilidad de dar una más.",
+      "Al cogerlo, quita el trinket Tick."
+    ],
+    "dondeSeObtiene": [
+      "Al coger el item Match Book",
+      "También al azar, como el resto de trinkets"
+    ],
+    "imagen": "/img/trinkets/41.png"
+  },
+  {
+    "id": "lucky-toe",
+    "nombre": "Lucky Toe",
+    "nombreEs": "Dedo de la Suerte",
+    "numero": 42,
+    "resumen": "+ Suerte",
+    "resumenEn": "Luck up!",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "lucky-toe",
+    "efectos": [
+      "Suerte +1.",
+      "Los cofres, las rocas marcadas y las máquinas destruidas tienen un 33 % de probabilidad de dar un objeto más."
+    ],
+    "imagen": "/img/trinkets/42.png"
+  },
+  {
+    "id": "cursed-skull",
+    "nombre": "Cursed Skull",
+    "nombreEs": "Cráneo maldito",
+    "numero": 43,
+    "resumen": "¿Está maldito...?",
+    "resumenEn": "Cursed?",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Si un golpe deja a Isaac con medio corazón, lo teletransporta a una sala al azar."
+    ],
+    "imagen": "/img/trinkets/43.png"
+  },
+  {
+    "id": "safety-cap",
+    "nombre": "Safety Cap",
+    "nombreEs": "Tapa de Seguridad",
+    "numero": 44,
+    "resumen": "No te lo tragues",
+    "resumenEn": "Don't swallow it",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de que salga una píldora al limpiar una sala.",
+      "Los cofres, las rocas marcadas y las máquinas destruidas tienen un 33 % de probabilidad de dar una más."
+    ],
+    "imagen": "/img/trinkets/44.png"
+  },
+  {
+    "id": "ace-of-spades",
+    "nombre": "Ace of Spades",
+    "nombreEs": "As de Espadas",
+    "numero": 45,
+    "resumen": "Cuestión de azar",
+    "resumenEn": "Luck of the draw",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de que salga una carta al limpiar una sala.",
+      "Los cofres, las rocas marcadas y las máquinas destruidas tienen un 33 % de probabilidad de dar una más."
+    ],
+    "imagen": "/img/trinkets/45.png"
+  },
+  {
+    "id": "isaacs-fork",
+    "nombre": "Isaac's Fork",
+    "nombreEs": "Tenedor de Isaac",
+    "numero": 46,
+    "resumen": "Devora a tu enemigo",
+    "resumenEn": "Consume thy enemy",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al limpiar una sala hay un 10 % de probabilidad de curar medio corazón rojo.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/46.png"
+  },
+  {
+    "id": "a-missing-page",
+    "nombre": "A Missing Page",
+    "nombreEs": "Una Página Faltante",
+    "numero": 48,
+    "resumen": "Irradia con poder",
+    "resumenEn": "It glows with power",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [
+      "necromancer"
+    ],
+    "efectos": [
+      "Al recibir daño hay un 5 % de probabilidad de hacer 80 de daño a toda la sala.",
+      "La probabilidad sube con la suerte.",
+      "También refuerza el efecto de The Necronomicon, Dry Baby y los corazones negros."
+    ],
+    "imagen": "/img/trinkets/48.png"
+  },
+  {
+    "id": "bloody-penny",
+    "nombre": "Bloody Penny",
+    "nombreEs": "Moneda Sangrienta",
+    "numero": 49,
+    "resumen": "Abundante de salud",
+    "resumenEn": "Wealth of health",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "blood-penny",
+    "efectos": [
+      "Al recoger una moneda hay un 25 % de probabilidad de que aparezca un corazón rojo.",
+      "Es más probable con las monedas de más valor."
+    ],
+    "imagen": "/img/trinkets/49.png"
+  },
+  {
+    "id": "burnt-penny",
+    "nombre": "Burnt Penny",
+    "nombreEs": "Moneda Quemada",
+    "numero": 50,
+    "resumen": "Abundante de caos",
+    "resumenEn": "Wealth of chaos",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "burnt-penny",
+    "efectos": [
+      "Al recoger una moneda hay un 25 % de probabilidad de que aparezca una bomba.",
+      "Es más probable con las monedas de más valor."
+    ],
+    "imagen": "/img/trinkets/50.png"
+  },
+  {
+    "id": "flat-penny",
+    "nombre": "Flat Penny",
+    "nombreEs": "Moneda Plana",
+    "numero": 51,
+    "resumen": "Abundante de respuestas",
+    "resumenEn": "Wealth of answers",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recoger una moneda hay un 25 % de probabilidad de que aparezca una llave.",
+      "Es más probable con las monedas de más valor."
+    ],
+    "imagen": "/img/trinkets/51.png"
+  },
+  {
+    "id": "counterfeit-penny",
+    "nombre": "Counterfeit Penny",
+    "nombreEs": "Moneda Falsificada",
+    "numero": 52,
+    "resumen": "Abundante de abundancia",
+    "resumenEn": "Wealth of wealth",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "counterfeit-coin",
+    "efectos": [
+      "Al recoger una moneda hay un 50 % de probabilidad de ganar 1 moneda más."
+    ],
+    "imagen": "/img/trinkets/52.png"
+  },
+  {
+    "id": "tick",
+    "nombre": "Tick",
+    "nombreEs": "Garrapata",
+    "numero": 53,
+    "resumen": "Bueno, parece que no saldrá",
+    "resumenEn": "Well, that's not coming off",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al entrar en la sala del boss, cura 1 corazón rojo y le quita al boss un 15 % de la vida.",
+      "No se puede soltar: solo se quita con Match Stick o A Lighter."
+    ],
+    "imagen": "/img/trinkets/53.png"
+  },
+  {
+    "id": "isaacs-head",
+    "nombre": "Isaac's Head",
+    "nombreEs": "Cabeza de Isaac",
+    "numero": 54,
+    "resumen": "Amigo muerto",
+    "resumenEn": "Dead friend",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "isaacs-head",
+    "efectos": [
+      "Da un familiar que dispara lágrimas que atraviesan a los enemigos, con 3,5 de daño."
+    ],
+    "imagen": "/img/trinkets/54.png"
+  },
+  {
+    "id": "maggys-faith",
+    "nombre": "Maggy's Faith",
+    "nombreEs": "La Fe de Maggy",
+    "numero": 55,
+    "resumen": "Regalo de fe",
+    "resumenEn": "Faith's reward",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "maggys-faith",
+    "efectos": [
+      "Da 1 corazón eterno al empezar cada piso."
+    ],
+    "imagen": "/img/trinkets/55.png"
+  },
+  {
+    "id": "judas-tongue",
+    "nombre": "Judas' Tongue",
+    "nombreEs": "Lengua de Judas",
+    "numero": 56,
+    "resumen": "Pago aceptado",
+    "resumenEn": "Payment received",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "judas-tongue",
+    "efectos": [
+      "Los tratos con el diablo que cuestan 2 corazones cuestan solo 1."
+    ],
+    "imagen": "/img/trinkets/56.png"
+  },
+  {
+    "id": "s-soul",
+    "nombre": "???'s Soul",
+    "nombreEs": "Alma de ???",
+    "numero": 57,
+    "resumen": "Amigo imaginario",
+    "resumenEn": "Imaginary friend",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "s-soul",
+    "efectos": [
+      "Da un familiar que rebota por la sala y dispara lágrimas teledirigidas que atraviesan obstáculos."
+    ],
+    "imagen": "/img/trinkets/57.png"
+  },
+  {
+    "id": "samsons-lock",
+    "nombre": "Samson's Lock",
+    "nombreEs": "Mechón de Sansón",
+    "numero": 58,
+    "resumen": "Tu ira se incrementa",
+    "resumenEn": "Your rage grows",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "samsons-lock",
+    "efectos": [
+      "Al matar a un enemigo hay un 6,66 % de probabilidad de ganar daño +0,5 durante la sala actual. Se acumula.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/58.png"
+  },
+  {
+    "id": "cains-eye",
+    "nombre": "Cain's Eye",
+    "nombreEs": "Ojo de Caín",
+    "numero": 59,
+    "resumen": "Observa tu destino",
+    "resumenEn": "May you see your destination",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "cains-eye",
+    "efectos": [
+      "Al empezar cada piso hay un 25 % de probabilidad de ver en el mapa los iconos de las salas.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/59.png"
+  },
+  {
+    "id": "eves-bird-foot",
+    "nombre": "Eve's Bird Foot",
+    "nombreEs": "Pata del Ave de Eva",
+    "numero": 60,
+    "resumen": "Venganza del más allá",
+    "resumenEn": "Revenge from beyond",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "eves-bird-foot",
+    "efectos": [
+      "Al matar a un enemigo hay un 5 % de probabilidad de que aparezca un pájaro que ataca a los demás.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/60.png"
+  },
+  {
+    "id": "the-left-hand",
+    "nombre": "The Left Hand",
+    "nombreEs": "La Mano izquierda",
+    "numero": 61,
+    "resumen": "Su camino da premios oscuros",
+    "resumenEn": "The left-hand path reaps dark rewards",
+    "anadidoEn": "rebirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "the-left-hand",
+    "efectos": [
+      "Todos los cofres que aparezcan serán rojos."
+    ],
+    "imagen": "/img/trinkets/61.png"
+  },
+  {
+    "id": "shiny-rock",
+    "nombre": "Shiny Rock",
+    "nombreEs": "Roca brillante",
+    "numero": 62,
+    "resumen": "Brilla por sus hermanas",
+    "resumenEn": "It shines for its brothers",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las rocas marcadas y las que ocultan un sótano brillan de vez en cuando."
+    ],
+    "imagen": "/img/trinkets/62.png"
+  },
+  {
+    "id": "safety-scissors",
+    "nombre": "Safety Scissors",
+    "nombreEs": "Tijeras de Seguridad",
+    "numero": 63,
+    "resumen": "Corta la mecha",
+    "resumenEn": "Fuse cutter",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Convierte las bombas trampa en bombas que puedes recoger."
+    ],
+    "imagen": "/img/trinkets/63.png"
+  },
+  {
+    "id": "rainbow-worm",
+    "nombre": "Rainbow Worm",
+    "nombreEs": "Gusano de Arcoíris",
+    "numero": 64,
+    "resumen": "¡Bleep bloop blop!",
+    "resumenEn": "Bleep bloop blop",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cada pocos segundos, las lágrimas cambian al efecto de otro trinket de gusano."
+    ],
+    "imagen": "/img/trinkets/64.png"
+  },
+  {
+    "id": "tape-worm",
+    "nombre": "Tape Worm",
+    "nombreEs": "Gusano Estirado",
+    "numero": 65,
+    "resumen": "Floooooooooop!",
+    "resumenEn": "Floooooooooop!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Duplica el alcance, pero las lágrimas vuelan más bajo."
+    ],
+    "imagen": "/img/trinkets/65.png"
+  },
+  {
+    "id": "lazy-worm",
+    "nombre": "Lazy Worm",
+    "nombreEs": "Gusano Perezoso",
+    "numero": 66,
+    "resumen": "Pft",
+    "resumenEn": "Pft",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Velocidad de disparo -0,4."
+    ],
+    "imagen": "/img/trinkets/66.png"
+  },
+  {
+    "id": "cracked-dice",
+    "nombre": "Cracked Dice",
+    "nombreEs": "Dado Roto",
+    "numero": 67,
+    "resumen": "Te sientes maldecido... algo",
+    "resumenEn": "You feel cursed... kinda.",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "cracked-dice",
+    "efectos": [
+      "Al recibir daño hay un 50 % de probabilidad de activar el efecto del D6, D8, D10, D12 o D20."
+    ],
+    "imagen": "/img/trinkets/67.png"
+  },
+  {
+    "id": "super-magnet",
+    "nombre": "Super Magnet",
+    "nombreEs": "Súper Imán",
+    "numero": 68,
+    "resumen": "Atrae",
+    "resumenEn": "It pulls",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Atrae despacio hacia Isaac todos los objetos y también a los enemigos."
+    ],
+    "imagen": "/img/trinkets/68.png"
+  },
+  {
+    "id": "faded-polaroid",
+    "nombre": "Faded Polaroid",
+    "nombreEs": "Polaroid Desvanecida",
+    "numero": 69,
+    "resumen": "Te sientes desvanecido",
+    "resumenEn": "You feel faded",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "De vez en cuando, Isaac se camufla unos segundos y confunde a los enemigos.",
+      "Sirve para abrir la puerta extraña de Depths II, que lleva a Mausoleum."
+    ],
+    "imagen": "/img/trinkets/69.png"
+  },
+  {
+    "id": "louse",
+    "nombre": "Louse",
+    "nombreEs": "Piojo",
+    "numero": 70,
+    "resumen": "Pica, delicioso...",
+    "resumenEn": "Itchy, tasty...",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "En las salas con enemigos, a veces aparece una araña azul.",
+      "Al limpiar una sala aparece otra."
+    ],
+    "imagen": "/img/trinkets/70.png"
+  },
+  {
+    "id": "bobs-bladder",
+    "nombre": "Bob's Bladder",
+    "nombreEs": "Vejiga de Bob",
+    "numero": 71,
+    "resumen": "Bombas horripilantes",
+    "resumenEn": "Creepy bombs",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [
+      "bob"
+    ],
+    "efectos": [
+      "Tus bombas dejan un charco que hace mucho daño a los enemigos."
+    ],
+    "imagen": "/img/trinkets/71.png"
+  },
+  {
+    "id": "watch-battery",
+    "nombre": "Watch Battery",
+    "nombreEs": "Batería de Reloj",
+    "numero": 72,
+    "resumen": "Mini-recarga",
+    "resumenEn": "Lil charge",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta un 6,66 % la probabilidad de encontrar baterías.",
+      "Al limpiar una sala hay un 5 % de probabilidad de ganar 1 carga extra."
+    ],
+    "imagen": "/img/trinkets/72.png"
+  },
+  {
+    "id": "blasting-cap",
+    "nombre": "Blasting Cap",
+    "nombreEs": "Detonador",
+    "numero": 73,
+    "resumen": "¡Pop! ¡Pop!",
+    "resumenEn": "Pop! Pop!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Tus bombas tienen un 10 % de probabilidad de dejar otra bomba al explotar."
+    ],
+    "imagen": "/img/trinkets/73.png"
+  },
+  {
+    "id": "stud-finder",
+    "nombre": "Stud Finder",
+    "nombreEs": "Detector de Clavos",
+    "numero": 74,
+    "resumen": "El suelo parece hueco...",
+    "resumenEn": "The ground below feels hollow...",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "stud-finder",
+    "efectos": [
+      "Al romper una roca hay un 0,5 % de probabilidad de que aparezca la entrada a un sótano."
+    ],
+    "imagen": "/img/trinkets/74.png"
+  },
+  {
+    "id": "error",
+    "nombre": "Error",
+    "nombreEs": "Error",
+    "numero": 75,
+    "resumen": "¿Efecto no encontrado?",
+    "resumenEn": "Effect not found?",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "En cada sala tiene el efecto de otro trinket al azar."
+    ],
+    "imagen": "/img/trinkets/75.png"
+  },
+  {
+    "id": "poker-chip",
+    "nombre": "Poker Chip",
+    "nombreEs": "Ficha de póker",
+    "numero": 76,
+    "resumen": "¡Hora de doblar la apuesta!",
+    "resumenEn": "It's double down time!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "poker-chip",
+    "efectos": [
+      "Los cofres tienen un 50 % de probabilidad de dar el doble y un 50 % de soltar una mosca enemiga.",
+      "Mejora la suerte en los juegos de apuestas."
+    ],
+    "imagen": "/img/trinkets/76.png"
+  },
+  {
+    "id": "blister",
+    "nombre": "Blister",
+    "nombreEs": "Ampolla",
+    "numero": 77,
+    "resumen": "¡Retrocede!",
+    "resumenEn": "Bounce back!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas empujan más a los enemigos."
+    ],
+    "imagen": "/img/trinkets/77.png"
+  },
+  {
+    "id": "second-hand",
+    "nombre": "Second Hand",
+    "nombreEs": "Segunda mano",
+    "numero": 78,
+    "resumen": "¡Tiempo de efecto extendido!",
+    "resumenEn": "Extended stat effect time!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los efectos sobre los enemigos, como el veneno o el miedo, duran más."
+    ],
+    "imagen": "/img/trinkets/78.png"
+  },
+  {
+    "id": "endless-nameless",
+    "nombre": "Endless Nameless",
+    "nombreEs": "Sin final, sin nombre",
+    "numero": 79,
+    "resumen": "Estoy atrapado en un bucle...",
+    "resumenEn": "I'm stuck in a loop...",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al usar una carta, píldora o runa hay un 25 % de probabilidad de que aparezca una copia."
+    ],
+    "imagen": "/img/trinkets/79.png"
+  },
+  {
+    "id": "black-feather",
+    "nombre": "Black Feather",
+    "nombreEs": "Pluma negra",
+    "numero": 80,
+    "resumen": "Con la oscuridad viene el poder",
+    "resumenEn": "With darkness comes power",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "black-feather",
+    "efectos": [
+      "Daño +0,2 por cada item maligno que lleves.",
+      "Cuentan Black Candle, Ceremonial Robes, Abaddon, Goat Head, Match Book, Missing Page 2 y Safety Pin."
+    ],
+    "imagen": "/img/trinkets/80.png"
+  },
+  {
+    "id": "blind-rage",
+    "nombre": "Blind Rage",
+    "nombreEs": "Furia del Ciego",
+    "numero": 81,
+    "resumen": "Ciego al dolor",
+    "resumenEn": "Blind to damage",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "blind-rage",
+    "efectos": [
+      "Duplica el tiempo de invulnerabilidad después de recibir daño."
+    ],
+    "imagen": "/img/trinkets/81.png"
+  },
+  {
+    "id": "golden-horse-shoe",
+    "nombre": "Golden Horse Shoe",
+    "nombreEs": "Herradura de oro",
+    "numero": 82,
+    "resumen": "¿Te sientes con suerte?",
+    "resumenEn": "Feel lucky?",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "La sala del tesoro tiene un 15 % de probabilidad de ofrecer 2 items para elegir 1."
+    ],
+    "imagen": "/img/trinkets/82.png"
+  },
+  {
+    "id": "store-key",
+    "nombre": "Store Key",
+    "nombreEs": "Llave de Tienda",
+    "numero": 83,
+    "resumen": "Las tiendas están abiertas",
+    "resumenEn": "Stores are open",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "store-key",
+    "efectos": [
+      "Entras en las tiendas sin gastar llave."
+    ],
+    "imagen": "/img/trinkets/83.png"
+  },
+  {
+    "id": "rib-of-greed",
+    "nombre": "Rib of Greed",
+    "nombreEs": "Costilla de Codicia",
+    "numero": 84,
+    "resumen": "Se siente codicioso",
+    "resumenEn": "Feels greedy",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "rib-of-greed",
+    "efectos": [
+      "Greed no aparece en las tiendas ni en las salas secretas.",
+      "Al limpiar salas salen más monedas y menos corazones."
+    ],
+    "imagen": "/img/trinkets/84.png"
+  },
+  {
+    "id": "karma",
+    "nombre": "Karma",
+    "nombreEs": "Karma",
+    "numero": 85,
+    "resumen": "+ Karma",
+    "resumenEn": "Karma up",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "karma",
+    "efectos": [
+      "La máquina de donaciones se atasca menos.",
+      "Al donar puedes ganar suerte +1, curar 1 corazón rojo, recuperar la moneda o hacer que aparezca un mendigo."
+    ],
+    "imagen": "/img/trinkets/85.png"
+  },
+  {
+    "id": "lil-larva",
+    "nombre": "Lil Larva",
+    "nombreEs": "Mini-Larva",
+    "numero": 86,
+    "resumen": "La popó se mueve...",
+    "resumenEn": "The poop is moving...",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al destruir una caca aparece una mosca azul."
+    ],
+    "imagen": "/img/trinkets/86.png"
+  },
+  {
+    "id": "moms-locket",
+    "nombre": "Mom's Locket",
+    "nombreEs": "Medallón de Mamá",
+    "numero": 87,
+    "resumen": "Sientes su amor",
+    "resumenEn": "You feel her love",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cura medio corazón rojo cada vez que Isaac abre algo con llave.",
+      "Los medios corazones rojos que aparecen pasan a ser enteros."
+    ],
+    "imagen": "/img/trinkets/87.png"
+  },
+  {
+    "id": "no",
+    "nombre": "NO!",
+    "nombreEs": "¡NO!",
+    "numero": 88,
+    "resumen": "¡Nunca más!",
+    "resumenEn": "Never again!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Dejan de aparecer items activos.",
+      "Solo salen los que el juego entrega siempre, como los de algunos bosses, o si ya no quedan pasivos."
+    ],
+    "imagen": "/img/trinkets/88.png"
+  },
+  {
+    "id": "child-leash",
+    "nombre": "Child Leash",
+    "nombreEs": "Correa de Niño",
+    "numero": 89,
+    "resumen": "Mantén a tus amigos cerca...",
+    "resumenEn": "Keep your friends close...",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los familiares te siguen más de cerca y hacen un 25 % más de daño."
+    ],
+    "imagen": "/img/trinkets/89.png"
+  },
+  {
+    "id": "brown-cap",
+    "nombre": "Brown Cap",
+    "nombreEs": "Detonador café",
+    "numero": 90,
+    "resumen": "¡Popóbuum!",
+    "resumenEn": "Fartoom!",
+    "anadidoEn": "afterbirth",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las cacas explotan al destruirlas y hacen 100 de daño."
+    ],
+    "imagen": "/img/trinkets/90.png"
+  },
+  {
+    "id": "meconium",
+    "nombre": "Meconium",
+    "nombreEs": "Meconio",
+    "numero": 91,
+    "resumen": "¡Puaj!",
+    "resumenEn": "Eww",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "meconium",
+    "efectos": [
+      "Las cacas tienen un 33 % de probabilidad de ser negras.",
+      "Al destruir una negra hay un 5 % de probabilidad de que salga un corazón negro."
+    ],
+    "imagen": "/img/trinkets/91.png"
+  },
+  {
+    "id": "cracked-crown",
+    "nombre": "Cracked Crown",
+    "nombreEs": "Corona Quebrada",
+    "numero": 92,
+    "resumen": "Potencia las estadísticas",
+    "resumenEn": "Stat booster",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "the-marathon",
+    "efectos": [
+      "Aumenta alrededor de un 20 % las estadísticas que tengas por encima de su valor inicial.",
+      "Afecta al daño, las lágrimas, la velocidad, el alcance y la velocidad de disparo."
+    ],
+    "imagen": "/img/trinkets/92.png"
+  },
+  {
+    "id": "used-diaper",
+    "nombre": "Used Diaper",
+    "nombreEs": "Pañal usado",
+    "numero": 93,
+    "resumen": "Apestas",
+    "resumenEn": "You stink",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "En cada sala hay un 33 % de probabilidad de tener el efecto de Skatole, que vuelve inofensivas a muchas moscas.",
+      "Al entrar en una sala nueva con enemigos aparece una mosca azul."
+    ],
+    "imagen": "/img/trinkets/93.png"
+  },
+  {
+    "id": "fish-tail",
+    "nombre": "Fish Tail",
+    "nombreEs": "Cola de pescado",
+    "numero": 94,
+    "resumen": "¡Además apesta!",
+    "resumenEn": "It also stinks!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Cada vez que consigues moscas azules, salen el doble."
+    ],
+    "imagen": "/img/trinkets/94.png"
+  },
+  {
+    "id": "black-tooth",
+    "nombre": "Black Tooth",
+    "nombreEs": "Diente negro",
+    "numero": 95,
+    "resumen": "Se ve muerto",
+    "resumenEn": "It looks dead",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Isaac tiene un 3 % de probabilidad de disparar un diente que hace el doble de daño y envenena.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/95.png"
+  },
+  {
+    "id": "ouroboros-worm",
+    "nombre": "Ouroboros Worm",
+    "nombreEs": "Gusano Ouroboros",
+    "numero": 96,
+    "resumen": "¡Foop foop!",
+    "resumenEn": "Foop foop!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas avanzan en una espiral muy amplia y atraviesan obstáculos.",
+      "A veces persiguen a los enemigos. Ocurre más con suerte alta.",
+      "Lágrimas +0,4 y alcance +1,5."
+    ],
+    "imagen": "/img/trinkets/96.png"
+  },
+  {
+    "id": "tonsil",
+    "nombre": "Tonsil",
+    "nombreEs": "Amígdala",
+    "numero": 97,
+    "resumen": "¡Además apesta!",
+    "resumenEn": "Sick...",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Tras recibir daño entre 6 y 12 veces, da un familiar que bloquea disparos.",
+      "Se destruye al dar el segundo."
+    ],
+    "imagen": "/img/trinkets/97.png"
+  },
+  {
+    "id": "nose-goblin",
+    "nombre": "Nose Goblin",
+    "nombreEs": "Duende de Naríz",
+    "numero": 98,
+    "resumen": "Parece mágico...",
+    "resumenEn": "Seems magic...",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Isaac tiene un 10 % de probabilidad de disparar un moco que se pega a un enemigo durante 10 segundos.",
+      "Hace el daño de Isaac una vez por segundo, y la mitad de los mocos persiguen a los enemigos."
+    ],
+    "imagen": "/img/trinkets/98.png"
+  },
+  {
+    "id": "super-ball",
+    "nombre": "Super Ball",
+    "nombreEs": "Super Bola",
+    "numero": 99,
+    "resumen": "¡Boing!",
+    "resumenEn": "Boing!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Un 10 % de las lágrimas rebotan.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/99.png"
+  },
+  {
+    "id": "vibrant-bulb",
+    "nombre": "Vibrant Bulb",
+    "nombreEs": "Bombilla Vibrante",
+    "numero": 100,
+    "resumen": "Necesita energía",
+    "resumenEn": "It needs power",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Mejora todas las estadísticas mientras tu item activo está cargado del todo.",
+      "Daño +0,5, lágrimas +0,2, velocidad +0,25, alcance +0,75, velocidad de disparo +0,1 y suerte +1."
+    ],
+    "imagen": "/img/trinkets/100.png"
+  },
+  {
+    "id": "dim-bulb",
+    "nombre": "Dim Bulb",
+    "nombreEs": "Bombilla Muerta",
+    "numero": 101,
+    "resumen": "Creo que está rota",
+    "resumenEn": "I think it's broken",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Mejora las estadísticas mientras tu item activo no tiene ninguna carga.",
+      "Daño +1,5, lágrimas +0,4, velocidad +0,5, alcance +1,5 y velocidad de disparo +0,3."
+    ],
+    "imagen": "/img/trinkets/101.png"
+  },
+  {
+    "id": "fragmented-card",
+    "nombre": "Fragmented Card",
+    "nombreEs": "Carta Dividida",
+    "numero": 102,
+    "resumen": "Luna doble",
+    "resumenEn": "Double moon",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los pisos nuevos tienen una sala secreta más."
+    ],
+    "imagen": "/img/trinkets/102.png"
+  },
+  {
+    "id": "equality",
+    "nombre": "Equality!",
+    "nombreEs": "¡Igualdad!",
+    "numero": 103,
+    "resumen": "=",
+    "resumenEn": "=",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Aumenta mucho la cadencia mientras tengas la misma cantidad de monedas, bombas y llaves."
+    ],
+    "imagen": "/img/trinkets/103.png"
+  },
+  {
+    "id": "wish-bone",
+    "nombre": "Wish Bone",
+    "nombreEs": "Hueso de los deseos",
+    "numero": 104,
+    "resumen": "Pide un deseo",
+    "resumenEn": "Make a wish",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recibir daño hay un 5 % de probabilidad de que se rompa y aparezca un item del tipo de sala en la que estés."
+    ],
+    "imagen": "/img/trinkets/104.png"
+  },
+  {
+    "id": "bag-lunch",
+    "nombre": "Bag Lunch",
+    "nombreEs": "Bolsa de Almuerzo",
+    "numero": 105,
+    "resumen": "Me pregunto qué es",
+    "resumenEn": "I wonder what it is",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recibir daño hay un 5 % de probabilidad de que se rompa y aparezca el item Lunch."
+    ],
+    "imagen": "/img/trinkets/105.png"
+  },
+  {
+    "id": "lost-cork",
+    "nombre": "Lost Cork",
+    "nombreEs": "Corcho Perdido",
+    "numero": 106,
+    "resumen": "Descorchado",
+    "resumenEn": "Uncorked",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los charcos que crea Isaac son más grandes."
+    ],
+    "imagen": "/img/trinkets/106.png"
+  },
+  {
+    "id": "crow-heart",
+    "nombre": "Crow Heart",
+    "nombreEs": "Corazón de cuervo",
+    "numero": 107,
+    "resumen": "Dréname",
+    "resumenEn": "Drain me",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "crow-heart",
+    "efectos": [
+      "Al recibir daño se gastan primero los corazones rojos, antes que los de alma o los negros."
+    ],
+    "imagen": "/img/trinkets/107.png"
+  },
+  {
+    "id": "walnut",
+    "nombre": "Walnut",
+    "nombreEs": "Nuez",
+    "numero": 108,
+    "resumen": "¡Es difícil romperlo!",
+    "resumenEn": "That's a hard nut to crack!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Si una explosión hiere a Isaac, hay un 33 % de probabilidad de que se rompa y suelte 1 moneda, 1 llave y 1 trinket."
+    ],
+    "imagen": "/img/trinkets/108.png"
+  },
+  {
+    "id": "duct-tape",
+    "nombre": "Duct Tape",
+    "nombreEs": "Cinta adhesiva",
+    "numero": 109,
+    "resumen": "¡Atorado!",
+    "resumenEn": "Stuck!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los familiares se quedan fijos en su posición respecto a Isaac.",
+      "No afecta a algunos que se mueven por su cuenta."
+    ],
+    "imagen": "/img/trinkets/109.png"
+  },
+  {
+    "id": "silver-dollar",
+    "nombre": "Silver Dollar",
+    "nombreEs": "Dólar de plata",
+    "numero": 110,
+    "resumen": "Te sientes con suerte...",
+    "resumenEn": "Feels lucky...",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "silver-dollar",
+    "efectos": [
+      "Aparece una tienda en los pisos de Womb y Corpse."
+    ],
+    "imagen": "/img/trinkets/110.png"
+  },
+  {
+    "id": "bloody-crown",
+    "nombre": "Bloody Crown",
+    "nombreEs": "Corona Sangrienta",
+    "numero": 111,
+    "resumen": "Cubierta de sangre...",
+    "resumenEn": "Drips with blood...",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "bloody-crown",
+    "efectos": [
+      "Aparece una sala del tesoro en los pisos de Womb y Corpse."
+    ],
+    "imagen": "/img/trinkets/111.png"
+  },
+  {
+    "id": "pay-to-win",
+    "nombre": "Pay To Win",
+    "nombreEs": "Pay To Win",
+    "numero": 112,
+    "resumen": "...",
+    "resumenEn": "...",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las salas del tesoro tienen siempre una máquina para cambiar los items."
+    ],
+    "imagen": "/img/trinkets/112.png"
+  },
+  {
+    "id": "locust-of-war",
+    "nombre": "Locust of War",
+    "nombreEs": "Langosta de Guerra",
+    "numero": 113,
+    "resumen": "Traigo guerra",
+    "resumenEn": "I bring War",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "locust-of-wrath",
+    "efectos": [
+      "Al entrar en una sala nueva con enemigos aparece una langosta que explota al atacar.",
+      "La explosión también puede herir a Isaac."
+    ],
+    "imagen": "/img/trinkets/113.png"
+  },
+  {
+    "id": "locust-of-pestilence",
+    "nombre": "Locust of Pestilence",
+    "nombreEs": "Langosta de Pestilencia",
+    "numero": 114,
+    "resumen": "Traigo pestilencia",
+    "resumenEn": "I bring Pestilence",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "locust-of-pestilence",
+    "efectos": [
+      "Al entrar en una sala nueva con enemigos aparece una langosta que envenena.",
+      "Hace el doble del daño de Isaac."
+    ],
+    "imagen": "/img/trinkets/114.png"
+  },
+  {
+    "id": "locust-of-famine",
+    "nombre": "Locust of Famine",
+    "nombreEs": "Langosta de Hambruna",
+    "numero": 115,
+    "resumen": "Traigo hambruna",
+    "resumenEn": "I bring Famine",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "locust-of-famine",
+    "efectos": [
+      "Al entrar en una sala nueva con enemigos aparece una langosta que ralentiza.",
+      "Hace el doble del daño de Isaac."
+    ],
+    "imagen": "/img/trinkets/115.png"
+  },
+  {
+    "id": "locust-of-death",
+    "nombre": "Locust of Death",
+    "nombreEs": "Langosta de Muerte",
+    "numero": 116,
+    "resumen": "Traigo muerte",
+    "resumenEn": "I bring Death",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "locust-of-death",
+    "efectos": [
+      "Al entrar en una sala nueva con enemigos aparece una langosta que hace 4 veces el daño de Isaac."
+    ],
+    "imagen": "/img/trinkets/116.png"
+  },
+  {
+    "id": "locust-of-conquest",
+    "nombre": "Locust of Conquest",
+    "nombreEs": "Langosta de Conquista",
+    "numero": 117,
+    "resumen": "Traigo conquista",
+    "resumenEn": "I bring Conquest",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "locust-of-conquest",
+    "efectos": [
+      "Al entrar en una sala nueva con enemigos aparecen de 1 a 4 langostas blancas.",
+      "Cada una hace el doble del daño de Isaac."
+    ],
+    "imagen": "/img/trinkets/117.png"
+  },
+  {
+    "id": "bat-wing",
+    "nombre": "Bat Wing",
+    "nombreEs": "Ala de murciélago",
+    "numero": 118,
+    "resumen": "Están creciendo...",
+    "resumenEn": "They are growing...",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "bat-wing",
+    "efectos": [
+      "Al matar a un enemigo hay un 5 % de probabilidad de poder volar durante la sala actual."
+    ],
+    "imagen": "/img/trinkets/118.png"
+  },
+  {
+    "id": "stem-cell",
+    "nombre": "Stem Cell",
+    "nombreEs": "Célula madre",
+    "numero": 119,
+    "resumen": "¡Regenérate!",
+    "resumenEn": "Regen!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "stem-cell",
+    "efectos": [
+      "Al empezar cada piso, cura la mitad de los corazones rojos vacíos."
+    ],
+    "imagen": "/img/trinkets/119.png"
+  },
+  {
+    "id": "hairpin",
+    "nombre": "Hairpin",
+    "nombreEs": "Horquilla",
+    "numero": 120,
+    "resumen": "Peligro de choque eléctrico",
+    "resumenEn": "Danger charge",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "hairpin",
+    "efectos": [
+      "Carga por completo tu item activo al entrar por primera vez en la sala de un boss."
+    ],
+    "imagen": "/img/trinkets/120.png"
+  },
+  {
+    "id": "wooden-cross",
+    "nombre": "Wooden Cross",
+    "nombreEs": "Cruz de madera",
+    "numero": 121,
+    "resumen": "Mi fe me protege",
+    "resumenEn": "My faith protects me",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "wooden-cross",
+    "efectos": [
+      "Al empezar cada piso, da un escudo que anula el primer golpe."
+    ],
+    "imagen": "/img/trinkets/121.png"
+  },
+  {
+    "id": "butter",
+    "nombre": "Butter!",
+    "nombreEs": "Mantequilla",
+    "numero": 122,
+    "resumen": "¡No puedo sostenerlo!",
+    "resumenEn": "Can't hold it!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "butter",
+    "efectos": [
+      "Al usar tu item activo, cae al suelo.",
+      "Al recibir daño hay un 2 % de probabilidad de que caiga también uno pasivo."
+    ],
+    "imagen": "/img/trinkets/122.png"
+  },
+  {
+    "id": "filigree-feather",
+    "nombre": "Filigree Feather",
+    "nombreEs": "Pluma de filigrana",
+    "numero": 123,
+    "resumen": "Botín angelical",
+    "resumenEn": "Angelic spoils",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "filigree-feather",
+    "efectos": [
+      "Los ángeles que derrotas sueltan items de la sala del ángel en lugar de piezas de llave.",
+      "Si ya tienes una pieza, primero sueltan la que falta."
+    ],
+    "imagen": "/img/trinkets/123.png"
+  },
+  {
+    "id": "door-stop",
+    "nombre": "Door Stop",
+    "nombreEs": "Tope de puerta",
+    "numero": 124,
+    "resumen": "Manténlo abierto",
+    "resumenEn": "Hold the door",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "door-stop",
+    "efectos": [
+      "La última puerta que cruzas se queda abierta, así que puedes salir aunque haya enemigos."
+    ],
+    "imagen": "/img/trinkets/124.png"
+  },
+  {
+    "id": "extension-cord",
+    "nombre": "Extension Cord",
+    "nombreEs": "Cable de Extensión",
+    "numero": 125,
+    "resumen": "Amigos recargados",
+    "resumenEn": "Charged friends",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "extension-cord",
+    "efectos": [
+      "Isaac y sus familiares se unen con rayos que hacen 6 de daño a los enemigos."
+    ],
+    "imagen": "/img/trinkets/125.png"
+  },
+  {
+    "id": "rotten-penny",
+    "nombre": "Rotten Penny",
+    "nombreEs": "Moneda Podrida",
+    "numero": 126,
+    "resumen": "Abunda de moscas",
+    "resumenEn": "Wealth of flies",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "rotten-penny",
+    "efectos": [
+      "Al recoger una moneda aparece una mosca azul."
+    ],
+    "imagen": "/img/trinkets/126.png"
+  },
+  {
+    "id": "baby-bender",
+    "nombre": "Baby-Bender",
+    "nombreEs": "Bebé Doblador",
+    "numero": 127,
+    "resumen": "¡Alimetalos con magia!",
+    "resumenEn": "Feed them magic!",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "baby-bender",
+    "efectos": [
+      "Los disparos de los familiares persiguen a los enemigos."
+    ],
+    "imagen": "/img/trinkets/127.png"
+  },
+  {
+    "id": "finger-bone",
+    "nombre": "Finger Bone",
+    "nombreEs": "Hueso del Dedo",
+    "numero": 128,
+    "resumen": "Parece frágil",
+    "resumenEn": "It looks brittle",
+    "anadidoEn": "afterbirth-plus",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "finger-bone",
+    "efectos": [
+      "Al recibir daño hay un 4 % de probabilidad de ganar 1 corazón de hueso."
+    ],
+    "imagen": "/img/trinkets/128.png"
+  },
+  {
+    "id": "jawbreaker",
+    "nombre": "Jawbreaker",
+    "nombreEs": "Rompemandíbulas",
+    "numero": 129,
+    "resumen": "No lo mastiques",
+    "resumenEn": "Don't chew on it",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Isaac tiene un 10 % de probabilidad de disparar un diente que hace 3,2 veces su daño.",
+      "La probabilidad sube con la suerte: con 9 ocurre siempre."
+    ],
+    "imagen": "/img/trinkets/129.png"
+  },
+  {
+    "id": "chewed-pen",
+    "nombre": "Chewed Pen",
+    "nombreEs": "Bolígrafo mordido",
+    "numero": 130,
+    "resumen": "Está goteando",
+    "resumenEn": "It's leaking",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Un 10 % de las lágrimas ralentizan a los enemigos.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/130.png"
+  },
+  {
+    "id": "blessed-penny",
+    "nombre": "Blessed Penny",
+    "nombreEs": "Moneda bendecida",
+    "numero": 131,
+    "resumen": "Lleno de pureza",
+    "resumenEn": "Wealth of purity",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "blessed-penny",
+    "efectos": [
+      "Al recoger una moneda puede aparecer medio corazón de alma.",
+      "La probabilidad depende de su valor: 17 % con la de 1, 60 % con la de 5 y 83 % con la de 10."
+    ],
+    "imagen": "/img/trinkets/131.png"
+  },
+  {
+    "id": "broken-syringe",
+    "nombre": "Broken Syringe",
+    "nombreEs": "Jeringa rota",
+    "numero": 132,
+    "resumen": "Medicina misteriosa",
+    "resumenEn": "Mystery medicine",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "En cada sala hay un 25 % de probabilidad de tener el efecto de un item de jeringuilla al azar."
+    ],
+    "imagen": "/img/trinkets/132.png"
+  },
+  {
+    "id": "short-fuse",
+    "nombre": "Short Fuse",
+    "nombreEs": "Mecha corta",
+    "numero": 133,
+    "resumen": "Explosiones más rápidas",
+    "resumenEn": "Faster explosions",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Tus bombas explotan antes y hacen un 15 % más de daño."
+    ],
+    "imagen": "/img/trinkets/133.png"
+  },
+  {
+    "id": "gigante-bean",
+    "nombre": "Gigante Bean",
+    "nombreEs": "Frijol Gigante",
+    "numero": 134,
+    "resumen": "Mega pedos",
+    "resumenEn": "Mega farts",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los pedos de Isaac son el doble de grandes."
+    ],
+    "imagen": "/img/trinkets/134.png"
+  },
+  {
+    "id": "a-lighter",
+    "nombre": "A Lighter",
+    "nombreEs": "Un encendedor",
+    "numero": 135,
+    "resumen": "Observa el mundo arder",
+    "resumenEn": "Watch the world burn",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al entrar en una sala, cada enemigo tiene un 20 % de probabilidad de empezar a arder.",
+      "La probabilidad sube con la suerte.",
+      "Al cogerlo, quita el trinket Tick."
+    ],
+    "imagen": "/img/trinkets/135.png"
+  },
+  {
+    "id": "broken-padlock",
+    "nombre": "Broken Padlock",
+    "nombreEs": "Candado roto",
+    "numero": 136,
+    "resumen": "Las bombas son llaves",
+    "resumenEn": "Bombs are key",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las bombas abren cerraduras: puertas, bloques y cofres dorados."
+    ],
+    "imagen": "/img/trinkets/136.png"
+  },
+  {
+    "id": "myosotis",
+    "nombre": "Myosotis",
+    "nombreEs": "Nomeolvides",
+    "numero": 137,
+    "resumen": "No lo hagas...",
+    "resumenEn": "Forget me not...",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Hasta 4 objetos que dejaste sin recoger aparecen al principio del piso siguiente."
+    ],
+    "imagen": "/img/trinkets/137.png"
+  },
+  {
+    "id": "m",
+    "nombre": "'M",
+    "nombreEs": "'M",
+    "numero": 138,
+    "resumen": "Es't roto6ambi tu dest",
+    "resumenEn": "t's broken9Reroll your dest",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "m",
+    "efectos": [
+      "Cada vez que usas tu item activo, se convierte en otro al azar."
+    ],
+    "imagen": "/img/trinkets/138.png"
+  },
+  {
+    "id": "teardrop-charm",
+    "nombre": "Teardrop Charm",
+    "nombreEs": "Talismán gota",
+    "numero": 139,
+    "resumen": "Se siente con suerte",
+    "resumenEn": "It feels lucky",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los efectos de las lágrimas que dependen de la suerte ocurren más, como si tuvieras suerte +4."
+    ],
+    "imagen": "/img/trinkets/139.png"
+  },
+  {
+    "id": "apple-of-sodom",
+    "nombre": "Apple of Sodom",
+    "nombreEs": "Manzana de Sodoma",
+    "numero": 140,
+    "resumen": "Se siente vacío",
+    "resumenEn": "It feels empty",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Al recoger un corazón rojo hay un 50 % de probabilidad de que dé arañas azules en vez de curar.",
+      "Con la vida llena ocurre siempre."
+    ],
+    "imagen": "/img/trinkets/140.png"
+  },
+  {
+    "id": "forgotten-lullaby",
+    "nombre": "Forgotten Lullaby",
+    "nombreEs": "Canción de cuna olvidada",
+    "numero": 141,
+    "resumen": "Canta por tus amigos",
+    "resumenEn": "Sing for your friends",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "forgotten-lullaby",
+    "efectos": [
+      "Los familiares disparan el doble de rápido."
+    ],
+    "imagen": "/img/trinkets/141.png"
+  },
+  {
+    "id": "beths-faith",
+    "nombre": "Beth's Faith",
+    "nombreEs": "Fe de Beth",
+    "numero": 142,
+    "resumen": "Mi fe me protege",
+    "resumenEn": "My faith protects me",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "beths-faith",
+    "efectos": [
+      "Al empezar cada piso aparecen hasta 4 llamas que giran alrededor de Isaac, como las de Book of Virtues."
+    ],
+    "imagen": "/img/trinkets/142.png"
+  },
+  {
+    "id": "old-capacitor",
+    "nombre": "Old Capacitor",
+    "nombreEs": "Condensador viejo",
+    "numero": 143,
+    "resumen": "Hambre de voltaje",
+    "resumenEn": "Voltage starving",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "old-capacitor",
+    "efectos": [
+      "Los items activos ya no se cargan al limpiar salas.",
+      "A cambio, al limpiar una sala hay un 20 % de probabilidad de que salga una batería. Sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/143.png"
+  },
+  {
+    "id": "brain-worm",
+    "nombre": "Brain Worm",
+    "nombreEs": "Gusano de cerebro",
+    "numero": 144,
+    "resumen": "¡Ding!",
+    "resumenEn": "Ding!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Las lágrimas que van a fallar giran 90 grados hacia un enemigo cercano."
+    ],
+    "imagen": "/img/trinkets/144.png"
+  },
+  {
+    "id": "perfection",
+    "nombre": "Perfection",
+    "nombreEs": "Perfección",
+    "numero": 145,
+    "resumen": "Mucha suerte. ¡No lo pierdas!",
+    "resumenEn": "Luck way up. Don't lose it!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Suerte +10.",
+      "Se destruye en cuanto Isaac recibe daño.",
+      "No se rompe con las máquinas de sangre, las puertas de salas malditas ni las salas de sacrificio."
+    ],
+    "dondeSeObtiene": [
+      "Al derrotar a 3 bosses seguidos sin recibir daño"
+    ],
+    "imagen": "/img/trinkets/145.png"
+  },
+  {
+    "id": "devils-crown",
+    "nombre": "Devil's Crown",
+    "nombreEs": "Corona del diablo",
+    "numero": 146,
+    "resumen": "Su cliente especial",
+    "resumenEn": "His special customer",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "devils-crown",
+    "efectos": [
+      "Las salas del tesoro se convierten en tratos con el diablo: sus items cuestan vida."
+    ],
+    "imagen": "/img/trinkets/146.png"
+  },
+  {
+    "id": "charged-penny",
+    "nombre": "Charged Penny",
+    "nombreEs": "Moneda recargada",
+    "numero": 147,
+    "resumen": "Llena de energía",
+    "resumenEn": "Wealth of power",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "charged-penny",
+    "efectos": [
+      "Al recoger una moneda puedes ganar 1 carga para tu item activo.",
+      "La probabilidad depende de su valor: 17 % con la de 1, 83 % con la de 5 y 99 % con la de 10."
+    ],
+    "imagen": "/img/trinkets/147.png"
+  },
+  {
+    "id": "friendship-necklace",
+    "nombre": "Friendship Necklace",
+    "nombreEs": "Collar de la amistad",
+    "numero": 148,
+    "resumen": "Reunanse",
+    "resumenEn": "Gather round",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Los familiares giran alrededor de Isaac en lugar de seguirlo."
+    ],
+    "imagen": "/img/trinkets/148.png"
+  },
+  {
+    "id": "panic-button",
+    "nombre": "Panic Button",
+    "nombreEs": "Botón de pánico",
+    "numero": 149,
+    "resumen": "Púlsalo en caso de emergencia",
+    "resumenEn": "Push in case of emergency",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Justo antes de recibir daño, usa solo tu item activo si está cargado."
+    ],
+    "imagen": "/img/trinkets/149.png"
+  },
+  {
+    "id": "blue-key",
+    "nombre": "Blue Key",
+    "nombreEs": "Llave azul",
+    "numero": 150,
+    "resumen": "Observa entre habitaciones",
+    "resumenEn": "Look between the rooms",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "blue-key",
+    "efectos": [
+      "Abre las puertas cerradas sin gastar llave.",
+      "Antes de llegar pasas por una sala de ??? con enemigos, que da un premio al limpiarla."
+    ],
+    "imagen": "/img/trinkets/150.png"
+  },
+  {
+    "id": "flat-file",
+    "nombre": "Flat File",
+    "nombreEs": "Lima",
+    "numero": 151,
+    "resumen": "No más pinchos",
+    "resumenEn": "No more spikes",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "efectos": [
+      "Quita los pinchos de los obstáculos, las puertas malditas y los cofres."
+    ],
+    "imagen": "/img/trinkets/151.png"
+  },
+  {
+    "id": "telescope-lens",
+    "nombre": "Telescope Lens",
+    "nombreEs": "Lente de telescopio",
+    "numero": 152,
+    "resumen": "Busca las estrellas",
+    "resumenEn": "Seek the stars",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "the-planetarium",
+    "efectos": [
+      "Aumenta un 9 % la probabilidad de que aparezca un planetario.",
+      "También pueden salir en Womb y Corpse."
+    ],
+    "imagen": "/img/trinkets/152.png"
+  },
+  {
+    "id": "moms-lock",
+    "nombre": "Mom's Lock",
+    "nombreEs": "Mechón de Mamá",
+    "numero": 153,
+    "resumen": "Una pedazo de su amor",
+    "resumenEn": "A piece of her love",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "moms-lock",
+    "efectos": [
+      "En cada sala hay un 25 % de probabilidad de tener el efecto de un item de Mom al azar."
+    ],
+    "imagen": "/img/trinkets/153.png"
+  },
+  {
+    "id": "dice-bag",
+    "nombre": "Dice Bag",
+    "nombreEs": "Bolsa de dados",
+    "numero": 154,
+    "resumen": "Cambio extra",
+    "resumenEn": "Bonus roll",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "dice-bag",
+    "efectos": [
+      "En cada sala nueva hay un 50 % de probabilidad de recibir un dado al azar de un solo uso.",
+      "Si no lo usas en esa sala, se pierde."
+    ],
+    "imagen": "/img/trinkets/154.png"
+  },
+  {
+    "id": "holy-crown",
+    "nombre": "Holy Crown",
+    "nombreEs": "Corona sagrada",
+    "numero": 155,
+    "resumen": "Ve por el camino de los santos",
+    "resumenEn": "Walk the path of the saint",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "holy-crown",
+    "efectos": [
+      "Aparecen una tienda y una sala del tesoro en Cathedral."
+    ],
+    "imagen": "/img/trinkets/155.png"
+  },
+  {
+    "id": "mothers-kiss",
+    "nombre": "Mother's Kiss",
+    "nombreEs": "Beso de mamá",
+    "numero": 156,
+    "resumen": "+ Vida",
+    "resumenEn": "HP up",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "mothers-kiss",
+    "efectos": [
+      "Da 1 contenedor de corazón mientras lo llevas."
+    ],
+    "imagen": "/img/trinkets/156.png"
+  },
+  {
+    "id": "torn-card",
+    "nombre": "Torn Card",
+    "nombreEs": "Carta rota",
+    "numero": 157,
+    "resumen": "La muerte espera",
+    "resumenEn": "Death awaits",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "torn-card",
+    "efectos": [
+      "Cada 15 disparos, Isaac lanza una lágrima explosiva que vuelve hacia él.",
+      "La explosión también puede herir a Isaac."
+    ],
+    "imagen": "/img/trinkets/157.png"
+  },
+  {
+    "id": "torn-pocket",
+    "nombre": "Torn Pocket",
+    "nombreEs": "Bolsillo roto",
+    "numero": 158,
+    "resumen": "Un agujero en tu bolsillo",
+    "resumenEn": "A hole in your pocket",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "torn-pocket",
+    "efectos": [
+      "Al recibir daño, Isaac suelta 2 de sus objetos al azar.",
+      "Pueden cambiar de variante: una moneda puede volverse de más valor, y una bomba, una trampa."
+    ],
+    "imagen": "/img/trinkets/158.png"
+  },
+  {
+    "id": "gilded-key",
+    "nombre": "Gilded Key",
+    "nombreEs": "Llave dorada",
+    "numero": 159,
+    "resumen": "Menos es más",
+    "resumenEn": "Less is more",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "gilded-key",
+    "efectos": [
+      "Todos los cofres que aparezcan serán dorados y pueden llevar más objetos.",
+      "No afecta a los cofres viejos ni a los gigantes."
+    ],
+    "imagen": "/img/trinkets/159.png"
+  },
+  {
+    "id": "lucky-sack",
+    "nombre": "Lucky Sack",
+    "nombreEs": "Bolsa de la suerte",
+    "numero": 160,
+    "resumen": "¡Cosas gratis!",
+    "resumenEn": "Free goodies!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "lucky-sack",
+    "efectos": [
+      "Aparece un saco al empezar cada piso."
+    ],
+    "imagen": "/img/trinkets/160.png"
+  },
+  {
+    "id": "wicked-crown",
+    "nombre": "Wicked Crown",
+    "nombreEs": "Corona maldita",
+    "numero": 161,
+    "resumen": "Ve por el camino de los malditos",
+    "resumenEn": "Walk the path of the wicked",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "wicked-crown",
+    "efectos": [
+      "Aparecen una tienda y una sala del tesoro en Sheol."
+    ],
+    "imagen": "/img/trinkets/161.png"
+  },
+  {
+    "id": "azazels-stump",
+    "nombre": "Azazel's Stump",
+    "nombreEs": "Muñon de Azazel",
+    "numero": 162,
+    "resumen": "Desata tu demonio interior",
+    "resumenEn": "Unleash your inner demon",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "azazels-stump",
+    "efectos": [
+      "Al limpiar una sala hay un 33 % de probabilidad de convertirse en Azazel hasta terminar la siguiente."
+    ],
+    "imagen": "/img/trinkets/162.png"
+  },
+  {
+    "id": "dingle-berry",
+    "nombre": "Dingle Berry",
+    "nombreEs": "Pedacito de popó",
+    "numero": 163,
+    "resumen": "¡Ups!",
+    "resumenEn": "Oops!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "dingle-berry",
+    "efectos": [
+      "Las cacas enemigas pequeñas (Dip) pasan a ser aliadas.",
+      "Al limpiar una sala aparece otra aliada."
+    ],
+    "imagen": "/img/trinkets/163.png"
+  },
+  {
+    "id": "ring-cap",
+    "nombre": "Ring Cap",
+    "nombreEs": "Fulminantes",
+    "numero": 164,
+    "resumen": "¡Duplica el buuum!",
+    "resumenEn": "Twice the bang!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "ring-cap",
+    "efectos": [
+      "Al colocar una bomba sale otra más, gratis."
+    ],
+    "imagen": "/img/trinkets/164.png"
+  },
+  {
+    "id": "nuh-uh",
+    "nombre": "Nuh Uh!",
+    "nombreEs": "¡Nah!",
+    "numero": 165,
+    "resumen": "¡No lo quiero!",
+    "resumenEn": "Don't want!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "nuh-uh",
+    "efectos": [
+      "A partir de Womb, las monedas y las llaves se sustituyen por otros objetos: bombas, corazones, baterías, píldoras, cartas o trinkets."
+    ],
+    "imagen": "/img/trinkets/165.png"
+  },
+  {
+    "id": "modeling-clay",
+    "nombre": "Modeling Clay",
+    "nombreEs": "Arcilla de modelar",
+    "numero": 166,
+    "resumen": "???",
+    "resumenEn": "???",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "modeling-clay",
+    "efectos": [
+      "En cada sala hay un 50 % de probabilidad de copiar el efecto de un item pasivo al azar."
+    ],
+    "imagen": "/img/trinkets/166.png"
+  },
+  {
+    "id": "polished-bone",
+    "nombre": "Polished Bone",
+    "nombreEs": "Hueso pulido",
+    "numero": 167,
+    "resumen": "Amigos del más allá",
+    "resumenEn": "Friends from beyond",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "polished-bone",
+    "efectos": [
+      "Al limpiar una sala hay un 25 % de probabilidad de que aparezca un esqueleto aliado (Bony)."
+    ],
+    "imagen": "/img/trinkets/167.png"
+  },
+  {
+    "id": "hollow-heart",
+    "nombre": "Hollow Heart",
+    "nombreEs": "Corazón hueco",
+    "numero": 168,
+    "resumen": "Una bendición leve",
+    "resumenEn": "A brittle blessing",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "hollow-heart",
+    "efectos": [
+      "Da 1 corazón de hueso al empezar cada piso."
+    ],
+    "imagen": "/img/trinkets/168.png"
+  },
+  {
+    "id": "kids-drawing",
+    "nombre": "Kid's Drawing",
+    "nombreEs": "Dibujo de niño",
+    "numero": 169,
+    "resumen": "Se ve familiar...",
+    "resumenEn": "Looks familiar...",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [
+      "guppy"
+    ],
+    "logro": "kids-drawing",
+    "efectos": [
+      "Mientras lo llevas, cuenta como un item de Guppy."
+    ],
+    "imagen": "/img/trinkets/169.png"
+  },
+  {
+    "id": "crystal-key",
+    "nombre": "Crystal Key",
+    "nombreEs": "Llave de cristal",
+    "numero": 170,
+    "resumen": "Llama al otro lado",
+    "resumenEn": "Call to the other side",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "crystal-key",
+    "efectos": [
+      "Al limpiar una sala hay un 33 % de probabilidad de que se abra una puerta a una sala roja.",
+      "Es menos probable si ya estás en una sala roja."
+    ],
+    "imagen": "/img/trinkets/170.png"
+  },
+  {
+    "id": "keepers-bargain",
+    "nombre": "Keeper's Bargain",
+    "nombreEs": "Regateo de Keeper",
+    "numero": 171,
+    "resumen": "El dinero habla",
+    "resumenEn": "Money talks",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "keepers-bargain",
+    "efectos": [
+      "Cada trato con el diablo tiene un 50 % de probabilidad de costar monedas en vez de vida."
+    ],
+    "imagen": "/img/trinkets/171.png"
+  },
+  {
+    "id": "cursed-penny",
+    "nombre": "Cursed Penny",
+    "nombreEs": "Moneda maldita",
+    "numero": 172,
+    "resumen": "Lleno de miseria",
+    "resumenEn": "Wealth of misery",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "cursed-penny",
+    "efectos": [
+      "Al recoger una moneda, puede teletransportar a Isaac a otra sala.",
+      "El destino depende de la moneda: con las de más valor puede ser una sala especial."
+    ],
+    "imagen": "/img/trinkets/172.png"
+  },
+  {
+    "id": "your-soul",
+    "nombre": "Your Soul",
+    "nombreEs": "Tu alma",
+    "numero": 173,
+    "resumen": "Dámela",
+    "resumenEn": "Give it to me",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "your-soul",
+    "efectos": [
+      "Tu próxima compra que cueste vida es gratis.",
+      "Se gasta al comprar."
+    ],
+    "imagen": "/img/trinkets/173.png"
+  },
+  {
+    "id": "number-magnet",
+    "nombre": "Number Magnet",
+    "nombreEs": "Número magnético",
+    "numero": 174,
+    "resumen": "6",
+    "resumenEn": "6",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "number-magnet",
+    "efectos": [
+      "Aumenta un 10 % la probabilidad de sala del diablo o del ángel.",
+      "Las salas del diablo son una versión especial, y Krampus no aparece en ellas."
+    ],
+    "imagen": "/img/trinkets/174.png"
+  },
+  {
+    "id": "strange-key",
+    "nombre": "Strange Key",
+    "nombreEs": "Llave extraña",
+    "numero": 175,
+    "resumen": "¿Qué abrirá?",
+    "resumenEn": "What could it open?",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "strange-key",
+    "efectos": [
+      "Abre la puerta de ??? (Blue Womb) sin importar el tiempo de partida.",
+      "Si abres Pandora's Box mientras lo llevas, aparecen 6 items al azar y se gastan los dos."
+    ],
+    "imagen": "/img/trinkets/175.png"
+  },
+  {
+    "id": "lil-clot",
+    "nombre": "Lil Clot",
+    "nombreEs": "Mini-coágulo",
+    "numero": 176,
+    "resumen": "Mini amigo",
+    "resumenEn": "Mini friend",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "lil-clot",
+    "efectos": [
+      "Da un coágulo que imita los movimientos y disparos de Isaac, con un 35 % de su daño.",
+      "Muere tras 3 golpes y vuelve en la sala siguiente."
+    ],
+    "imagen": "/img/trinkets/176.png"
+  },
+  {
+    "id": "temporary-tattoo",
+    "nombre": "Temporary Tattoo",
+    "nombreEs": "Tatuaje temporal",
+    "numero": 177,
+    "resumen": "Te sientes valiente",
+    "resumenEn": "You feel braver",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "temporary-tattoo",
+    "efectos": [
+      "Al superar una sala de desafío aparece un cofre más.",
+      "Si es de desafío de bosses, aparece un item."
+    ],
+    "imagen": "/img/trinkets/177.png"
+  },
+  {
+    "id": "swallowed-m80",
+    "nombre": "Swallowed M80",
+    "nombreEs": "M80 tragado",
+    "numero": 178,
+    "resumen": "¡Buuum!",
+    "resumenEn": "Bang!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "swallowed-m80",
+    "efectos": [
+      "Al recibir daño hay un 50 % de probabilidad de que Isaac explote y dañe a los enemigos cercanos."
+    ],
+    "imagen": "/img/trinkets/178.png"
+  },
+  {
+    "id": "rc-remote",
+    "nombre": "RC Remote",
+    "nombreEs": "RC remoto",
+    "numero": 179,
+    "resumen": "¡Compañeros controlables!",
+    "resumenEn": "Controllable buddies!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "rc-remote",
+    "efectos": [
+      "Los familiares copian los movimientos exactos de Isaac.",
+      "Al mantener el botón de soltar objetos se quedan quietos."
+    ],
+    "imagen": "/img/trinkets/179.png"
+  },
+  {
+    "id": "found-soul",
+    "nombre": "Found Soul",
+    "nombreEs": "Alma encontrada",
+    "numero": 180,
+    "resumen": "¡Al fin!",
+    "resumenEn": "Finally!",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "found-soul",
+    "efectos": [
+      "Da un alma que copia los movimientos y disparos de Isaac, con la mitad de su daño.",
+      "También copia sus bombas y sus items activos.",
+      "Muere de un golpe y vuelve en el piso siguiente."
+    ],
+    "imagen": "/img/trinkets/180.png"
+  },
+  {
+    "id": "expansion-pack",
+    "nombre": "Expansion Pack",
+    "nombreEs": "Paquete de expansión",
+    "numero": 181,
+    "resumen": "Extras divertidos",
+    "resumenEn": "Fun extras",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "expansion-pack",
+    "efectos": [
+      "Al usar tu item activo, también se activa el efecto de otro al azar de 1 o 2 cargas."
+    ],
+    "imagen": "/img/trinkets/181.png"
+  },
+  {
+    "id": "beths-essence",
+    "nombre": "Beth's Essence",
+    "nombreEs": "Esencia de Beth",
+    "numero": 182,
+    "resumen": "Premio de la virtud",
+    "resumenEn": "Virtue's reward",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "beths-essence",
+    "efectos": [
+      "Al entrar en una sala del ángel aparecen 5 llamas que giran alrededor de Isaac.",
+      "Al dar dinero a un mendigo hay un 25 % de probabilidad de que aparezca otra."
+    ],
+    "imagen": "/img/trinkets/182.png"
+  },
+  {
+    "id": "the-twins",
+    "nombre": "The Twins",
+    "nombreEs": "Los gemelos",
+    "numero": 183,
+    "resumen": "Estoy viendo doble...",
+    "resumenEn": "I'm seeing double...",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "the-twins",
+    "efectos": [
+      "En cada sala hay un 50 % de probabilidad de duplicar uno de tus familiares.",
+      "Si no tienes ninguno, da Brother Bobby o Sister Maggy."
+    ],
+    "imagen": "/img/trinkets/183.png"
+  },
+  {
+    "id": "adoption-papers",
+    "nombre": "Adoption Papers",
+    "nombreEs": "Papeles de adopción",
+    "numero": 184,
+    "resumen": "Dales un hogar",
+    "resumenEn": "Give them a home",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "adoption-papers",
+    "efectos": [
+      "Las tiendas y los mercados negros venden familiares."
+    ],
+    "imagen": "/img/trinkets/184.png"
+  },
+  {
+    "id": "cricket-leg",
+    "nombre": "Cricket Leg",
+    "nombreEs": "Pata de grillo",
+    "numero": 185,
+    "resumen": "Infestada",
+    "resumenEn": "Infested",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "cricket-leg",
+    "efectos": [
+      "Al matar a un enemigo hay un 17 % de probabilidad de que aparezca una langosta con un efecto al azar."
+    ],
+    "imagen": "/img/trinkets/185.png"
+  },
+  {
+    "id": "apollyons-best-friend",
+    "nombre": "Apollyon's Best Friend",
+    "nombreEs": "Mejor amigo de Apolión",
+    "numero": 186,
+    "resumen": "Compañero de ataque",
+    "resumenEn": "Attack buddy",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "apollyons-best-friend",
+    "efectos": [
+      "Da una langosta que se lanza hacia donde dispara Isaac y hace su mismo daño."
+    ],
+    "imagen": "/img/trinkets/186.png"
+  },
+  {
+    "id": "broken-glasses",
+    "nombre": "Broken Glasses",
+    "nombreEs": "Lentes rotos",
+    "numero": 187,
+    "resumen": "¿Visión doble?",
+    "resumenEn": "Double vision?",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "broken-glasses",
+    "efectos": [
+      "Las salas del tesoro tienen un 50 % de probabilidad de tener un item oculto más.",
+      "En los pisos de la ruta alternativa hay un 50 % de probabilidad de ver cuál es el item oculto."
+    ],
+    "imagen": "/img/trinkets/187.png"
+  },
+  {
+    "id": "ice-cube",
+    "nombre": "Ice Cube",
+    "nombreEs": "Cubo de hielo",
+    "numero": 188,
+    "resumen": "Quédate congelado",
+    "resumenEn": "Stay frosty",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "ice-cube",
+    "efectos": [
+      "Al entrar en una sala, los enemigos tienen un 20 % de probabilidad de quedarse petrificados.",
+      "Si los matas así, se congelan.",
+      "La probabilidad sube con la suerte."
+    ],
+    "imagen": "/img/trinkets/188.png"
+  },
+  {
+    "id": "sigil-of-baphomet",
+    "nombre": "Sigil of Baphomet",
+    "nombreEs": "Sello de Baphomet",
+    "numero": 189,
+    "resumen": "Deleitate de la muerte",
+    "resumenEn": "Revel in death",
+    "anadidoEn": "repentance",
+    "estadisticas": [],
+    "transformaciones": [],
+    "logro": "sigil-of-baphomet",
+    "efectos": [
+      "Al matar a un enemigo, Isaac es invencible durante 1 segundo.",
+      "Con más muertes seguidas se alarga hasta 5 segundos."
+    ],
+    "imagen": "/img/trinkets/189.png"
+  }
+]

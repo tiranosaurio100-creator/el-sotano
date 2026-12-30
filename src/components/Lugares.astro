@@ -1,0 +1,24 @@
+---
+import { lugaresPorModo } from '../lib/lugares';
+import { guia } from '../lib/secciones';
+
+interface Props { lugares: string[] }
+const { t } = guia(Astro.url);
+const { normal, greed } = lugaresPorModo(Astro.props.lugares);
+const grupos = [{ titulo: t('Modo normal'), lista: normal }, { titulo: t('Modo Greed'), lista: greed }].filter((g) => g.lista.length > 0);
+---
+
+{grupos.map(({ titulo, lista }) => (
+  <>
+    <h3>{titulo}</h3>
+    <ul class="enlaces">
+      {lista.map((l) => <li><img src={l.icono} alt="" width="24" height="24" loading="lazy" />{t(l.nombre)}</li>)}
+    </ul>
+  </>
+))}
+
+<style>
+  ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+  li { display: flex; align-items: center; gap: 0.5rem; }
+  img { object-fit: contain; image-rendering: pixelated; }
+</style>

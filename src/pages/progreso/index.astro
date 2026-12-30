@@ -1,0 +1,630 @@
+---
+import Base from '../../layouts/Base.astro';
+import Estampa from '../../components/Estampa.astro';
+import { GRUPOS_LUGARES, claveLugar, lugaresPorModo } from '../../lib/lugares';
+import { MARCAS } from '../../lib/partida';
+import { guia, type Ficha, type Seccion } from '../../lib/secciones';
+import { NOMBRE_VERSION, VERSIONES_CON_ICONO, iconoVersion, type Version } from '../../lib/versiones';
+
+const { t, ruta, buscar, fichasDe } = guia(Astro.url);
+const [personajes, items, trinkets, desafios, logros] = await Promise.all([
+  fichasDe('personajes'), fichasDe('items'), fichasDe('trinkets'), fichasDe('desafios'), fichasDe('logros'),
+]);
+
+/** Repentance+ se cuenta dentro de Repentance, como en los filtros. */
+const juegoDe = (v: Version) => (v === 'repentance-plus' ? 'repentance' : v);
+const numeroLogro = new Map(logros.map((l) => [l.id, l.data.numero]));
+const logroDe = (f: Ficha) => ('logro' in f.data && f.data.logro ? numeroLogro.get(f.data.logro.id) : undefined);
+
+const marcas = await Promise.all(MARCAS.map(async (m) => {
+  if (!m.jefe) return { ...m, nombre: 'Boss Rush', juego: 'rebirth' };
+  const jefe = await buscar({ collection: 'bestiario', id: m.jefe });
+  return { ...m, nombre: m.capa === 'greed' ? t('Modo Greed') : jefe.data.nombre, juego: juegoDe(jefe.data.anadidoEn) };
+}));
+
+// Los topes que marca el propio juego, con el dibujo de su logro.
+const topes = [41, 69, 84, 235, 339, 637].map((n) => logros.find((l) => l.data.numero === n)!);
+
+// Los logros de daily runs, con el contador del que dependen y cuánto piden.
+const diarias = [
+  { numero: 325, contador: 'jugadas', meta: 31 },
+  { numero: 354, contador: 'ganadas', meta: 7 },
+  { numero: 336, contador: 'racha', meta: 5 },
+  { numero: 640, contador: undefined, meta: undefined }, // En línea: el juego no lleva la cuenta aparte
+].map((d) => ({ ...d, logro: logros.find((l) => l.data.numero === d.numero)! }));
+
+/** Los items sin lugares no salen al azar: se consiguen de otra forma. */
+const ESPECIAL = 'especial';
+const conItems = new Set(items.flatMap((f) => f.data.dondeSeObtiene));
+const gruposLugares = GRUPOS_LUGARES.map((g) => ({ ...g, lugares: g.lugares.filter((l) => conItems.has(l)) }));
+const lugaresDe = (f: Ficha) => {
+  if (f.collection !== 'items') return undefined;
+  const { normal, greed } = lugaresPorModo(f.data.dondeSeObtiene);
+  const nombres = (lista: { nombre: string }[]) => lista.map((l) => t(l.nombre)).join(', ');
+  return { claves: f.data.dondeSeObtiene.map(claveLugar).join(' ') || ESPECIAL, normal: nombres(normal), greed: nombres(greed) };
+};
+
+const listas = [
+  { id: 'desafios', titulo: t('Desafíos por completar'), fichas: desafios, completo: t('Has completado todos los desafíos.') },
+  { id: 'items', titulo: t('Items por coger'), fichas: items, completo: t('Has cogido todos los items.') },
+  { id: 'trinkets', titulo: t('Trinkets por desbloquear'), fichas: trinkets, completo: t('Tienes desbloqueados todos los trinkets.'), nota: t('El juego no guarda qué trinkets has cogido. Aquí salen los que todavía no te pueden aparecer.') },
+  { id: 'logros', titulo: t('Logros por conseguir'), fichas: logros, completo: t('Has conseguido todos los logros.') },
+] satisfies { id: Seccion; titulo: string; fichas: Ficha[]; completo: string; nota?: string }[];
+
+// Lo que escribe el script de la página, ya en su idioma.
+const TEXTOS = {
+  leyendo: t('Leyendo la partida…'),
+  grande: t('es demasiado grande para ser una partida.'),
+  cerrada: t('no se ha podido abrir.'),
+  ilegible: t('no se ha podido leer.'),
+  ajena: t('no es una partida de The Binding of Isaac: Rebirth.'),
+  danada: t('la partida está incompleta o dañada.'),
+  antigua: t('la partida es de una versión anterior a Afterbirth+ y no se puede leer.'),
+  leida: t('Página {n}: {archivo}.'),
+  porciento: t('{n} %'),
+  vacia: t('vacía'),
+  paginaVacia: t('La página {n} está vacía. Añade su archivo para ver qué te falta.'),
+  todo: t('Lo tienes todo: {total} logros e items.'),
+  resumen: t('Tienes {n} de {total}. Te faltan {faltan}.'),
+  sinTope: t('todavía ninguno'),
+  conseguido: t('Conseguido'),
+  pendiente: t('Pendiente'),
+  sinMarcas: t('Sin marcas todavía.'),
+  falta: t('Falta: {lista}.'),
+  soloNormal: t('Solo en normal: {lista}.'),
+  bloqueado: t('Sin desbloquear.'),
+  completo: t('Completo en difícil.'),
+  marcas: t('{n} de {total} marcas, {dificiles} en difícil'),
+  parte: t('{n} de {total}'),
+  verUno: t('Ver el que falta'),
+  verVarios: t('Ver los {n} que faltan'),
+  filtrados: t('Salen {n} de los {total} que faltan.'),
+  sinCoincidir: t('Ninguno de los que faltan coincide. Prueba con otro filtro.'),
+  quitada: t('Se ha quitado la página {n}. Tu partida del juego no ha cambiado.'),
+};
+export type Textos = typeof TEXTOS;
+---
+
+<Base titulo={t('Progreso de página')} descripcion={t('Añade tu partida de The Binding of Isaac: Rebirth y mira qué te falta: marcas de personajes, desafíos, items, trinkets y logros.')}>
+  <h1>{t('Progreso de página')}</h1>
+  <p class="tenue intro">{t('Añade tu partida y mira qué te falta en cada una de tus tres páginas.')}</p>
+  <noscript><p class="aviso">{t('Esta página necesita JavaScript para leer tu partida.')}</p></noscript>
+
+  <div id="app" hidden>
+    <section class="entrada" aria-labelledby="t-entrada">
+      <h2 id="t-entrada">{t('Tu partida')}</h2>
+      <label class="soltar">
+        <input id="archivo" type="file" accept=".dat" multiple />
+        <strong>{t('Elige tus archivos o suéltalos aquí')}</strong>
+        <span class="tenue">{t('Puedes añadir las tres páginas a la vez. Se leen en tu navegador y no se envían a ningún sitio.')}</span>
+      </label>
+      <p id="error" class="error" role="alert" hidden></p>
+      <p id="estado" class="tenue" role="status"></p>
+      <details class="ayuda">
+        <summary>{t('¿Dónde está el archivo?')}</summary>
+        <ol>
+          <li set:html={t('Abre la carpeta donde tienes instalado Steam. Suele ser <code>C:\\Program Files (x86)\\Steam</code>.')} />
+          <li set:html={t('Entra en <code>userdata</code>, en la carpeta con tu número de usuario y después en <code>250900\\remote</code>.')} />
+          <li set:html={t('Coge el archivo que termina en <code>persistentgamedata1.dat</code>. El número es la página: 1, 2 o 3.')} />
+        </ol>
+        <p set:html={t('El principio del nombre indica la versión: <code>rep+</code> es Repentance+, <code>rep_</code> es Repentance y <code>abp_</code> es Afterbirth+. Elige la que juegas ahora.')} />
+        <p set:html={t('Si no juegas con Steam Cloud, busca en <code>Documentos\\My Games</code>, en la carpeta de tu versión del juego.')} />
+      </details>
+    </section>
+
+    <form id="controles">
+      <fieldset>
+        <legend>{t('Página')}</legend>
+        <div class="opciones">
+          {[1, 2, 3].map((n) => (
+            <label class="opcion"><input type="radio" name="pagina" value={n} checked={n === 1} /><span>{t('Página {n}', { n })} <span class="tenue" data-pagina={n}>{t('vacía')}</span></span></label>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>{t('Qué juegos cuentan')}</legend>
+        <div class="opciones">
+          {VERSIONES_CON_ICONO.map((v) => (
+            <label class="opcion"><input type="checkbox" name="juego" value={v} checked disabled={v === 'rebirth'} /><img src={iconoVersion(v)} alt="" width="20" height="24" />{NOMBRE_VERSION[v]}</label>
+          ))}
+        </div>
+      </fieldset>
+    </form>
+
+    <p id="vacia" class="aviso"></p>
+
+    <div id="resultado" hidden>
+      <section aria-labelledby="t-total">
+        <div class="cabecera"><h2 id="t-total">{t('Total')}</h2><p id="porcentaje"></p></div>
+        <p id="resumen" class="tenue"></p>
+        <ul class="barra">
+          {VERSIONES_CON_ICONO.map((v) => (
+            <li data-tramo={v}>
+              <span class="tramo"><img src={iconoVersion(v)} alt="" width="16" height="20" />{NOMBRE_VERSION[v]} <strong data-valor></strong></span>
+              <span class="hueco" aria-hidden="true"><span class="relleno"></span></span>
+            </li>
+          ))}
+        </ul>
+        <p class="tenue nota-barra">{t('La barra cuenta logros e items, lo mismo que pide Dead God.')}</p>
+
+        <h3>{t('Tu tope:')} <span id="tope"></span></h3>
+        <ul class="topes">
+          {topes.map((l) => (
+            <li data-tope={l.data.numero} data-version={juegoDe(l.data.anadidoEn)} data-nombre={l.data.nombre}>
+              <a href={ruta('logros', l.id)}>
+                <span class="papel"><img src={l.data.imagen} alt="" width="150" height="100" loading="lazy" /></span>
+                <span class="nombre">{l.data.nombre}</span>
+                <span class="tenue" data-conseguido></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="t-diarias">
+        <h2 id="t-diarias">{t('Daily runs')}</h2>
+        <dl class="marcador">
+          <div><dt>{t('Jugadas')}</dt><dd data-contador="jugadas"></dd></div>
+          <div><dt>{t('Ganadas')}</dt><dd data-contador="ganadas"></dd></div>
+          <div><dt>{t('Ganadas seguidas')}</dt><dd data-contador="racha"></dd></div>
+        </dl>
+        <p class="tenue">{t('La racha es la que llevas ahora: vuelve a cero si juegas una y no la ganas. El juego no guarda tu mejor racha.')}</p>
+        <ul class="topes">
+          {diarias.map(({ logro: l, contador, meta }) => (
+            <li data-diaria={l.data.numero} data-version={juegoDe(l.data.anadidoEn)} data-de={contador} data-meta={meta}>
+              <a href={ruta('logros', l.id)}>
+                <span class="papel"><img src={l.data.imagen} alt="" width="150" height="100" loading="lazy" /></span>
+                <span class="nombre">{l.data.nombre}</span>
+                <span class="tenue">{l.data.comoSeConsigue}</span>
+                <span class="avance"><strong data-conseguido></strong>{meta && <span class="hueco" aria-hidden="true"><span class="relleno"></span></span>}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="t-personajes">
+        <div class="cabecera"><h2 id="t-personajes">{t('Personajes')}</h2><p id="total-personajes" class="tenue"></p></div>
+        <p class="tenue">{t('Cada símbolo es un boss. En negro, superado en normal; con sangre, en difícil. Los que están casi borrados te faltan. Delirium no tiene símbolo: rompe el papel.')}</p>
+        <details class="ayuda leyenda">
+          <summary>{t('¿Qué es cada símbolo?')}</summary>
+          <ul>{marcas.map((m) => <li data-version={m.juego}><img src={`/img/nota/${m.capa}-1.png`} alt="" width="32" height="32" loading="lazy" />{m.nombre}</li>)}</ul>
+        </details>
+        <ul class="notas">
+          {personajes.map((p, i) => (
+            <li data-personaje={i} data-version={juegoDe(p.data.anadidoEn)} data-logro={logroDe(p)} data-corrupto={p.data.corrupto || undefined}>
+              <a href={ruta('personajes', p.id)}><Estampa ficha={p} tamano={40} /><span class="nombre">{p.data.nombre}</span></a>
+              <div class="nota" aria-hidden="true">
+                {marcas.map((m, j) => <img data-marca={j} data-capa={m.capa} alt="" width={m.capa === 'paper' ? 96 : 16} height={m.capa === 'paper' ? 96 : 16} style={`left:${(m.x / 96) * 100}%;top:${(m.y / 96) * 100}%`} />)}
+              </div>
+              <p class="tenue" data-texto></p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {listas.map((l) => (
+        <section aria-labelledby={`t-${l.id}`} data-lista={l.id}>
+          <div class="cabecera"><h2 id={`t-${l.id}`}>{l.titulo}</h2><p class="tenue" data-cuenta></p></div>
+          {l.nota && <p class="tenue">{l.nota}</p>}
+          <p class="completo" data-completo hidden>{l.completo}</p>
+          <details>
+            <summary>{t('Ver los que faltan')}</summary>
+            <form class="filtros" aria-label={t('Filtrar {titulo}', { titulo: l.titulo.toLowerCase() })}>
+              <label>{t('Añadido en')}
+                <select name={l.id} data-campo="version">
+                  <option value="">{t('Todos')}</option>
+                  {VERSIONES_CON_ICONO.map((v) => <option value={v}>{NOMBRE_VERSION[v]}</option>)}
+                </select>
+              </label>
+              {l.id === 'items' && (
+                <label>{t('Dónde se obtiene')}
+                  <select name="lugar" data-campo="lugares">
+                    <option value="">{t('Cualquier lugar')}</option>
+                    {gruposLugares.map((g) => (
+                      <optgroup label={t(g.titulo)}>{g.lugares.map((lugar) => <option value={claveLugar(lugar)}>{t(lugar)}</option>)}</optgroup>
+                    ))}
+                    <option value={ESPECIAL}>{t('De una forma especial')}</option>
+                  </select>
+                </label>
+              )}
+              <p class="tenue" role="status" data-filtrados></p>
+            </form>
+            <ul class="faltan">
+              {l.fichas.map((f) => {
+                const lugares = lugaresDe(f);
+                return (
+                  <li data-numero={f.data.numero} data-version={juegoDe(f.data.anadidoEn)} data-logro={logroDe(f)} data-lugares={lugares?.claves}>
+                    <a href={ruta(l.id, f.id)}>
+                      <Estampa ficha={f} tamano={40} />
+                      <span>
+                        <span class="nombre">{f.data.nombre}</span>
+                        <span class="bloqueo" data-bloqueado hidden>{t('Sin desbloquear')}</span>
+                        {lugares?.normal && <span class="tenue">{lugares.normal}</span>}
+                        {lugares?.greed && <span class="tenue">{t('Modo Greed')}: {lugares.greed}</span>}
+                        {lugares?.claves === ESPECIAL && <span class="tenue">{t('De una forma especial')}</span>}
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
+        </section>
+      ))}
+      <button id="quitar" type="button">{t('Quitar esta partida')}</button>
+    </div>
+  </div>
+</Base>
+
+<script id="textos" type="application/json" set:html={JSON.stringify(TEXTOS)} />
+<script id="datos-marcas" type="application/json" set:html={JSON.stringify(marcas.map((m) => ({ nombre: m.nombre, juego: m.juego })))} />
+
+<script>
+  import type { Textos } from './index.astro';
+  import { TAMANO_MAXIMO, leerDiarias, leerMarca, leerPartida, type Partida } from '../../lib/partida';
+
+  const $ = <T extends HTMLElement>(selector: string, dentro: ParentNode = document) => dentro.querySelector<T>(selector)!;
+  const $$ = (selector: string, dentro: ParentNode = document) => [...dentro.querySelectorAll<HTMLElement>(selector)];
+  const JUEGOS = ['rebirth', 'afterbirth', 'afterbirth-plus', 'repentance'];
+  const marcas: { nombre: string; juego: string }[] = JSON.parse($('#datos-marcas').textContent!);
+  const TEXTOS: Textos = JSON.parse($('#textos').textContent!);
+  const poner = (clave: keyof Textos, valores: Record<string, string | number> = {}) =>
+    TEXTOS[clave].replace(/\{(\w+)\}/g, (_, nombre) => String(valores[nombre]));
+  const paginas = new Map<string, Partida>();
+  const controles = $<HTMLFormElement>('#controles');
+  const archivo = $<HTMLInputElement>('#archivo');
+  const paginaActual = () => String(new FormData(controles).get('pagina'));
+
+  // --- Guardado mientras la pestaña siga abierta: así no se pierde al ir a una ficha y volver ---
+  const clave = (n: string) => `pagina-${n}`;
+  function recordar(n: string, datos: ArrayBuffer) {
+    try { sessionStorage.setItem(clave(n), btoa(Array.from(new Uint8Array(datos), (b) => String.fromCharCode(b)).join(''))); } catch { /* Sin sitio o sin permiso: solo se pierde al cambiar de página. */ }
+  }
+  function recuperar() {
+    for (const n of ['1', '2', '3']) {
+      try {
+        const texto = sessionStorage.getItem(clave(n));
+        if (texto) paginas.set(n, leerPartida(Uint8Array.from(atob(texto), (c) => c.charCodeAt(0)).buffer));
+      } catch { /* Copia ilegible: se pide el archivo otra vez. */ }
+    }
+  }
+
+  // --- Lectura de archivos ---
+  async function anadir(archivos: File[]) {
+    if (!archivos.length) return;
+    const errores: string[] = [];
+    const leidas = new Map<string, { nombre: string; partida: Partida; datos: ArrayBuffer }>();
+    $('#estado').textContent = TEXTOS.leyendo;
+    for (const f of archivos) {
+      try {
+        if (f.size > TAMANO_MAXIMO) throw new Error('grande');
+        const datos = await f.arrayBuffer().catch(() => { throw new Error('cerrada'); });
+        const partida = leerPartida(datos);
+        const n = f.name.match(/persistentgamedata([123])/i)?.[1] ?? paginaActual();
+        // Si llegan varias versiones de la misma página, vale la más nueva.
+        const otra = leidas.get(n);
+        if (!otra || partida.logros.length >= otra.partida.logros.length) leidas.set(n, { nombre: f.name, partida, datos });
+      } catch (e) {
+        const motivo = e instanceof Error && e.message in TEXTOS ? (e.message as keyof Textos) : 'ilegible';
+        errores.push(`${f.name}: ${TEXTOS[motivo]}`);
+      }
+    }
+    for (const [n, { partida, datos }] of leidas) { paginas.set(n, partida); recordar(n, datos); }
+    const primera = [...leidas.keys()].sort()[0];
+    if (primera && !leidas.has(paginaActual())) $<HTMLInputElement>(`[name=pagina][value="${primera}"]`).checked = true;
+    $('#estado').textContent = [...leidas].sort().map(([n, l]) => poner('leida', { n, archivo: l.nombre })).join(' ');
+    $('#error').textContent = errores.join(' ');
+    $('#error').hidden = !errores.length;
+    archivo.value = '';
+    pintar();
+  }
+
+  // --- Cálculo ---
+  const porCiento = (hecho: number, total: number) => (total ? Math.floor((hecho / total) * 100) : 0);
+  /** Lo que se cuenta en cada lista, y si está hecho. Un trinket cuenta como hecho si está desbloqueado. */
+  function hecho(p: Partida, lista: string, li: HTMLElement) {
+    const n = Number(li.dataset.numero);
+    if (lista === 'trinkets') return !li.dataset.logro || Boolean(p.logros[Number(li.dataset.logro)]);
+    return Boolean((lista === 'items' ? p.items : lista === 'desafios' ? p.desafios : p.logros)[n]);
+  }
+  function existe(p: Partida, lista: string, li: HTMLElement) {
+    const n = Number(li.dataset.numero);
+    if (JUEGOS.indexOf(li.dataset.version!) > juegoMaximo(p)) return false;
+    if (lista === 'trinkets') return !li.dataset.logro || Number(li.dataset.logro) < p.logros.length;
+    return n < (lista === 'items' ? p.items : lista === 'desafios' ? p.desafios : p.logros).length;
+  }
+  /** Una partida de Afterbirth+ no conoce lo que añadió Repentance. */
+  const juegoMaximo = (p: Partida) => (p.logros.length > 404 ? 3 : 2);
+
+  const listas = $$('[data-lista]').map((seccion) => ({ id: seccion.dataset.lista!, seccion, filas: $$('.faltan > li', seccion), selectores: $$('.filtros select', seccion) as HTMLSelectElement[] }));
+  const NOMBRE_OPCION = new Map(listas.flatMap((l) => l.selectores.flatMap((s) => [...s.options].map((o) => [o, o.text] as const))));
+
+  function pintar() {
+    const n = paginaActual();
+    const p = paginas.get(n);
+    for (const e of $$('[data-pagina]')) {
+      const otra = paginas.get(e.dataset.pagina!);
+      e.textContent = otra ? poner('porciento', { n: total(otra, new Set(JUEGOS)).porcentaje }) : TEXTOS.vacia;
+    }
+    $('#resultado').hidden = !p;
+    $('#vacia').hidden = Boolean(p);
+    $('#vacia').textContent = poner('paginaVacia', { n });
+    if (!p) return;
+
+    const juegos = new Set(['rebirth', ...new FormData(controles).getAll('juego').map(String)]);
+    pintarTotal(p, juegos);
+    pintarDiarias(p, juegos);
+    pintarPersonajes(p, juegos);
+    pintarListas(p, juegos);
+  }
+
+  function total(p: Partida, juegos: Set<string>) {
+    const tramos = new Map(JUEGOS.map((j) => [j, { hecho: 0, total: 0 }]));
+    for (const { id, filas } of listas) {
+      if (id !== 'logros' && id !== 'items') continue;
+      for (const li of filas) {
+        if (!juegos.has(li.dataset.version!) || !existe(p, id, li)) continue;
+        const tramo = tramos.get(li.dataset.version!)!;
+        tramo.total++;
+        if (hecho(p, id, li)) tramo.hecho++;
+      }
+    }
+    const suma = [...tramos.values()].reduce((a, t) => ({ hecho: a.hecho + t.hecho, total: a.total + t.total }));
+    return { tramos, ...suma, porcentaje: porCiento(suma.hecho, suma.total) };
+  }
+
+  function pintarTotal(p: Partida, juegos: Set<string>) {
+    const t = total(p, juegos);
+    $('#porcentaje').textContent = poner('porciento', { n: t.porcentaje });
+    $('#resumen').textContent = t.hecho === t.total ? poner('todo', { total: t.total }) : poner('resumen', { n: t.hecho, total: t.total, faltan: t.total - t.hecho });
+    for (const li of $$('[data-tramo]')) {
+      const tramo = t.tramos.get(li.dataset.tramo!)!;
+      li.hidden = !tramo.total;
+      li.style.setProperty('--peso', String(tramo.total));
+      li.classList.toggle('lleno', tramo.hecho === tramo.total);
+      $('[data-valor]', li).textContent = poner('porciento', { n: porCiento(tramo.hecho, tramo.total) });
+      $('.relleno', li).style.width = `${(tramo.hecho / (tramo.total || 1)) * 100}%`;
+    }
+    let tope = TEXTOS.sinTope;
+    for (const li of $$('[data-tope]')) {
+      const numero = Number(li.dataset.tope);
+      const conseguido = Boolean(p.logros[numero]);
+      li.hidden = !juegos.has(li.dataset.version!) || numero >= p.logros.length;
+      li.classList.toggle('pendiente', !conseguido);
+      $('[data-conseguido]', li).textContent = conseguido ? TEXTOS.conseguido : TEXTOS.pendiente;
+      if (conseguido && !li.hidden) tope = li.dataset.nombre!;
+    }
+    $('#tope').textContent = tope;
+  }
+
+  function pintarDiarias(p: Partida, juegos: Set<string>) {
+    const diarias = leerDiarias(p);
+    for (const dd of $$('[data-contador]')) dd.textContent = String(diarias[dd.dataset.contador as keyof typeof diarias]);
+    for (const li of $$('[data-diaria]')) {
+      const numero = Number(li.dataset.diaria), meta = Number(li.dataset.meta);
+      const conseguido = Boolean(p.logros[numero]);
+      li.hidden = !juegos.has(li.dataset.version!) || numero >= p.logros.length;
+      li.classList.toggle('pendiente', !conseguido);
+      li.classList.toggle('lleno', conseguido);
+      const lleva = meta ? Math.min(diarias[li.dataset.de as keyof typeof diarias], meta) : 0;
+      $('[data-conseguido]', li).textContent = conseguido ? TEXTOS.conseguido : meta ? poner('parte', { n: lleva, total: meta }) : TEXTOS.pendiente;
+      if (meta) $('.relleno', li).style.width = `${conseguido ? 100 : (lleva / meta) * 100}%`;
+    }
+  }
+
+  function pintarPersonajes(p: Partida, juegos: Set<string>) {
+    let hechas = 0, dificiles = 0, todas = 0;
+    const vale = (juego: string) => juegos.has(juego) && JUEGOS.indexOf(juego) <= juegoMaximo(p);
+    for (const li of $$('.leyenda li')) li.hidden = !vale(li.dataset.version!);
+    for (const li of $$('[data-personaje]')) {
+      li.hidden = !vale(li.dataset.version!);
+      if (li.hidden) continue;
+      const faltan: string[] = [], enNormal: string[] = [];
+      let cuentan = 0;
+      for (const img of $$('[data-marca]', li) as HTMLImageElement[]) {
+        const i = Number(img.dataset.marca), marca = marcas[i], capa = img.dataset.capa!;
+        const cuenta = vale(marca.juego);
+        const nivel = cuenta ? leerMarca(p, Number(li.dataset.personaje), i) : 0;
+        if (capa === 'paper') img.src = `/img/nota/paper-${nivel + (li.dataset.corrupto === undefined ? 0 : 3)}.png`;
+        else {
+          img.hidden = !cuenta;
+          img.classList.toggle('falta', !nivel);
+          img.src = `/img/nota/${capa}-${nivel || 1}.png`;
+        }
+        if (!cuenta) continue;
+        cuentan++;
+        if (nivel === 0) faltan.push(marca.nombre);
+        if (nivel === 1) enNormal.push(marca.nombre);
+      }
+      todas += cuentan; hechas += cuentan - faltan.length; dificiles += cuentan - faltan.length - enNormal.length;
+      const bloqueado = Boolean(li.dataset.logro) && !p.logros[Number(li.dataset.logro)];
+      li.classList.toggle('bloqueado', bloqueado);
+      const frases = [
+        faltan.length && (faltan.length === cuentan ? TEXTOS.sinMarcas : poner('falta', { lista: faltan.join(', ') })),
+        enNormal.length && poner('soloNormal', { lista: enNormal.join(', ') }),
+      ].filter(Boolean);
+      $('[data-texto]', li).textContent = bloqueado ? TEXTOS.bloqueado : frases.join(' ') || TEXTOS.completo;
+    }
+    $('#total-personajes').textContent = poner('marcas', { n: hechas, total: todas, dificiles });
+  }
+
+  function pintarListas(p: Partida, juegos: Set<string>) {
+    for (const { id, seccion, filas, selectores } of listas) {
+      let cuentan = 0;
+      const pendientes: HTMLElement[] = [];
+      for (const li of filas) {
+        const cuenta = juegos.has(li.dataset.version!) && existe(p, id, li);
+        const falta = cuenta && !hecho(p, id, li);
+        li.hidden = true;
+        if (cuenta) cuentan++;
+        if (falta) pendientes.push(li);
+        // En items y desafíos, avisa de los que antes hay que desbloquear. En trinkets ya lo dice el título.
+        if (id === 'items') $('[data-bloqueado]', li).hidden = !li.dataset.logro || Boolean(p.logros[Number(li.dataset.logro)]);
+      }
+      const faltan = pendientes.length;
+      filtrar(seccion, selectores, pendientes);
+      $('[data-cuenta]', seccion).textContent = poner('parte', { n: cuentan - faltan, total: cuentan });
+      $('[data-completo]', seccion).hidden = faltan > 0;
+      $('details', seccion).hidden = !faltan;
+      $('summary', seccion).textContent = faltan === 1 ? TEXTOS.verUno : poner('verVarios', { n: faltan });
+    }
+  }
+
+  /** Enseña los pendientes que cumplen los filtros de su lista y pone en cada opción cuántos hay. */
+  function filtrar(seccion: HTMLElement, selectores: HTMLSelectElement[], pendientes: HTMLElement[]) {
+    const tiene = (li: HTMLElement, s: HTMLSelectElement, valor = s.value) => !valor || li.dataset[s.dataset.campo!]!.split(' ').includes(valor);
+    for (const s of selectores) {
+      // Cada filtro cuenta lo que dejan pasar los demás.
+      const quedan = pendientes.filter((li) => selectores.every((otro) => otro === s || tiene(li, otro)));
+      for (const o of s.options) {
+        const n = quedan.filter((li) => tiene(li, s, o.value)).length;
+        o.text = `${NOMBRE_OPCION.get(o)} (${n})`;
+        o.disabled = Boolean(o.value) && !n && !o.selected;
+      }
+    }
+    const visibles = pendientes.filter((li) => selectores.every((s) => tiene(li, s)));
+    for (const li of visibles) li.hidden = false;
+    const puesto = selectores.some((s) => s.value);
+    $('[data-filtrados]', seccion).textContent = !puesto ? '' : visibles.length ? poner('filtrados', { n: visibles.length, total: pendientes.length }) : TEXTOS.sinCoincidir;
+  }
+
+  // Los filtros van en la dirección: se conservan al volver atrás y al cambiar de idioma.
+  const selectores = listas.flatMap((l) => l.selectores);
+  function recuperarFiltros() {
+    const consulta = new URLSearchParams(location.search);
+    for (const s of selectores) {
+      const valor = consulta.get(s.name) ?? '';
+      s.value = [...s.options].some((o) => o.value === valor) ? valor : '';
+      if (s.value) s.closest('details')!.open = true;
+    }
+  }
+
+  // --- Eventos ---
+  const soltar = $('.soltar');
+  archivo.addEventListener('change', () => anadir([...(archivo.files ?? [])]));
+  // Soltar un archivo fuera del recuadro haría que el navegador lo abriera o descargara.
+  addEventListener('dragover', (e) => { e.preventDefault(); soltar.classList.add('encima'); });
+  addEventListener('dragleave', (e) => { if (!e.relatedTarget) soltar.classList.remove('encima'); });
+  addEventListener('drop', (e) => { e.preventDefault(); soltar.classList.remove('encima'); anadir([...(e.dataTransfer?.files ?? [])]); });
+  controles.addEventListener('change', pintar);
+  controles.addEventListener('submit', (e) => e.preventDefault());
+  for (const s of selectores) {
+    s.form!.addEventListener('submit', (e) => e.preventDefault());
+    s.addEventListener('change', () => {
+      const consulta = new URLSearchParams(selectores.filter((x) => x.value).map((x) => [x.name, x.value])).toString();
+      history.replaceState(null, '', consulta ? `?${consulta}` : location.pathname);
+      pintar();
+    });
+  }
+  $('#quitar').addEventListener('click', () => {
+    const n = paginaActual();
+    paginas.delete(n);
+    $('#error').hidden = true;
+    try { sessionStorage.removeItem(clave(n)); } catch { /* No había copia. */ }
+    $('#estado').textContent = poner('quitada', { n });
+    pintar();
+    archivo.focus();
+  });
+
+  recuperar();
+  recuperarFiltros();
+  if (!paginas.has(paginaActual()) && paginas.size) $<HTMLInputElement>(`[name=pagina][value="${[...paginas.keys()][0]}"]`).checked = true;
+  $('#app').hidden = false;
+  pintar();
+</script>
+
+<style>
+  .intro { margin-block: 0.5rem 1.5rem; }
+  section { margin-top: 2.5rem; }
+  .entrada { margin-top: 0; }
+  .cabecera { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; margin-bottom: 0.5rem; }
+  .soltar { position: relative; display: grid; gap: 0.25rem; margin-top: 0.75rem; padding: 1.75rem 1.25rem; text-align: center; background: rgb(0 0 0 / 0.25); border: 3px dashed var(--control); cursor: pointer; }
+  .soltar input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+  .soltar:hover, .soltar.encima { border-color: var(--acento); background: var(--losa); }
+  .soltar:has(:focus-visible) { outline: 3px solid var(--acento); outline-offset: 3px; }
+  .error { margin-top: 0.75rem; padding: 0.6rem 1rem; max-width: none; border: 2px solid var(--jefe); background: rgb(0 0 0 / 0.25); }
+  #estado:not(:empty) { margin-top: 0.75rem; }
+  summary { width: fit-content; max-width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; margin-top: 0.75rem; background: var(--losa) var(--brillo); border: 2px solid var(--junta); cursor: pointer; }
+  summary:hover { background-color: var(--losa-clara); border-color: var(--acento); }
+  .ayuda ol { margin: 0.75rem 0; padding-left: 1.5rem; }
+  .ayuda p { margin-top: 0.5rem; }
+  .ayuda :global(code) { font-size: 0.95em; color: var(--hueso); overflow-wrap: anywhere; }
+
+  #controles { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-block: 2rem 1.5rem; }
+  fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  legend { padding: 0; margin-bottom: 0.25rem; font-size: 0.9375rem; color: var(--ceniza); }
+  .opciones { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .opcion { position: relative; display: flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.3rem 0.75rem; background: var(--pared); border: 2px solid var(--junta); cursor: pointer; }
+  .opcion img { object-fit: contain; image-rendering: pixelated; }
+  .opcion input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+  .opcion input:disabled { cursor: default; }
+  .opcion:hover:not(:has(:disabled)) { background: var(--losa); border-color: var(--acento); }
+  .opcion:has(:checked) { background: var(--losa-clara); border-color: var(--acento); box-shadow: inset 0 -3px 0 var(--acento); }
+  .opcion:not(:has(:checked)) img { opacity: 0.4; }
+  .opcion:has(:focus-visible) { outline: 3px solid var(--acento); outline-offset: 2px; }
+
+  #porcentaje { font: 400 2.5rem/1 var(--pixel); color: var(--acento); }
+  /* Un tramo por juego, tan largo como cosas añadió. */
+  .barra { display: flex; gap: 4px; margin-top: 1rem; }
+  .barra li { flex: var(--peso, 1) 1 0; min-width: 8.5rem; }
+  .tramo { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.4rem; margin-bottom: 0.35rem; }
+  .tramo img { object-fit: contain; image-rendering: pixelated; }
+  .hueco { display: block; height: 28px; background: var(--pared); border: 3px solid var(--junta); }
+  .relleno { display: block; height: 100%; background: linear-gradient(#ffe08a 0 25%, var(--acento) 25% 70%, #c98a1b 70%); }
+  .lleno .hueco { border-color: var(--acento); }
+  .nota-barra { margin-block: 0.75rem 1.5rem; }
+  h3 span { color: var(--acento); }
+  .topes { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.75rem; margin-top: 0.75rem; }
+  .topes a { display: grid; gap: 0.25rem; height: 100%; padding: 0.6rem; align-content: start; color: var(--hueso); text-decoration: none; background: var(--losa) var(--brillo); border: 2px solid var(--junta); }
+  .topes a:hover, .topes a:focus-visible, .faltan a:hover, .faltan a:focus-visible { background-color: var(--losa-clara); border-color: var(--acento); }
+  .papel { display: block; background: #d9c9ae; }
+  .papel img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+  .pendiente .papel { opacity: 0.35; }
+  .topes .nombre { font-weight: 700; line-height: 1.25; }
+
+  .marcador { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-block: 0.75rem; }
+  .marcador div { display: flex; flex-direction: column-reverse; justify-content: flex-end; flex: 1 1 8rem; padding: 0.75rem 1rem; background: var(--losa) var(--brillo); border: 2px solid var(--junta); }
+  .marcador dt { color: var(--ceniza); }
+  .marcador dd { margin: 0; font: 400 2.5rem/1 var(--pixel); color: var(--acento); }
+  .avance { display: grid; gap: 0.35rem; align-self: end; }
+  .avance .hueco { height: 16px; border-width: 2px; }
+
+  .notas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(11rem, 100%), 1fr)); gap: 1.25rem 1rem; margin-top: 1.25rem; }
+  .notas a { display: flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; color: var(--hueso); text-decoration: none; }
+  .notas a:hover { color: var(--acento); }
+  .notas .nombre { font: 400 1.4rem/1 var(--pixel); }
+  .nota { position: relative; width: 100%; max-width: 192px; aspect-ratio: 1; margin-bottom: -1.25rem; }
+  .nota img { position: absolute; width: calc(100% / 6); height: calc(100% / 6); image-rendering: pixelated; }
+  .nota [data-capa='paper'] { width: 100%; height: 100%; z-index: 0; }
+  .nota :not([data-capa='paper']) { z-index: 1; }
+  .nota .falta { opacity: 0.16; }
+  .bloqueado .nota, .bloqueado a > :global(.estampa) { opacity: 0.45; }
+  .notas p { font-size: 0.9375rem; line-height: 1.4; }
+  .leyenda { margin-bottom: 0.5rem; }
+  .leyenda ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
+  .leyenda li { display: flex; align-items: center; gap: 0.5rem; }
+  .leyenda img { background: #e8dadf; image-rendering: pixelated; }
+
+  .completo { color: var(--acento); }
+  .filtros { display: flex; flex-wrap: wrap; align-items: end; gap: 0.75rem 1rem; margin-top: 0.75rem; }
+  .filtros label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; min-width: 0; max-width: 100%; font-size: 0.9375rem; color: var(--ceniza); }
+  .filtros select { min-height: 2.75rem; max-width: 100%; padding: 0.4rem 0.75rem; font: inherit; font-size: 1rem; color: var(--hueso); background: var(--pared); border: 2px solid var(--control); border-radius: 0; cursor: pointer; }
+  .filtros select:hover { border-color: var(--acento); }
+  .filtros p { padding-block: 0.6rem; }
+  .bloqueo { font-size: 0.875rem; color: var(--acento); }
+  .faltan { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 0.5rem; margin-top: 0.75rem; }
+  .faltan a { display: flex; align-items: center; gap: 0.75rem; height: 100%; padding: 0.5rem 0.75rem; color: var(--hueso); text-decoration: none; background: var(--losa) var(--brillo); border: 2px solid var(--junta); }
+  .faltan .nombre { display: block; line-height: 1.25; overflow-wrap: anywhere; }
+  .faltan .tenue { display: block; font-size: 0.875rem; }
+  #quitar { min-height: 2.75rem; margin-top: 2.5rem; padding: 0.4rem 0.75rem; font: inherit; color: var(--hueso); background: var(--losa) var(--brillo); border: 2px solid var(--control); cursor: pointer; }
+  #quitar:hover { background-color: var(--losa-clara); border-color: var(--acento); }
+
+  @media (max-width: 48rem) {
+    /* En el móvil los cuatro tramos no caben en línea: van uno debajo de otro. */
+    .barra { display: grid; gap: 0.75rem; }
+    .barra li { min-width: 0; }
+    .notas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .topes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>

@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { guia } from '../lib/secciones';
+import Bloque from './Bloque.astro';
+import Enlaces from './Enlaces.astro';
+import Lugares from './Lugares.astro';
+import Pendiente from './Pendiente.astro';
+
+/** Apartados que comparten items y trinkets. */
+interface Props { ficha: CollectionEntry<'items'> | CollectionEntry<'trinkets'> }
+const { t, ruta, buscar, buscarTodas } = guia(Astro.url);
+const { data, collection } = Astro.props.ficha;
+const logro = data.logro && (await buscar(data.logro));
+const transformaciones = await buscarTodas(data.transformaciones);
+
+// Los trinkets salen al azar de los mismos sitios. Los que tienen algo propio lo indican en `dondeSeObtiene`.
+const AL_AZAR = ['Al limpiar una sala, a veces', 'En cofres, sobre todo en los viejos', 'De los mendigos, al darles dinero', 'De items que sueltan trinkets al cogerlos o usarlos'].map((lugar) => t(lugar));
+const lugares = data.dondeSeObtiene.length === 0 && collection === 'trinkets' ? AL_AZAR : data.dondeSeObtiene;
+---
+
+<Bloque titulo={t('Qué hace')}>
+  {data.efectos.length > 0 ? <ul>{data.efectos.map((efecto) => <li>{efecto}</li>)}</ul> : <Pendiente />}
+  {collection === 'trinkets' && <p class="tenue" set:html={t(`La versión dorada y el item <a href="{url}">Mom's Box</a> refuerzan el efecto de muchos trinkets.`, { url: ruta('items', 'moms-box') })} />}
+</Bloque>
+<Bloque titulo={t('Cómo se desbloquea')}>
+  {logro
+    ? <>{logro.data.comoSeConsigue ? <p>{logro.data.comoSeConsigue}</p> : <Pendiente />}<Enlaces fichas={[logro]} /></>
+    : <p>{t('Disponible desde el principio.')}</p>}
+</Bloque>
+<Bloque titulo={t('Dónde se obtiene')}>
+  {collection === 'items' && lugares.length > 0 ? <Lugares lugares={lugares} /> : lugares.length > 0
+    ? <ul>{lugares.map((lugar) => <li>{lugar}</li>)}</ul>
+    : <p>{t('No sale al azar en ninguna sala: se consigue de una forma especial.')}</p>}
+</Bloque>
+<Bloque titulo={t('Transformación')}>
+  {transformaciones.length > 0
+    ? transformaciones.map((forma) => <><Enlaces fichas={[forma]} /><p>{forma.data.requisito}</p></>)
+    : <p>{t('No cuenta para ninguna transformación.')}</p>}
+</Bloque>

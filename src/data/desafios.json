@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "pitch-black",
+    "nombre": "Pitch Black",
+    "numero": 1,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/personajes/isaac.png",
+    "resumen": "Una partida a oscuras, sin tiendas y sin saber cuánta vida te queda.",
+    "personaje": "isaac",
+    "reglas": [
+      "No hay tiendas.",
+      "Siempre activas: Curse of Darkness, Curse of the Unknown."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "rune-of-hagalaz",
+    "jefe": "mom"
+  },
+  {
+    "id": "high-brow",
+    "nombre": "High Brow",
+    "numero": 2,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/209.png",
+    "resumen": "Todo gira en torno a las cacas, el pis y los pedos.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "butt-bombs",
+      "number-one",
+      "e-coli",
+      "flush"
+    ],
+    "trinketsIniciales": [
+      "petrified-poop"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "rune-of-jera",
+    "jefe": "mom"
+  },
+  {
+    "id": "head-trauma",
+    "nombre": "Head Trauma",
+    "numero": 3,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/233.png",
+    "resumen": "Tus lágrimas orbitan a tu alrededor: tamaño, retroceso y cadencia sin control.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "tiny-planet",
+      "soy-milk",
+      "iron-bar",
+      "the-small-rock"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "rune-of-ehwaz",
+    "jefe": "mom"
+  },
+  {
+    "id": "darkness-falls",
+    "nombre": "Darkness Falls",
+    "numero": 4,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/126.png",
+    "resumen": "Eve al límite: mucho daño a cambio de poca vida.",
+    "personaje": "eve",
+    "itemsIniciales": [
+      "razor-blade",
+      "dark-matter",
+      "pentagram",
+      "sacrificial-dagger",
+      "whore-of-babylon",
+      "dead-bird"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Satan",
+    "jefe": "satan",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces, desbloquea a Eve y consigue Sacrificial Dagger (derrota a ??? con ella).",
+    "requisitos": [
+      "eve",
+      "it-lives",
+      "sacrificial-dagger"
+    ],
+    "logroDisponible": "challenge-4-darkness-falls",
+    "logro": "rune-of-dagaz"
+  },
+  {
+    "id": "the-tank",
+    "nombre": "The Tank",
+    "numero": 5,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/314.png",
+    "resumen": "Magdalene lenta y resistente, que aplasta rocas y para disparos de frente.",
+    "personaje": "magdalene",
+    "itemsIniciales": [
+      "thunder-thighs",
+      "bucket-of-lard",
+      "infamy",
+      "yum-heart"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Ten 7 o más contenedores de corazón rojo a la vez.",
+    "requisitos": [
+      "magdalene"
+    ],
+    "logroDisponible": "challenge-5-the-tank",
+    "logro": "rune-of-ansuz",
+    "jefe": "mom"
+  },
+  {
+    "id": "solar-system",
+    "nombre": "Solar System",
+    "numero": 6,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/57.png",
+    "resumen": "Sin lágrimas: atacas con las moscas y familiares que giran a tu alrededor.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "distant-admiration",
+      "forever-alone",
+      "halo-of-flies",
+      "transcendence"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 3 veces.",
+    "requisitos": [
+      "a-noose"
+    ],
+    "logroDisponible": "challenge-6-solar-system",
+    "logro": "rune-of-perthro"
+  },
+  {
+    "id": "suicide-king",
+    "nombre": "Suicide King",
+    "numero": 7,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/149.png",
+    "resumen": "Lágrimas explosivas que vuelven hacia ti.",
+    "personaje": "lazarus",
+    "itemsIniciales": [
+      "ipecac",
+      "my-reflection",
+      "mr-mega"
+    ],
+    "otrosIniciales": [
+      "1 píldora al azar"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces y desbloquea a Lazarus.",
+    "requisitos": [
+      "lazarus",
+      "it-lives"
+    ],
+    "logroDisponible": "challenge-7-suicide-king",
+    "logro": "suicide-king"
+  },
+  {
+    "id": "cat-got-your-tongue",
+    "nombre": "Cat Got Your Tongue",
+    "numero": 8,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/134.png",
+    "resumen": "Sin lágrimas: tu única arma es la familia de Guppy.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "guppys-tail",
+      "guppys-head",
+      "guppys-hairball"
+    ],
+    "otrosIniciales": [
+      "3 corazones de alma y 3 negros de más"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Transfórmate en Guppy.",
+    "requisitos": [
+      "guppys-hairball"
+    ],
+    "logroDisponible": "challenge-8-cat-got-your-tongue",
+    "logro": "rune-of-algiz",
+    "jefe": "mom"
+  },
+  {
+    "id": "demo-man",
+    "nombre": "Demo Man",
+    "numero": 9,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/52.png",
+    "resumen": "Solo bombas, que estallan cuando tú quieras.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "dr-fetus",
+      "remote-detonator"
+    ],
+    "trinketsIniciales": [
+      "match-stick"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 9 veces.",
+    "requisitos": [
+      "a-fetus-in-a-jar"
+    ],
+    "logroDisponible": "challenge-9-demo-man",
+    "logro": "chaos-card"
+  },
+  {
+    "id": "cursed",
+    "nombre": "Cursed!",
+    "numero": 10,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/54.png",
+    "resumen": "Ves el mapa entero, pero cada puerta puede hacerte daño.",
+    "personaje": "magdalene",
+    "itemsIniciales": [
+      "treasure-map",
+      "the-compass",
+      "blue-map",
+      "raw-liver",
+      "yum-heart"
+    ],
+    "trinketsIniciales": [
+      "childs-heart"
+    ],
+    "reglas": [
+      "Siempre activas: Curse of the Cursed."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Ten 7 o más contenedores de corazón rojo a la vez.",
+    "requisitos": [
+      "magdalene"
+    ],
+    "logroDisponible": "challenge-10-cursed",
+    "logro": "credit-card",
+    "jefe": "mom"
+  },
+  {
+    "id": "glass-cannon",
+    "nombre": "Glass Cannon",
+    "numero": 11,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/168.png",
+    "resumen": "Misiles en varias direcciones y un solo corazón.",
+    "personaje": "judas",
+    "itemsIniciales": [
+      "epic-fetus",
+      "lokis-horns"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Satan",
+    "jefe": "satan",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces, derrota a Lokii, supera The Family Man (desafío 19) y desbloquea a Judas.",
+    "requisitos": [
+      "lokis-horns",
+      "epic-fetus",
+      "it-lives",
+      "judas"
+    ],
+    "logroDisponible": "challenge-11-glass-cannon",
+    "logro": "rules-card"
+  },
+  {
+    "id": "when-life-gives-you-lemons",
+    "nombre": "When Life Gives You Lemons",
+    "numero": 12,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/56.png",
+    "resumen": "Dejas charcos de limón y recargas el item cada vez que te golpean.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "lemon-mishap",
+      "habit",
+      "9-volt"
+    ],
+    "otrosIniciales": [
+      "1 píldora Lemon Party"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "card-against-humanity",
+    "jefe": "mom"
+  },
+  {
+    "id": "beans",
+    "nombre": "Beans!",
+    "numero": 13,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/209.png",
+    "resumen": "Sin lágrimas: te defiendes con pedos y bombas.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "butt-bombs",
+      "pyro",
+      "the-black-bean",
+      "the-bean",
+      "9-volt"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "burnt-penny",
+    "jefe": "mom"
+  },
+  {
+    "id": "its-in-the-cards",
+    "nombre": "It's in the Cards",
+    "numero": 14,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/251.png",
+    "resumen": "Una partida a base de cartas.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "starter-deck",
+      "deck-of-cards",
+      "9-volt",
+      "the-battery"
+    ],
+    "otrosIniciales": [
+      "2 cartas de tarot al azar"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "smb-super-fan",
+    "jefe": "mom"
+  },
+  {
+    "id": "slow-roll",
+    "nombre": "Slow Roll",
+    "numero": 15,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/169.png",
+    "resumen": "Lágrimas enormes y muy lentas, que atraviesan y vuelven.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "polyphemus",
+      "cupids-arrow",
+      "my-reflection"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "swallowed-penny",
+    "jefe": "mom"
+  },
+  {
+    "id": "computer-savvy",
+    "nombre": "Computer Savvy",
+    "numero": 16,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/68.png",
+    "resumen": "Láseres teledirigidos en lugar de lágrimas.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "technology",
+      "technology-2",
+      "spoon-bender"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "robo-baby-20",
+    "jefe": "mom"
+  },
+  {
+    "id": "waka-waka",
+    "nombre": "Waka Waka",
+    "numero": 17,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/315.png",
+    "resumen": "Lágrimas que se quedan flotando y atraen a los enemigos.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "strange-attractor",
+      "anti-gravity"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "deaths-touch",
+    "jefe": "mom"
+  },
+  {
+    "id": "the-host",
+    "nombre": "The Host",
+    "numero": 18,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/151.png",
+    "resumen": "Al disparar te salen moscas aliadas, y al recibir daño, arañas.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "the-mulligan",
+      "spiderbaby"
+    ],
+    "trinketsIniciales": [
+      "tick"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "technology-5",
+    "jefe": "mom"
+  },
+  {
+    "id": "the-family-man",
+    "nombre": "The Family Man",
+    "numero": 19,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/items/175.png",
+    "resumen": "Sin lágrimas: tu familia de familiares lucha por ti.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "dads-key",
+      "sister-maggy",
+      "brother-bobby",
+      "rotten-baby",
+      "bffs"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Consigue las dos piezas de llave de los ángeles en una misma partida.",
+    "requisitos": [
+      "it-lives",
+      "dads-key"
+    ],
+    "logroDisponible": "challenge-19-the-family-man",
+    "logro": "epic-fetus"
+  },
+  {
+    "id": "purist",
+    "nombre": "Purist",
+    "numero": 20,
+    "anadidoEn": "rebirth",
+    "imagen": "/img/personajes/isaac.png",
+    "resumen": "Una partida normal, pero sin salas del tesoro.",
+    "personaje": "isaac",
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "challenge-20-purist",
+    "logro": "rune-of-berkano"
+  },
+  {
+    "id": "xxxxxxxxl",
+    "nombre": "XXXXXXXXL",
+    "numero": 21,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/personajes/isaac.png",
+    "resumen": "Pisos gigantes de principio a fin.",
+    "personaje": "isaac",
+    "reglas": [
+      "Todos los pisos tienen tamaño XL, pero no se juntan los dos de cada capítulo."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "xxxxxxxxl",
+    "logro": "gold-heart"
+  },
+  {
+    "id": "speed",
+    "nombre": "SPEED!",
+    "numero": 22,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/personajes/isaac.png",
+    "resumen": "El juego va acelerado y contrarreloj.",
+    "personaje": "isaac",
+    "reglas": [
+      "Todo va más rápido, como con Broken Watch.",
+      "Pasados 16 minutos, recibes daño cada 10 segundos."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "speed",
+    "logro": "get-out-of-jail-free-card"
+  },
+  {
+    "id": "blue-bomber",
+    "nombre": "Blue Bomber",
+    "numero": 23,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/40.png",
+    "resumen": "Sin lágrimas: te haces explotar para atacar y las explosiones te curan.",
+    "personaje": "blue-baby",
+    "itemsIniciales": [
+      "kamikaze",
+      "mr-mega",
+      "pyromaniac",
+      "brother-bobby"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Satan",
+    "jefe": "satan",
+    "comoSeDesbloquea": "Destruye 10 rocas marcadas y derrota a Mom's Heart 11 veces.",
+    "requisitos": [
+      "mr-mega",
+      "it-lives"
+    ],
+    "logroDisponible": "blue-bomber",
+    "logro": "gold-bomb"
+  },
+  {
+    "id": "pay-to-play",
+    "nombre": "PAY TO PLAY",
+    "numero": 24,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/94.png",
+    "resumen": "El dinero es tu vida y tu daño.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "sack-of-pennies",
+      "money-power"
+    ],
+    "otrosIniciales": [
+      "50 monedas"
+    ],
+    "reglas": [
+      "No hay salas del tesoro.",
+      "Cada puerta cuesta 1 moneda.",
+      "Al recibir daño pierdes monedas, y si te quedas sin ellas, mueres."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Derrota a Isaac con Cain.",
+    "requisitos": [
+      "a-bag-of-pennies"
+    ],
+    "logroDisponible": "pay-to-play",
+    "logro": "2-new-pills"
+  },
+  {
+    "id": "have-a-heart",
+    "nombre": "Have a Heart",
+    "numero": 25,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/62.png",
+    "resumen": "Mucho espacio para vida y casi nada con qué llenarlo.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "charm-of-the-vampire"
+    ],
+    "otrosIniciales": [
+      "12 contenedores de corazón rojo, con uno solo lleno"
+    ],
+    "reglas": [
+      "En lugar de corazones rojos aparecen monedas.",
+      "Muchos items que curan corazones rojos no hacen nada."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "have-a-heart",
+    "logro": "2-new-pills-228"
+  },
+  {
+    "id": "i-rule",
+    "nombre": "I RULE!",
+    "numero": 26,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/114.png",
+    "resumen": "Empiezas muy fuerte, pero en difícil y con Mega Satan al final.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "moms-knife",
+      "trinity-shield",
+      "the-boomerang",
+      "the-ladder",
+      "key-piece-1",
+      "key-piece-2"
+    ],
+    "reglas": [
+      "No hay salas del tesoro.",
+      "Se juega en modo difícil. Es el único desafío que lo hace."
+    ],
+    "objetivo": "Derrotar a Mega Satan",
+    "jefe": "mega-satan",
+    "comoSeDesbloquea": "Derrota a Mega Satan, consigue The Negative (derrota a Satan 5 veces) y derrota a Satan con Isaac.",
+    "requisitos": [
+      "moms-knife",
+      "the-negative",
+      "apollyon"
+    ],
+    "logroDisponible": "i-rule",
+    "logro": "poker-chip"
+  },
+  {
+    "id": "brains",
+    "nombre": "BRAINS!",
+    "numero": 27,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/273.png",
+    "resumen": "Sin lágrimas: lanzas cerebros explosivos.",
+    "personaje": "blue-baby",
+    "itemsIniciales": [
+      "bobs-brain",
+      "thunder-thighs"
+    ],
+    "otrosIniciales": [
+      "Bob's Brain va repetido: empieza con tres"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a ???",
+    "jefe": "blue-baby",
+    "comoSeDesbloquea": "Derrota a Isaac 5 veces.",
+    "requisitos": [
+      "the-polaroid"
+    ],
+    "logroDisponible": "brains",
+    "logro": "stud-finder"
+  },
+  {
+    "id": "pride-day",
+    "nombre": "PRIDE DAY!",
+    "numero": 28,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/174.png",
+    "resumen": "Efectos distintos en cada lágrima.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "rainbow-baby",
+      "3-dollar-bill"
+    ],
+    "trinketsIniciales": [
+      "rainbow-worm"
+    ],
+    "reglas": [
+      "No hay salas del tesoro.",
+      "No puedes soltar ni cambiar Rainbow Worm."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "pride-day",
+    "logro": "d8"
+  },
+  {
+    "id": "onans-streak",
+    "nombre": "Onan's Streak",
+    "numero": 29,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/69.png",
+    "resumen": "Cada disparo fallado te hace daño.",
+    "personaje": "judas",
+    "itemsIniciales": [
+      "chocolate-milk",
+      "the-book-of-belial"
+    ],
+    "reglas": [
+      "Si fallas un disparo, recibes daño."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces y desbloquea a Judas.",
+    "requisitos": [
+      "it-lives",
+      "judas"
+    ],
+    "logroDisponible": "onans-streak",
+    "logro": "kidney-stone"
+  },
+  {
+    "id": "the-guardian",
+    "nombre": "The Guardian",
+    "numero": 30,
+    "anadidoEn": "afterbirth",
+    "imagen": "/img/items/281.png",
+    "resumen": "Tienes que proteger un corazón que va por libre.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "punching-bag",
+      "isaacs-heart",
+      "holy-grail",
+      "spear-of-destiny"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro.",
+      "Isaac's Heart sigue a Punching Bag en lugar de a Isaac."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "the-guardian",
+    "logro": "blank-rune"
+  },
+  {
+    "id": "backasswards",
+    "nombre": "Backasswards",
+    "numero": 31,
+    "anadidoEn": "afterbirth-plus",
+    "imagen": "/img/personajes/isaac.png",
+    "resumen": "Recorres la partida del final al principio.",
+    "personaje": "isaac",
+    "otrosIniciales": [
+      "7 contenedores de corazón rojo de más, llenos"
+    ],
+    "reglas": [
+      "No hay salas del tesoro.",
+      "Empiezas en Mega Satan y avanzas hacia los primeros pisos.",
+      "Al pasar de piso vas perdiendo items y vida."
+    ],
+    "objetivo": "Recorrer todos los pisos al revés",
+    "comoSeDesbloquea": "Derrota a Mega Satan y consigue The Negative (derrota a Satan 5 veces).",
+    "requisitos": [
+      "the-negative",
+      "apollyon"
+    ],
+    "logroDisponible": "backasswards",
+    "logro": "laz-bleeds-more"
+  },
+  {
+    "id": "aprils-fool",
+    "nombre": "Aprils Fool",
+    "numero": 32,
+    "anadidoEn": "afterbirth-plus",
+    "imagen": "/img/personajes/isaac.png",
+    "resumen": "Nada es lo que parece.",
+    "personaje": "isaac",
+    "reglas": [
+      "Los items y recolectables no hacen lo que muestran."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mom.",
+    "requisitos": [
+      "the-womb"
+    ],
+    "logroDisponible": "aprils-fool",
+    "logro": "maggy-now-hold-a-pill"
+  },
+  {
+    "id": "pokey-mans",
+    "nombre": "Pokey Mans",
+    "numero": 33,
+    "anadidoEn": "afterbirth-plus",
+    "imagen": "/img/items/200.png",
+    "resumen": "Capturas monstruos y los usas para luchar.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "moms-eyeshadow",
+      "friendly-ball"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces.",
+    "requisitos": [
+      "it-lives"
+    ],
+    "logroDisponible": "pokey-mans",
+    "logro": "charged-key"
+  },
+  {
+    "id": "ultra-hard",
+    "nombre": "Ultra Hard",
+    "numero": 34,
+    "anadidoEn": "afterbirth-plus",
+    "imagen": "/img/items/238.png",
+    "resumen": "Todo lo malo a la vez.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "key-piece-1",
+      "key-piece-2"
+    ],
+    "reglas": [
+      "Siempre activas: Curse of the Labyrinth, Curse of the Lost, Curse of the Maze, Curse of the Blind.",
+      "Todos los enemigos que pueden aparecen como campeones."
+    ],
+    "objetivo": "Derrotar a Mega Satan",
+    "jefe": "mega-satan",
+    "comoSeDesbloquea": "Derrota a Mega Satan y consigue The Negative (derrota a Satan 5 veces).",
+    "requisitos": [
+      "the-negative",
+      "apollyon"
+    ],
+    "logroDisponible": "ultra-hard",
+    "logro": "samson-feels-healthy"
+  },
+  {
+    "id": "pong",
+    "nombre": "PONG",
+    "numero": 35,
+    "anadidoEn": "afterbirth-plus",
+    "imagen": "/img/items/48.png",
+    "resumen": "Una sola lágrima que rebota, como la pelota del Pong.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "cupids-arrow",
+      "rubber-cement"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a ???",
+    "jefe": "blue-baby",
+    "comoSeDesbloquea": "Derrota a Isaac 5 veces.",
+    "requisitos": [
+      "the-polaroid"
+    ],
+    "logroDisponible": "pong",
+    "logro": "greeds-gullet"
+  },
+  {
+    "id": "scat-man",
+    "nombre": "Scat Man",
+    "numero": 36,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/116.png",
+    "resumen": "Sin lágrimas: todo se resuelve con cacas y pedos.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "9-volt",
+      "skatole",
+      "the-poop",
+      "butt-bombs",
+      "bffs",
+      "thunder-thighs",
+      "dirty-mind"
+    ],
+    "trinketsIniciales": [
+      "mysterious-candy"
+    ],
+    "otrosIniciales": [
+      "Butt Bombs va repetido: empieza con tres"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Disponible desde el principio.",
+    "logro": "dirty-mind",
+    "jefe": "mom"
+  },
+  {
+    "id": "bloody-mary",
+    "nombre": "Bloody Mary",
+    "numero": 37,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/34.png",
+    "resumen": "Bethany convierte la sangre en poder.",
+    "personaje": "bethany",
+    "itemsIniciales": [
+      "the-book-of-belial",
+      "blood-bag",
+      "anemic",
+      "blood-oath"
+    ],
+    "trinketsIniciales": [
+      "childs-heart"
+    ],
+    "otrosIniciales": [
+      "4 cargas de alma"
+    ],
+    "reglas": [
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Satan",
+    "jefe": "satan",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces, consigue Blood Bag (usa 30 veces la máquina de donar sangre) y desbloquea a Bethany.",
+    "requisitos": [
+      "it-lives",
+      "blood-bag",
+      "bethany"
+    ],
+    "logroDisponible": "bloody-mary",
+    "logro": "sigil-of-baphomet"
+  },
+  {
+    "id": "baptism-by-fire",
+    "nombre": "Baptism by Fire",
+    "numero": 38,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/534.png",
+    "resumen": "Bethany sin lágrimas, con llamas aliadas y corazones de alma.",
+    "personaje": "bethany",
+    "itemsIniciales": [
+      "schoolbag",
+      "guppys-paw",
+      "urn-of-souls"
+    ],
+    "trinketsIniciales": [
+      "maggys-faith"
+    ],
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces, consigue Maggy's Faith (derrota a The Lamb con Magdalene), desbloquea a Bethany y derrota a Satan con ella.",
+    "requisitos": [
+      "it-lives",
+      "maggys-faith",
+      "bethany",
+      "urn-of-souls"
+    ],
+    "logroDisponible": "baptism-by-fire",
+    "logro": "purgatory"
+  },
+  {
+    "id": "isaacs-awakening",
+    "nombre": "Isaac's Awakening",
+    "numero": 39,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/579.png",
+    "resumen": "Espada y escudo por la ruta alternativa.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "spirit-sword",
+      "moms-bracelet",
+      "trinity-shield"
+    ],
+    "reglas": [
+      "No hay salas del tesoro.",
+      "La partida va por la ruta alternativa."
+    ],
+    "objetivo": "Derrotar a Mother",
+    "jefe": "mother",
+    "comoSeDesbloquea": "Derrota a Mother.",
+    "requisitos": [
+      "jacob-and-esau"
+    ],
+    "logroDisponible": "isaacs-awakening",
+    "logro": "spirit-sword"
+  },
+  {
+    "id": "seeing-double",
+    "nombre": "Seeing Double",
+    "numero": 40,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/245.png",
+    "resumen": "Jacob, Esau y el doble de todo.",
+    "personaje": "jacob-and-esau",
+    "itemsIniciales": [
+      "2020",
+      "x-ray-vision"
+    ],
+    "otrosIniciales": [
+      "20/20 lo llevan Jacob y Esau, los dos"
+    ],
+    "reglas": [
+      "Aparecen dos copias de cada enemigo y de cada boss."
+    ],
+    "objetivo": "Derrotar a Mom's Heart",
+    "jefe": "moms-heart",
+    "comoSeDesbloquea": "Derrota a Mother.",
+    "requisitos": [
+      "jacob-and-esau"
+    ],
+    "logroDisponible": "seeing-double",
+    "logro": "broken-glasses"
+  },
+  {
+    "id": "pica-run",
+    "nombre": "Pica Run",
+    "numero": 41,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/139.png",
+    "resumen": "Todo se cambia por trinkets, y te los tragas.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "moms-purse",
+      "marbles",
+      "moms-box"
+    ],
+    "reglas": [
+      "Los items se sustituyen por trinkets al azar.",
+      "Cada golpe activa Marbles y puede hacer que te tragues el trinket."
+    ],
+    "objetivo": "Derrotar a Isaac",
+    "jefe": "isaac",
+    "comoSeDesbloquea": "Derrota a Mom's Heart 11 veces y consigue Marbles (usa 5 píldoras Gulp! en una partida).",
+    "requisitos": [
+      "it-lives",
+      "marbles"
+    ],
+    "logroDisponible": "pica-run",
+    "logro": "ice-cube"
+  },
+  {
+    "id": "hot-potato",
+    "nombre": "Hot Potato",
+    "numero": 42,
+    "anadidoEn": "repentance",
+    "imagen": "/img/personajes/tainted-forgotten.png",
+    "resumen": "The Forgotten es una bomba de relojería.",
+    "personaje": "tainted-forgotten",
+    "reglas": [
+      "No puedes disparar lágrimas.",
+      "No hay salas del tesoro.",
+      "The Forgotten explota cada 2,5 segundos. La cuenta se reinicia al entrar en una sala o coger un item."
+    ],
+    "objetivo": "Derrotar a Satan",
+    "jefe": "satan",
+    "comoSeDesbloquea": "Desbloquea a Tainted Forgotten.",
+    "requisitos": [
+      "the-fettered"
+    ],
+    "logroDisponible": "hot-potato",
+    "logro": "the-chariot"
+  },
+  {
+    "id": "cantripped",
+    "nombre": "Cantripped!",
+    "numero": 43,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/710.png",
+    "resumen": "Los items vienen en forma de cartas.",
+    "personaje": "tainted-cain",
+    "itemsIniciales": [
+      "bag-of-crafting"
+    ],
+    "reglas": [
+      "No hay salas del tesoro.",
+      "Las cartas y píldoras se convierten en cartas de items.",
+      "Bag of Crafting guarda hasta 3 de esas cartas.",
+      "Los bosses sueltan Starter Deck."
+    ],
+    "objetivo": "Derrotar a Mom",
+    "comoSeDesbloquea": "Desbloquea a Tainted Cain.",
+    "requisitos": [
+      "the-hoarder"
+    ],
+    "logroDisponible": "cantripped",
+    "logro": "justice",
+    "jefe": "mom"
+  },
+  {
+    "id": "red-redemption",
+    "nombre": "Red Redemption",
+    "numero": 44,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/175.png",
+    "resumen": "Te abres paso con Red Key mientras huyes de Dark Esau.",
+    "personaje": "tainted-jacob",
+    "itemsIniciales": [
+      "dads-key",
+      "red-key"
+    ],
+    "reglas": [
+      "La sala inicial no tiene puertas: hay que abrirlas con Red Key.",
+      "Tras 20 usos de Red Key aparece Dark Esau.",
+      "La partida va por la ruta alternativa."
+    ],
+    "objetivo": "Derrotar a Mother",
+    "jefe": "mother",
+    "comoSeDesbloquea": "Desbloquea a Tainted Jacob y consigue Red Key (abre el cofre de Mamá en Home).",
+    "requisitos": [
+      "the-deserter",
+      "red-key"
+    ],
+    "logroDisponible": "red-redemption",
+    "logro": "the-hermit"
+  },
+  {
+    "id": "delete-this",
+    "nombre": "DELETE THIS",
+    "numero": 45,
+    "anadidoEn": "repentance",
+    "imagen": "/img/items/721.png",
+    "resumen": "Una partida corrompida en la que todo es aleatorio.",
+    "personaje": "isaac",
+    "itemsIniciales": [
+      "tmtrainer"
+    ],
+    "reglas": [
+      "Todos los items tienen efectos al azar.",
+      "Los escenarios, obstáculos y música se mezclan.",
+      "Los precios de la tienda van de 1 a 99 monedas."
+    ],
+    "objetivo": "Derrotar a ???",
+    "jefe": "blue-baby",
+    "comoSeDesbloquea": "Desbloquea a Tainted Eden.",
+    "requisitos": [
+      "the-capricious"
+    ],
+    "logroDisponible": "delete-this",
+    "logro": "temperance"
+  }
+]

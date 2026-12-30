@@ -1,0 +1,257 @@
+[
+  {
+    "id": "guppy",
+    "nombre": "Guppy",
+    "numero": 1,
+    "anadidoEn": "rebirth",
+    "descripcion": "Isaac se convierte en Guppy, su gato.",
+    "requisito": "Hay que conseguir 3 objetos de Guppy. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Isaac puede volar.",
+      "Cada lágrima que acierta tiene un 66 % de probabilidad de crear una mosca azul, hasta tener 30."
+    ],
+    "imagen": "/img/transformaciones/guppy.png"
+  },
+  {
+    "id": "beelzebub",
+    "nombre": "Beelzebub",
+    "numero": 2,
+    "anadidoEn": "rebirth",
+    "descripcion": "Isaac se convierte en una mosca gigante.",
+    "requisito": "Hay que conseguir 3 objetos de moscas. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Isaac puede volar.",
+      "Las moscas enemigas pequeñas se convierten en moscas azules.",
+      "Las moscas grandes pasan a ser aliadas y siguen a Isaac entre salas."
+    ],
+    "imagen": "/img/transformaciones/beelzebub.png"
+  },
+  {
+    "id": "fun-guy",
+    "nombre": "Fun Guy",
+    "numero": 3,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se convierte en una seta.",
+    "requisito": "Hay que conseguir 3 objetos de setas. Los repetidos también cuentan.",
+    "estadisticas": [
+      {
+        "nombre": "Contenedores de corazón",
+        "valor": "+1, lleno"
+      }
+    ],
+    "mejoras": [],
+    "imagen": "/img/transformaciones/fun-guy.png"
+  },
+  {
+    "id": "seraphim",
+    "nombre": "Seraphim",
+    "numero": 4,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se convierte en un ángel.",
+    "requisito": "Hay que conseguir 3 objetos de ángel. Los repetidos también cuentan.",
+    "estadisticas": [
+      {
+        "nombre": "Corazones de alma",
+        "valor": "+3"
+      }
+    ],
+    "mejoras": [
+      "Isaac puede volar."
+    ],
+    "imagen": "/img/transformaciones/seraphim.png"
+  },
+  {
+    "id": "bob",
+    "nombre": "Bob",
+    "numero": 5,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se convierte en Bob, verde y putrefacto.",
+    "requisito": "Hay que conseguir 3 objetos de Bob. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Isaac deja al andar un rastro de charcos venenosos que hacen 20 de daño por segundo.",
+      "Es inmune al veneno."
+    ],
+    "imagen": "/img/transformaciones/bob.png"
+  },
+  {
+    "id": "spun",
+    "nombre": "Spun",
+    "numero": 6,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se vuelve musculoso por el efecto de las jeringuillas.",
+    "requisito": "Hay que conseguir 3 objetos de jeringuillas. Los repetidos también cuentan.",
+    "estadisticas": [
+      {
+        "nombre": "Daño",
+        "valor": "+2"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "+0,15"
+      }
+    ],
+    "mejoras": [
+      "Al transformarse aparece una píldora al azar."
+    ],
+    "imagen": "/img/transformaciones/spun.png"
+  },
+  {
+    "id": "yes-mother",
+    "nombre": "Yes Mother?",
+    "numero": 7,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se viste como su madre.",
+    "requisito": "Hay que conseguir 3 objetos de Mom. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Un cuchillo de Mom sigue a Isaac por detrás y hace el doble de su daño al contacto."
+    ],
+    "imagen": "/img/transformaciones/yes-mother.png"
+  },
+  {
+    "id": "conjoined",
+    "nombre": "Conjoined",
+    "numero": 8,
+    "anadidoEn": "afterbirth",
+    "descripcion": "A Isaac le salen dos caras más en la cabeza.",
+    "requisito": "Hay que conseguir 3 objetos de bebés. Los repetidos también cuentan.",
+    "estadisticas": [
+      {
+        "nombre": "Daño",
+        "valor": "-0,3"
+      },
+      {
+        "nombre": "Lágrimas",
+        "valor": "-0,3"
+      }
+    ],
+    "mejoras": [
+      "Las dos caras disparan en diagonal, además de los disparos normales."
+    ],
+    "imagen": "/img/transformaciones/conjoined.png"
+  },
+  {
+    "id": "leviathan",
+    "nombre": "Leviathan",
+    "numero": 9,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se convierte en un demonio con tentáculos.",
+    "requisito": "Hay que conseguir 3 objetos de demonio. Los repetidos también cuentan.",
+    "estadisticas": [
+      {
+        "nombre": "Corazones negros",
+        "valor": "+2"
+      }
+    ],
+    "mejoras": [
+      "Isaac puede volar."
+    ],
+    "imagen": "/img/transformaciones/leviathan.png"
+  },
+  {
+    "id": "oh-crap",
+    "nombre": "Oh Crap",
+    "numero": 10,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Isaac se convierte en una caca.",
+    "requisito": "Hay que conseguir 3 objetos de caca. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Cada caca que destruyes cura medio corazón rojo."
+    ],
+    "imagen": "/img/transformaciones/oh-crap.png"
+  },
+  {
+    "id": "bookworm",
+    "nombre": "Bookworm",
+    "numero": 11,
+    "anadidoEn": "afterbirth-plus",
+    "descripcion": "A Isaac le sale un monóculo.",
+    "requisito": "Hay que conseguir 3 objetos de libros. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Alrededor del 25 % de las veces, Isaac dispara 2 lágrimas a la vez, las dos con todo su daño."
+    ],
+    "imagen": "/img/transformaciones/bookworm.png"
+  },
+  {
+    "id": "spider-baby",
+    "nombre": "Spider Baby",
+    "numero": 12,
+    "anadidoEn": "afterbirth-plus",
+    "descripcion": "Isaac se convierte en una araña.",
+    "requisito": "Hay que conseguir 3 objetos de arañas. Los repetidos también cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Da una araña familiar que aplica un efecto al azar a los enemigos que toca."
+    ],
+    "imagen": "/img/transformaciones/spider-baby.png"
+  },
+  {
+    "id": "adult",
+    "nombre": "Adult",
+    "numero": 13,
+    "anadidoEn": "afterbirth-plus",
+    "descripcion": "Isaac se hace mayor: le cambia el aspecto y tiene la voz más grave.",
+    "requisito": "Hay que tomar 3 píldoras Puberty (Pubertad).",
+    "estadisticas": [
+      {
+        "nombre": "Contenedores de corazón",
+        "valor": "+1, lleno"
+      }
+    ],
+    "mejoras": [],
+    "consumibles": [
+      "pildoras"
+    ],
+    "imagen": "/img/transformaciones/adult.png"
+  },
+  {
+    "id": "stompy",
+    "nombre": "Stompy",
+    "numero": 14,
+    "anadidoEn": "afterbirth-plus",
+    "descripcion": "Isaac se hace más grande y levanta polvo al andar.",
+    "requisito": "Hay que conseguir 3 cosas que hagan crecer a Isaac, entre items y píldoras One makes you larger.",
+    "estadisticas": [],
+    "mejoras": [
+      "Isaac rompe las rocas y otros obstáculos al pisarlos.",
+      "Al recibir daño, a veces salen ondas de rocas a su alrededor."
+    ],
+    "consumibles": [
+      "pildoras"
+    ],
+    "imagen": "/img/transformaciones/stompy.png"
+  },
+  {
+    "id": "super-bum",
+    "nombre": "Super Bum",
+    "numero": 15,
+    "anadidoEn": "afterbirth",
+    "descripcion": "Los tres mendigos que acompañan a Isaac se unen en uno solo.",
+    "requisito": "Hay que tener a la vez los 3 familiares mendigos.",
+    "estadisticas": [],
+    "mejoras": [
+      "Super Bum recoge lo mismo que los tres mendigos: monedas, corazones rojos y llaves.",
+      "Da 2 copias de cada premio."
+    ],
+    "imagen": "/img/transformaciones/super-bum.png"
+  },
+  {
+    "id": "necromancer",
+    "nombre": "Necromancer",
+    "numero": 16,
+    "anadidoEn": "repentance-plus",
+    "descripcion": "The Necronomicon se vuelve más poderoso y su barra de carga pasa a ser morada.",
+    "requisito": "Hay que tener estos 3 objetos. Los repetidos no cuentan.",
+    "estadisticas": [],
+    "mejoras": [
+      "Puedes usar The Necronomicon 10 veces por piso sin esperar a que se recargue.",
+      "Después funciona como siempre hasta el piso siguiente."
+    ],
+    "imagen": "/img/transformaciones/necromancer.png"
+  }
+]

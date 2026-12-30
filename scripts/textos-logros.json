@@ -1,0 +1,817 @@
+{
+  "4": {
+    "nombre": "The Womb",
+    "resumen": "Has desbloqueado «The Womb», el capítulo 4.",
+    "comoSeConsigue": "Derrota a Mom."
+  },
+  "5": {
+    "nombre": "The Harbingers",
+    "resumen": "Has desbloqueado a los Harbingers: los jinetes andan sueltos.",
+    "comoSeConsigue": "Derrota a Mom."
+  },
+  "6": {
+    "nombre": "A Cube of Meat",
+    "comoSeConsigue": "Derrota a Mom."
+  },
+  "7": {
+    "nombre": "The Book of Revelations",
+    "comoSeConsigue": "Derrota a uno de los Harbingers (los jinetes)."
+  },
+  "8": {
+    "nombre": "A Noose",
+    "comoSeConsigue": "Derrota a Mom's Heart 3 veces."
+  },
+  "10": {
+    "nombre": "A Quarter",
+    "comoSeConsigue": "Derrota a Mom's Heart 8 veces."
+  },
+  "11": {
+    "nombre": "A Fetus in a Jar",
+    "comoSeConsigue": "Derrota a Mom's Heart 9 veces."
+  },
+  "12": {
+    "nombre": "A Small Rock",
+    "comoSeConsigue": "Destruye 100 rocas marcadas."
+  },
+  "13": {
+    "nombre": "Monstro's Tooth",
+    "comoSeConsigue": "Supera el capítulo 1."
+  },
+  "14": {
+    "nombre": "Lil Chubby",
+    "comoSeConsigue": "Supera el capítulo 2."
+  },
+  "15": {
+    "nombre": "Loki's Horns",
+    "comoSeConsigue": "Derrota a Lokii."
+  },
+  "16": {
+    "nombre": "Something From The Future!",
+    "resumen": "Steven ya puede aparecer en Basement.",
+    "comoSeConsigue": "Supera Basement 40 veces."
+  },
+  "17": {
+    "nombre": "Something Cute",
+    "resumen": "C.H.A.D. ya puede aparecer en Caves.",
+    "comoSeConsigue": "Supera el capítulo 2 30 veces."
+  },
+  "18": {
+    "nombre": "Something Sticky",
+    "resumen": "Gish ya puede aparecer en Depths.",
+    "comoSeConsigue": "Supera el capítulo 3 20 veces."
+  },
+  "19": {
+    "nombre": "A Bandage",
+    "comoSeConsigue": "Crea a Super Bandage Girl: recoge 4 Ball of Bandages en una misma partida."
+  },
+  "22": {
+    "nombre": "The Book of Sin",
+    "comoSeConsigue": "Derrota a los siete pecados capitales."
+  },
+  "23": {
+    "nombre": "Little Gish",
+    "comoSeConsigue": "Derrota a Gish."
+  },
+  "24": {
+    "nombre": "Little Steven",
+    "comoSeConsigue": "Derrota a Steven."
+  },
+  "25": {
+    "nombre": "Little C.H.A.D.",
+    "comoSeConsigue": "Derrota a C.H.A.D."
+  },
+  "26": {
+    "nombre": "A Gamekid",
+    "comoSeConsigue": "Entra en 10 arcades."
+  },
+  "27": {
+    "nombre": "A Halo",
+    "comoSeConsigue": "Derrota a Mom, Mom's Heart o It Lives! usando The Bible."
+  },
+  "28": {
+    "nombre": "Mr. Mega!",
+    "comoSeConsigue": "Destruye 10 rocas marcadas."
+  },
+  "29": {
+    "nombre": "The D6",
+    "resumen": "??? empieza ahora con «The D6»."
+  },
+  "30": {
+    "nombre": "The Scissors",
+    "comoSeConsigue": "Muere 100 veces."
+  },
+  "31": {
+    "nombre": "The Parasite",
+    "comoSeConsigue": "Recoge 2 de estos items en una misma partida: Bob's Rotten Head, Dead Cat, Cricket's Head o Tammy's Head."
+  },
+  "33": {
+    "nombre": "Everything is Terrible!!! The game just got harder!",
+    "resumen": "El juego se ha vuelto más difícil.",
+    "comoSeConsigue": "Derrota a Mom's Heart 5 veces."
+  },
+  "34": {
+    "nombre": "It Lives!",
+    "resumen": "It Lives! sustituye a Mom's Heart.",
+    "comoSeConsigue": "Derrota a Mom's Heart 11 veces."
+  },
+  "35": {
+    "nombre": "Mom's Contact",
+    "comoSeConsigue": "Recoge 3 items de la transformación Yes Mother? en una misma partida."
+  },
+  "36": {
+    "nombre": "The Necronomicon",
+    "comoSeConsigue": "Usa la carta XIII - Death 4 veces."
+  },
+  "37": {
+    "nombre": "Basement Boy",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Supera el capítulo 1 sin recibir daño."
+  },
+  "38": {
+    "nombre": "Spelunker Boy",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Supera el capítulo 2 sin recibir daño."
+  },
+  "39": {
+    "nombre": "Dark Boy",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Supera el capítulo 3 sin recibir daño."
+  },
+  "40": {
+    "nombre": "Mamas Boy",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Supera el capítulo 4 sin recibir daño."
+  },
+  "41": {
+    "nombre": "Golden God!",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Derrota a ??? y a The Lamb."
+  },
+  "57": {
+    "nombre": "The Polaroid",
+    "comoSeConsigue": "Derrota a Isaac 5 veces."
+  },
+  "58": {
+    "nombre": "Dad's Key",
+    "comoSeConsigue": "Consigue las dos piezas de llave de los ángeles en una misma partida."
+  },
+  "59": {
+    "nombre": "The Blue Candle",
+    "comoSeConsigue": "Dona 900 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "61": {
+    "nombre": "Lucky Toe!",
+    "comoSeConsigue": "Haz estallar a 20 tenderos."
+  },
+  "64": {
+    "nombre": "Counterfeit Coin",
+    "comoSeConsigue": "Juega 100 veces al juego de los cubiletes (Shell Game) o a Hell Game."
+  },
+  "65": {
+    "nombre": "Guppy's Hairball",
+    "comoSeConsigue": "Transfórmate en Guppy."
+  },
+  "66": {
+    "nombre": "A Forgotten Horsemen",
+    "resumen": "Conquest ya puede aparecer.",
+    "comoSeConsigue": "Coge 10 items de salas del ángel."
+  },
+  "68": {
+    "nombre": "Something Icky!",
+    "resumen": "Triachnid ya puede aparecer.",
+    "comoSeConsigue": "Derrota a Isaac 10 veces."
+  },
+  "69": {
+    "nombre": "!Platinum God! OMG!",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Consigue todos los items del juego base y desbloquea todos sus secretos y finales. No cuentan The Lost ni sus 6 desbloqueos."
+  },
+  "77": {
+    "nombre": "The Left Hand",
+    "comoSeConsigue": "Derrota a ??? con Judas. También vale derrotar a Ultra Pride con cualquier personaje."
+  },
+  "78": {
+    "nombre": "The Negative",
+    "comoSeConsigue": "Derrota a Satan 5 veces."
+  },
+  "83": {
+    "nombre": "Dead Boy",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Completa el capítulo 6 sin recibir daño."
+  },
+  "84": {
+    "nombre": "The Real Platinum God",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Consigue todos los items del juego base y desbloquea todos sus secretos y finales."
+  },
+  "85": {
+    "nombre": "Lucky Rock",
+    "comoSeConsigue": "Destruye 100 rocas."
+  },
+  "86": {
+    "nombre": "The Cellar",
+    "resumen": "Has desbloqueado el piso The Cellar.",
+    "comoSeConsigue": "Derrota a todos los bosses de Basement, menos Baby Plum. Da igual en qué piso los encuentres."
+  },
+  "87": {
+    "nombre": "The Catacombs",
+    "resumen": "Has desbloqueado el piso The Catacombs.",
+    "comoSeConsigue": "Derrota a todos los bosses de Caves, menos Bumbino. Da igual en qué piso los encuentres."
+  },
+  "88": {
+    "nombre": "The Necropolis",
+    "resumen": "Has desbloqueado el piso The Necropolis.",
+    "comoSeConsigue": "Derrota a todos los bosses de Depths, menos Reap Creep. Da igual en qué piso los encuentres."
+  },
+  "134": {
+    "nombre": "Blue Map",
+    "comoSeConsigue": "Dona 10 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "135": {
+    "nombre": "There's Options",
+    "comoSeConsigue": "Dona 50 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "136": {
+    "nombre": "Black Candle",
+    "comoSeConsigue": "Dona 150 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "137": {
+    "nombre": "Red Candle",
+    "comoSeConsigue": "Dona 400 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "138": {
+    "nombre": "Stop Watch",
+    "comoSeConsigue": "Dona 999 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "139": {
+    "nombre": "Wire Coat Hanger",
+    "comoSeConsigue": "Derrota a Mom's Heart 4 veces."
+  },
+  "140": {
+    "nombre": "Ipecac",
+    "comoSeConsigue": "Derrota a Mom's Heart 6 veces."
+  },
+  "141": {
+    "nombre": "Experimental Treatment",
+    "comoSeConsigue": "Derrota a Mom's Heart 7 veces."
+  },
+  "142": {
+    "nombre": "Krampus unlocked",
+    "resumen": "Krampus ya puede aparecer en las salas del diablo.",
+    "comoSeConsigue": "Coge 20 items de salas del diablo."
+  },
+  "143": {
+    "nombre": "Head of Krampus",
+    "comoSeConsigue": "Derrota a Krampus."
+  },
+  "144": {
+    "nombre": "You made a Super Meat Boy",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Crea a Super Meat Boy: recoge 4 Cube of Meat en una misma partida."
+  },
+  "145": {
+    "nombre": "Butter Bean",
+    "comoSeConsigue": "Destruye 100 cacas."
+  },
+  "146": {
+    "nombre": "Little Baggy",
+    "comoSeConsigue": "Recoge 2 de estos items en una misma partida: Roid Rage, The Virus, Growth Hormones, Experimental Treatment o Speed Ball."
+  },
+  "147": {
+    "nombre": "Blood Bag",
+    "comoSeConsigue": "Usa 30 veces la máquina de donar sangre."
+  },
+  "148": {
+    "nombre": "A D4",
+    "comoSeConsigue": "Haz estallar 30 máquinas tragaperras."
+  },
+  "150": {
+    "nombre": "Rubber Cement",
+    "comoSeConsigue": "Derrota a Mom's Heart 2 veces."
+  },
+  "151": {
+    "nombre": "Store Upgrade lv.1",
+    "resumen": "La tienda sube a nivel 1.",
+    "comoSeConsigue": "Dona 20 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "152": {
+    "nombre": "Store Upgrade lv.2",
+    "resumen": "La tienda sube a nivel 2.",
+    "comoSeConsigue": "Dona 100 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "153": {
+    "nombre": "Store Upgrade lv.3",
+    "resumen": "La tienda sube a nivel 3.",
+    "comoSeConsigue": "Dona 200 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "154": {
+    "nombre": "Store Upgrade lv.4",
+    "resumen": "La tienda sube a nivel 4.",
+    "comoSeConsigue": "Dona 600 monedas en total a la máquina de donaciones de la tienda."
+  },
+  "155": {
+    "nombre": "the Angel bosses",
+    "resumen": "Los ángeles ya pueden aparecer como bosses.",
+    "comoSeConsigue": "Completa el capítulo 6 (derrota a ??? o a The Lamb)."
+  },
+  "178": {
+    "nombre": "You became Lord of the Flies",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Transfórmate en Beelzebub."
+  },
+  "191": {
+    "nombre": "Keeper's Penny",
+    "resumen": "Keeper empieza ahora con una moneda."
+  },
+  "225": {
+    "nombre": "Get out of Jail Free Card",
+    "resumen": "«Get out of Jail Free Card» ha aparecido en el sótano."
+  },
+  "227": {
+    "nombre": "2 new pills",
+    "resumen": "Han aparecido 2 píldoras nuevas: «Percs!» y «Addicted!»."
+  },
+  "228": {
+    "nombre": "2 new pills",
+    "resumen": "Han aparecido 2 píldoras nuevas: «Re-Lax» y «???»."
+  },
+  "234": {
+    "nombre": "Blue Womb",
+    "resumen": "Has desbloqueado el piso Blue Womb.",
+    "comoSeConsigue": "Derrota a Mom's Heart 10 veces."
+  },
+  "235": {
+    "nombre": "1001%",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Consigue todos los items del juego y desbloquea todos los secretos y finales."
+  },
+  "236": {
+    "nombre": "Keeper's Wooden Nickel",
+    "resumen": "Keeper empieza ahora con «Wooden Nickel»."
+  },
+  "237": {
+    "nombre": "Keeper's Store Key",
+    "resumen": "Keeper empieza ahora con «Store Key»."
+  },
+  "240": {
+    "nombre": "Sticky Nickels",
+    "resumen": "Las monedas pegajosas (Sticky Nickels) han aparecido en el sótano."
+  },
+  "242": {
+    "nombre": "Lucky Pennies",
+    "resumen": "Las monedas de la suerte (Lucky Pennies) han aparecido en el sótano.",
+    "comoSeConsigue": "Dona 2 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "243": {
+    "nombre": "Special Hanging Shopkeepers",
+    "resumen": "Has desbloqueado tenderos ahorcados especiales.",
+    "comoSeConsigue": "Dona 14 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "244": {
+    "nombre": "Wooden Nickel",
+    "comoSeConsigue": "Dona 33 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "245": {
+    "nombre": "Paperclip",
+    "resumen": "Cain empieza ahora con «Paperclip».",
+    "comoSeConsigue": "Dona 68 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "246": {
+    "nombre": "Everything is terrible 2",
+    "resumen": "El modo Greed se ha vuelto más difícil.",
+    "comoSeConsigue": "Dona 111 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "247": {
+    "nombre": "Special Shopkeepers",
+    "resumen": "Has desbloqueado tenderos especiales.",
+    "comoSeConsigue": "Dona 234 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "248": {
+    "nombre": "Razor Blade",
+    "resumen": "Eve empieza ahora con «Razor Blade».",
+    "comoSeConsigue": "Dona 439 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "249": {
+    "nombre": "Store Key",
+    "comoSeConsigue": "Dona 666 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "250": {
+    "nombre": "Holy Mantle",
+    "resumen": "The Lost empieza ahora con «Holy Mantle».",
+    "comoSeConsigue": "Dona 879 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "258": {
+    "nombre": "Blinding Baby",
+    "comoSeConsigue": "Usa Blank Card llevando la carta XIX - The Sun."
+  },
+  "275": {
+    "nombre": "Generosity",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Dona 999 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "276": {
+    "nombre": "Mega Blast",
+    "comoSeConsigue": "Derrota a Mega Satan con todos los personajes. No hacen falta los corruptos (Tainted)."
+  },
+  "320": {
+    "nombre": "New Area",
+    "resumen": "Has desbloqueado una zona nueva: The Void.",
+    "comoSeConsigue": "Derrota a Hush."
+  },
+  "321": {
+    "nombre": "Once more with feeling!",
+    "resumen": "La píldora «Gulp!» ha aparecido en el sótano.",
+    "comoSeConsigue": "Completa una vuelta de victoria (Victory Lap) derrotando a The Lamb."
+  },
+  "322": {
+    "nombre": "Hat trick!",
+    "resumen": "La carta «Ace of Clubs» ha aparecido en el sótano.",
+    "comoSeConsigue": "Gana 3 partidas seguidas."
+  },
+  "323": {
+    "nombre": "5 nights at moms",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Gana 5 partidas seguidas, cada una con un personaje distinto."
+  },
+  "324": {
+    "nombre": "Sin collector",
+    "resumen": "La píldora «Feels like I'm walking on sunshine!» ha aparecido en el sótano.",
+    "comoSeConsigue": "Completa el bestiario del juego."
+  },
+  "325": {
+    "nombre": "Dedication",
+    "resumen": "La píldora «Horf!» ha aparecido en el sótano.",
+    "comoSeConsigue": "Participa en 31 desafíos diarios. No hace falta que sean días seguidos ni ganarlos."
+  },
+  "326": {
+    "nombre": "ZIP!",
+    "resumen": "La carta «Ace of Diamonds» ha aparecido en el sótano.",
+    "comoSeConsigue": "Derrota a The Lamb en menos de 20 minutos."
+  },
+  "327": {
+    "nombre": "It's the key",
+    "resumen": "La carta «Ace of Spades» ha aparecido en el sótano.",
+    "comoSeConsigue": "Derrota a The Lamb sin recoger corazones, monedas ni bombas en toda la partida. Tampoco vale que los recoja un familiar o un boss como Bumbino."
+  },
+  "328": {
+    "nombre": "Mr. Resetter!",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Reinicia la partida 7 veces seguidas. En Switch y PS4: llega a una racha de 10 derrotas."
+  },
+  "329": {
+    "nombre": "Living on the edge",
+    "resumen": "La carta «Ace of Hearts» ha aparecido en el sótano.",
+    "comoSeConsigue": "Completa los dos pisos de un capítulo posterior al primero con solo medio corazón de vida en total. Vale hacerlo con The Lost."
+  },
+  "330": {
+    "nombre": "U broke it!",
+    "resumen": "La píldora «Vurp!» ha aparecido en el sótano.",
+    "comoSeConsigue": "Consigue 50 items en una misma partida. Los repetidos también cuentan."
+  },
+  "331": {
+    "nombre": "Laz Bleeds More!",
+    "resumen": "Lazarus empieza ahora con «Anemic»."
+  },
+  "332": {
+    "nombre": "Maggy now hold a pill!",
+    "resumen": "Magdalene empieza ahora con una píldora."
+  },
+  "334": {
+    "nombre": "Samson feels healthy!",
+    "resumen": "Samson empieza ahora con «Child's Heart»."
+  },
+  "336": {
+    "nombre": "The Marathon",
+    "comoSeConsigue": "Gana 5 desafíos diarios seguidos. Solo cuentan los que juegas, no hace falta que sean días consecutivos."
+  },
+  "337": {
+    "nombre": "RERUN",
+    "resumen": "Has desbloqueado RERUN.",
+    "comoSeConsigue": "Completa 3 vueltas de victoria (Victory Laps) derrotando a The Lamb."
+  },
+  "338": {
+    "nombre": "Delirious",
+    "comoSeConsigue": "Derrota a Delirium."
+  },
+  "339": {
+    "nombre": "1000000%",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Consigue todos los items, desbloquea todos los secretos y finales y completa el bestiario del juego."
+  },
+  "341": {
+    "nombre": "Greedier!",
+    "resumen": "Has desbloqueado el modo Greedier.",
+    "comoSeConsigue": "Dona 500 monedas en total a la máquina de donaciones del modo Greed."
+  },
+  "342": {
+    "nombre": "Burning Basement",
+    "resumen": "Has desbloqueado el piso Burning Basement.",
+    "comoSeConsigue": "Derrota a Mom's Heart 11 veces."
+  },
+  "343": {
+    "nombre": "Flooded Caves",
+    "resumen": "Has desbloqueado el piso Flooded Caves.",
+    "comoSeConsigue": "Derrota a It Lives! 16 veces."
+  },
+  "344": {
+    "nombre": "Dank Depths",
+    "resumen": "Has desbloqueado el piso Dank Depths.",
+    "comoSeConsigue": "Derrota a It Lives! 21 veces."
+  },
+  "345": {
+    "nombre": "Scarred Womb",
+    "resumen": "Has desbloqueado el piso Scarred Womb.",
+    "comoSeConsigue": "Derrota a It Lives! 30 veces."
+  },
+  "346": {
+    "nombre": "Something wicked this way comes!",
+    "resumen": "Han aparecido bosses nuevos.",
+    "comoSeConsigue": "Derrota a ??? con 3 personajes distintos."
+  },
+  "347": {
+    "nombre": "Something wicked this way comes+!",
+    "resumen": "Han aparecido más bosses nuevos.",
+    "comoSeConsigue": "Derrota a ??? con 6 personajes distintos."
+  },
+  "348": {
+    "nombre": "The gate is open!",
+    "resumen": "Han aparecido enemigos nuevos, como Portal, Stoney, The Thing o Blister.",
+    "comoSeConsigue": "Derrota a The Lamb."
+  },
+  "349": {
+    "nombre": "Black Hole",
+    "comoSeConsigue": "Destruye 20 portales (el enemigo Portal)."
+  },
+  "350": {
+    "nombre": "Mystery Gift",
+    "comoSeConsigue": "Destruye 500 rocas."
+  },
+  "351": {
+    "nombre": "Sprinkler",
+    "comoSeConsigue": "Supera el capítulo 1 sin recibir daño."
+  },
+  "352": {
+    "nombre": "Angry Fly",
+    "comoSeConsigue": "Transfórmate en Beelzebub."
+  },
+  "353": {
+    "nombre": "Bozo",
+    "comoSeConsigue": "Destruye 5 cacas arcoíris."
+  },
+  "354": {
+    "nombre": "Broken Modem",
+    "comoSeConsigue": "Completa 7 desafíos diarios, tocando el trofeo del final."
+  },
+  "355": {
+    "nombre": "Buddy in a Box",
+    "comoSeConsigue": "Recoge 5 familiares en una misma partida."
+  },
+  "356": {
+    "nombre": "Fast Bombs",
+    "comoSeConsigue": "Derrota a Little Horn 20 veces."
+  },
+  "357": {
+    "nombre": "Lil Delirium",
+    "comoSeConsigue": "Derrota a Delirium por primera vez."
+  },
+  "358": {
+    "nombre": "Hairpin",
+    "comoSeConsigue": "Recarga tu item activo con Lil' Battery 20 veces."
+  },
+  "359": {
+    "nombre": "Wooden Cross",
+    "comoSeConsigue": "Duerme en una cama."
+  },
+  "360": {
+    "nombre": "Butter",
+    "comoSeConsigue": "Completa 2 vueltas de victoria (Victory Laps) derrotando a The Lamb."
+  },
+  "361": {
+    "nombre": "Huge Growth",
+    "comoSeConsigue": "Aumenta de tamaño 5 veces en una misma partida, por ejemplo con Magic Mushroom, la píldora One makes you larger o la carta XI - Strength."
+  },
+  "362": {
+    "nombre": "Ancient Recall",
+    "comoSeConsigue": "Usa 20 cartas o runas."
+  },
+  "363": {
+    "nombre": "Era Walk",
+    "comoSeConsigue": "Ten Broken Watch y Stop Watch en tu colección."
+  },
+  "364": {
+    "nombre": "Coupon",
+    "comoSeConsigue": "Compra 50 veces en tiendas, salas del diablo o mercados negros."
+  },
+  "365": {
+    "nombre": "Telekinesis",
+    "comoSeConsigue": "Supera el capítulo 2 sin recibir daño."
+  },
+  "366": {
+    "nombre": "Moving Box",
+    "comoSeConsigue": "Usa Pandora's Box en Dark Room."
+  },
+  "367": {
+    "nombre": "Jumper Cables",
+    "comoSeConsigue": "Recoge 2 de estos objetos en una misma partida: 9 Volt, The Battery, Car Battery, AAA Battery o Watch Battery."
+  },
+  "368": {
+    "nombre": "Leprosy",
+    "comoSeConsigue": "Supera el capítulo 3 sin recibir daño."
+  },
+  "369": {
+    "nombre": "Technology Zero",
+    "comoSeConsigue": "Recoge 2 items de tecnología en una misma partida."
+  },
+  "370": {
+    "nombre": "Filigree Feather",
+    "comoSeConsigue": "Consigue Key Piece 1 y Key Piece 2."
+  },
+  "371": {
+    "nombre": "Mr. Me",
+    "comoSeConsigue": "Abre 20 cofres cerrados con llave."
+  },
+  "372": {
+    "nombre": "7 Seals",
+    "comoSeConsigue": "Derrota a los cinco Harbingers: Famine, Pestilence, War, Death y Conquest."
+  },
+  "373": {
+    "nombre": "Angelic Prism",
+    "comoSeConsigue": "Derrota a un ángel 10 veces."
+  },
+  "374": {
+    "nombre": "Pop!",
+    "comoSeConsigue": "Supera el capítulo 4 sin recibir daño."
+  },
+  "375": {
+    "nombre": "Door Stop",
+    "comoSeConsigue": "Haz estallar puertas o paredes de salas secretas 50 veces."
+  },
+  "376": {
+    "nombre": "Death's List",
+    "comoSeConsigue": "Haz 25 tratos con el diablo."
+  },
+  "377": {
+    "nombre": "Haemolacria",
+    "comoSeConsigue": "Consigue Blood Clot 10 veces."
+  },
+  "378": {
+    "nombre": "Lachryphagy",
+    "comoSeConsigue": "Recoge 10 items o píldoras que aumenten la cadencia de disparo en una misma partida."
+  },
+  "379": {
+    "nombre": "Schoolbag",
+    "comoSeConsigue": "Entra en 6 tiendas en una misma partida."
+  },
+  "380": {
+    "nombre": "Trisagion",
+    "comoSeConsigue": "Coge 25 items de salas del ángel."
+  },
+  "381": {
+    "nombre": "Extension Cord",
+    "comoSeConsigue": "Ten The Battery, 9 Volt y Car Battery en tu colección."
+  },
+  "382": {
+    "nombre": "Flat Stone",
+    "comoSeConsigue": "Consigue Rubber Cement 5 veces."
+  },
+  "383": {
+    "nombre": "Sacrificial Altar",
+    "comoSeConsigue": "Haz 50 tratos con el diablo."
+  },
+  "384": {
+    "nombre": "Lil Spewer",
+    "comoSeConsigue": "Muere por tu propia explosión, causada por Ipecac, Bob's Rotten Head o una píldora Horf!"
+  },
+  "385": {
+    "nombre": "Blanket",
+    "comoSeConsigue": "Duerme en 10 camas."
+  },
+  "386": {
+    "nombre": "Marbles",
+    "comoSeConsigue": "Usa 5 píldoras Gulp! en una misma partida. Cuentan las usadas con Placebo."
+  },
+  "387": {
+    "nombre": "Mystery Egg",
+    "comoSeConsigue": "Consigue 3 enemigos aliados en la misma sala."
+  },
+  "388": {
+    "nombre": "Rotten Penny",
+    "comoSeConsigue": "Ten 20 moscas azules a la vez."
+  },
+  "389": {
+    "nombre": "Baby-Bender",
+    "comoSeConsigue": "Usa I - The Magician o Telepathy For Dummies cuando ya tengas lágrimas teledirigidas."
+  },
+  "391": {
+    "nombre": "Bone Heart",
+    "comoSeConsigue": "Desbloquea a The Forgotten."
+  },
+  "406": {
+    "nombre": "The Planetarium",
+    "resumen": "Has desbloqueado los planetarios.",
+    "comoSeConsigue": "Recoge 3 items del grupo de las estrellas en una misma partida."
+  },
+  "407": {
+    "nombre": "A Secret Exit",
+    "comoSeConsigue": "Derrota a Hush 3 veces."
+  },
+  "408": {
+    "nombre": "Forgotten Lullaby",
+    "comoSeConsigue": "Derrota a The Siren y haz estallar la calavera que deja."
+  },
+  "409": {
+    "nombre": "Fruity Plum",
+    "comoSeConsigue": "Derrota a Baby Plum 10 veces."
+  },
+  "410": {
+    "nombre": "Plum Flute",
+    "comoSeConsigue": "Deja que Baby Plum se marche en lugar de derrotarla."
+  },
+  "411": {
+    "nombre": "Rotten Heart",
+    "comoSeConsigue": "Entra en Corpse por primera vez."
+  },
+  "412": {
+    "nombre": "Dross",
+    "comoSeConsigue": "Derrota a todos los bosses de Downpour."
+  },
+  "413": {
+    "nombre": "Ashpit",
+    "comoSeConsigue": "Derrota a todos los bosses de Mines."
+  },
+  "414": {
+    "nombre": "Gehenna",
+    "comoSeConsigue": "Derrota a todos los bosses de Mausoleum."
+  },
+  "415": {
+    "nombre": "Red Key",
+    "comoSeConsigue": "Abre el cofre de Mamá en Home."
+  },
+  "515": {
+    "nombre": "Red Redemption",
+    "resumen": "Has desbloqueado el desafío n.º 44: Red Redemption."
+  },
+  "516": {
+    "nombre": "DELETE THIS",
+    "resumen": "Has desbloqueado el desafío n.º 45: DELETE THIS."
+  },
+  "523": {
+    "nombre": "Charged Penny",
+    "resumen": "«Charged Penny» ha aparecido en el sótano.",
+    "comoSeConsigue": "Dona a los mendigos de batería (Battery Bum) hasta que te den un item. Tienes que lograrlo 5 veces."
+  },
+  "545": {
+    "nombre": "Old Capacitor",
+    "comoSeConsigue": "Mata a 10 mendigos de batería (Battery Bum)."
+  },
+  "546": {
+    "nombre": "Brimstone Bombs",
+    "comoSeConsigue": "Rompe la vagoneta de Hornfel y derrótalo antes de que escape."
+  },
+  "547": {
+    "nombre": "Mega Mush",
+    "comoSeConsigue": "Consigue todas las marcas de completado en modo difícil con todos los personajes normales."
+  },
+  "582": {
+    "nombre": "Member Card",
+    "comoSeConsigue": "Gasta 40 monedas o más en una misma tienda."
+  },
+  "583": {
+    "nombre": "Golden Razor",
+    "comoSeConsigue": "Consigue 99 monedas y gástalas todas en una misma partida."
+  },
+  "635": {
+    "nombre": "A Strange Door",
+    "resumen": "Ha aparecido una puerta extraña en Depths.",
+    "comoSeConsigue": "Derrota a Mother."
+  },
+  "636": {
+    "nombre": "Death Certificate",
+    "comoSeConsigue": "Consigue todas las marcas de completado en modo difícil con todos los personajes, incluidos los corruptos (Tainted)."
+  },
+  "637": {
+    "nombre": "Dead God",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Consigue todos los demás logros y todos los items del juego."
+  },
+  "638": {
+    "nombre": "Play Online",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Juega una partida en línea."
+  },
+  "639": {
+    "nombre": "Win Online",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Gana una partida en línea."
+  },
+  "640": {
+    "nombre": "Win Online Daily",
+    "resumen": "Solo el logro.",
+    "comoSeConsigue": "Gana un desafío diario en línea."
+  },
+  "641": {
+    "nombre": "Item Info",
+    "resumen": "Has desbloqueado las descripciones de los items dentro del juego.",
+    "comoSeConsigue": "Derrota a Mom teniendo instalado Repentance+."
+  }
+}

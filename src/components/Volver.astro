@@ -1,0 +1,22 @@
+---
+import { guia, type Seccion } from '../lib/secciones';
+import Flecha from './Flecha.astro';
+import Icono from './Icono.astro';
+
+/** Botón para subir un nivel: a la lista de la sección o, sin sección, a la portada. */
+interface Props { href: string; texto: string; seccion?: Seccion }
+const { t } = guia(Astro.url);
+const { href, texto, seccion } = Astro.props;
+---
+
+<a href={href}>
+  <Flecha hacia="izquierda" />
+  {seccion && <span class="icono"><Icono seccion={seccion} /></span>}
+  <span><span class="solo-lector">{t('Volver a')} </span>{texto}</span>
+</a>
+
+<style>
+  a { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; padding: 0.35rem 1rem 0.35rem 0.75rem; background: var(--losa) var(--brillo); box-shadow: var(--relieve); border: 2px solid var(--junta); color: var(--hueso); text-decoration: none; }
+  a:hover, a:focus-visible { background-color: var(--losa-clara); border-color: var(--acento); --flecha: var(--acento); }
+  .icono { width: 28px; height: 28px; }
+</style>

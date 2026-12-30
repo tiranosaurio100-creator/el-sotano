@@ -1,0 +1,17 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import DetalleObjeto from '../../components/DetalleObjeto.astro';
+import { guia, rutasDe } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('trinkets');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+const datos = data.nombreEs && data.nombreEs !== data.nombre ? [{ nombre: t('En español'), valor: data.nombreEs }] : [];
+---
+
+<Detalle {ficha} {anterior} {siguiente} {datos} tituloEstadisticas={t('Al cogerlo')} estadisticas={data.estadisticas}>
+  <DetalleObjeto {ficha} />
+</Detalle>

@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Volver from '../components/Volver.astro';
+---
+
+<Base titulo="Página no encontrada" descripcion="Esta página no existe.">
+  <h1>Esta sala no existe</h1>
+  <p style="margin-block:1rem">La dirección puede estar mal escrita o la página puede haber cambiado de sitio.</p>
+  <Volver href="/" texto="la portada" />
+  <p lang="en" style="margin-top:2rem">This page doesn't exist. <a href="/en/">Go to the English home page</a>.</p>
+</Base>

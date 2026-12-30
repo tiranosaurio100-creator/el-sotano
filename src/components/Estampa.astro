@@ -1,0 +1,25 @@
+---
+import type { Ficha } from '../lib/secciones';
+import Icono from './Icono.astro';
+
+// El nombre siempre va escrito al lado, por eso la imagen es decorativa.
+interface Props { ficha: Ficha; tamano?: number }
+const { ficha, tamano = 48 } = Astro.props;
+// Los logros son notas apaisadas escritas con tinta oscura: necesitan un papel detrás.
+const nota = ficha.collection === 'logros' && Boolean(ficha.data.imagen);
+// Con los cuernos es el doble de ancho que de alto: en un hueco cuadrado se quedaba muy pequeño.
+const apaisada = ficha.collection === 'bestiario' && ficha.id === 'mega-satan';
+const ancho = Math.round(tamano * (nota ? 1.5 : apaisada ? 1.6 : 1));
+---
+
+<span class:list={['estampa', { nota }]} style={`width:${ancho}px;height:${tamano}px`}>
+  {ficha.data.imagen
+    ? <img src={ficha.data.imagen} alt="" width={ancho} height={tamano} loading="lazy" decoding="async" />
+    : <Icono seccion={ficha.collection} />}
+</span>
+
+<style>
+  .estampa { display: inline-block; flex: none; max-width: 100%; }
+  .nota { background: #d9c9ae; }
+  img { display: block; width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+</style>

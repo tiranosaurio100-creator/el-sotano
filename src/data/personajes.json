@@ -1,0 +1,3963 @@
+[
+  {
+    "id": "isaac",
+    "nombre": "Isaac",
+    "numero": 1,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "El protagonista. Equilibrado y sin rarezas.",
+    "comoSeObtiene": "Disponible desde el principio.",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Velocidad de disparo",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No tiene ventajas ni desventajas: sus estadísticas son la referencia para el resto."
+    ],
+    "otrosIniciales": [
+      "1 bomba"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "items",
+        "ficha": "the-d6",
+        "logro": "the-d6"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "lost-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "isaacs-tears"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "moms-knife"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "the-d20"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "the-lost-poster"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "isaacs-head"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "fart-baby"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "cry-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "d-infinity"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "meat-cleaver"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "options"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "lil-chest"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "d1"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "buddy-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-broken"
+      }
+    ],
+    "imagen": "/img/personajes/isaac.png",
+    "retrato": "/img/retratos/isaac.png"
+  },
+  {
+    "id": "magdalene",
+    "nombre": "Magdalene",
+    "nombreEs": "Magdalena",
+    "numero": 2,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Mucha vida y poca velocidad.",
+    "comoSeObtiene": "Ten 7 o más contenedores de corazón rojo a la vez.",
+    "logro": "magdalene",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "4 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "0,85"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Puede curarse con Yum Heart sin depender de los corazones que encuentre."
+    ],
+    "itemsIniciales": [
+      "yum-heart"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "texto",
+        "texto": "Una píldora que cura toda la vida",
+        "logro": "maggy-now-hold-a-pill"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "cute-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "a-cross"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "guardian-angel"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "the-crucifix"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "maggys-faith"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "maggys-bow"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "purity"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "red-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "eucharist"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "yuck-heart"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "candy-heart"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "censer"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "glyph-of-balance"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "colorful-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-dauntless"
+      }
+    ],
+    "imagen": "/img/personajes/magdalene.png",
+    "retrato": "/img/retratos/magdalene.png"
+  },
+  {
+    "id": "cain",
+    "nombre": "Cain",
+    "nombreEs": "Caín",
+    "numero": 3,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Rápido, con buen daño y mejor suerte en los juegos de azar.",
+    "comoSeObtiene": "Ten 55 monedas a la vez.",
+    "logro": "cain",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "4,20"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,30"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "4,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Dispara solo por el ojo derecho.",
+      "La suerte que da Lucky Foot no está incluida en sus estadísticas base."
+    ],
+    "itemsIniciales": [
+      "lucky-foot"
+    ],
+    "otrosIniciales": [
+      "1 llave"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "trinkets",
+        "ficha": "paper-clip",
+        "logro": "paperclip"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "glass-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "a-bag-of-pennies"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "a-bag-of-bombs"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "cains-eye"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "abel"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "cains-other-eye"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "d12"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "green-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "silver-dollar"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "guppys-eye"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "a-pound-of-flesh"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "evil-eye"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "sack-of-sacks"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "picky-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-hoarder"
+      }
+    ],
+    "imagen": "/img/personajes/cain.png",
+    "retrato": "/img/retratos/cain.png"
+  },
+  {
+    "id": "judas",
+    "nombre": "Judas",
+    "numero": 4,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Pega fuerte, pero empieza con un solo corazón.",
+    "comoSeObtiene": "Derrota a Satan por primera vez.",
+    "logro": "judas",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "1 corazón rojo"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "4,73"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Velocidad de disparo",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "The Book of Belial le sube el daño durante la sala en la que lo usa."
+    ],
+    "itemsIniciales": [
+      "the-book-of-belial"
+    ],
+    "otrosIniciales": [
+      "3 monedas"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "shadow-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "guillotine"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "judas-tongue"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "the-left-hand"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "curved-horn"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "judas-shadow"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "betrayal"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "brown-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "shade"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "akeldama"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "redemption"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "my-shadow"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "eye-of-belial"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "belial-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-deceiver"
+      }
+    ],
+    "imagen": "/img/personajes/judas.png",
+    "retrato": "/img/retratos/judas.png"
+  },
+  {
+    "id": "blue-baby",
+    "nombre": "???",
+    "nombreEs": "Blue Baby",
+    "numero": 5,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Vive solo de corazones de alma.",
+    "comoSeObtiene": "Derrota a Mom's Heart 10 veces.",
+    "logro": "logros",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones de alma"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,68"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,10"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No puede tener contenedores de corazón rojo: los que consiga se convierten en corazones de alma."
+    ],
+    "itemsIniciales": [
+      "the-poop"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "dead-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "the-d6"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "a-forget-me-now"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "fate"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "s-soul"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "s-only-friend"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "fates-reward"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "blue-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "king-baby"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "eternal-d6"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "montezumas-revenge"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "cracked-dice"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "meconium"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "hive-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-soiled"
+      }
+    ],
+    "imagen": "/img/personajes/blue-baby.png",
+    "retrato": "/img/retratos/blue-baby.png"
+  },
+  {
+    "id": "eve",
+    "nombre": "Eve",
+    "nombreEs": "Eva",
+    "numero": 6,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Débil con la vida llena, peligrosa cuando le queda poca.",
+    "comoSeObtiene": "Completa 2 pisos seguidos sin recoger ningún corazón.",
+    "logro": "eve",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "2,63"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,24"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Whore of Babylon se le activa con un corazón rojo o menos, y entonces pierde la penalización de daño."
+    ],
+    "itemsIniciales": [
+      "whore-of-babylon",
+      "dead-bird"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "items",
+        "ficha": "razor-blade",
+        "logro": "razor-blade"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "crow-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "eves-bird-foot"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "the-razor"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "sacrificial-dagger"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "black-lipstick"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "eves-mascara"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "athame"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "lil-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "dull-razor"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "bird-cage"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "cracked-orb"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "black-feather"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "crow-heart"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "whore-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-curdled"
+      }
+    ],
+    "imagen": "/img/personajes/eve.png",
+    "retrato": "/img/retratos/eve.png"
+  },
+  {
+    "id": "samson",
+    "nombre": "Samson",
+    "nombreEs": "Sansón",
+    "numero": 7,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Se vuelve más fuerte con cada golpe que recibe.",
+    "comoSeObtiene": "Completa 2 pisos seguidos sin recibir daño.",
+    "logro": "samson",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,50"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,10"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "5,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Bloody Lust le sube el daño cada vez que lo golpean. El aumento se pierde al cambiar de piso."
+    ],
+    "itemsIniciales": [
+      "bloody-lust"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "trinkets",
+        "ficha": "childs-heart",
+        "logro": "samson-feels-healthy"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "fighting-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "blood-lust"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "blood-rights"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "blood-penny"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "samsons-lock"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "samsons-chains"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "blind-rage"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "rage-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "bloody-crown"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "bloody-gust"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "empty-heart"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "lusty-blood"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "stem-cell"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "revenge-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-savage"
+      }
+    ],
+    "imagen": "/img/personajes/samson.png",
+    "retrato": "/img/retratos/samson.png"
+  },
+  {
+    "id": "azazel",
+    "nombre": "Azazel",
+    "numero": 8,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Vuela y dispara un rayo corto en lugar de lágrimas.",
+    "comoSeObtiene": "Haz 3 tratos con el diablo en una misma partida.",
+    "logro": "demon-isaac",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones negros"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "5,25"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "0,86"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,25"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "4,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Vuela.",
+      "En vez de lágrimas usa una versión corta de Brimstone, que hay que cargar."
+    ],
+    "otrosIniciales": [
+      "Carta 0 - The Fool"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "begotten-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "satanic-bible"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "daemons-tail"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "abaddon"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "a-demon-baby"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "the-nail"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "maw-of-the-void"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "black-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "dark-princes-crown"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "devils-crown"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "lil-abaddon"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "lilith"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "bat-wing"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "sucky-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-benighted"
+      }
+    ],
+    "imagen": "/img/personajes/azazel.png",
+    "retrato": "/img/retratos/azazel.png"
+  },
+  {
+    "id": "lazarus",
+    "nombre": "Lazarus",
+    "nombreEs": "Lázaro",
+    "numero": 9,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Al morir resucita más fuerte.",
+    "comoSeObtiene": "Ten 4 o más corazones de alma o negros a la vez.",
+    "logro": "lazarus",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "4,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "-1"
+      }
+    ],
+    "rasgos": [
+      "Si muere, revive como Lazarus Risen, con 1 corazón y más daño (x1,4)."
+    ],
+    "otrosIniciales": [
+      "1 píldora al azar"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "items",
+        "ficha": "anemic",
+        "logro": "laz-bleeds-more"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "wrapped-baby"
+      },
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "condicion": "Sin morir ni una vez",
+        "modo": "dificil",
+        "logro": "bethany"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "lazarus-rags"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "broken-ankh"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "store-credit"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "pandoras-box"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "missing-no"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "empty-vessel"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "long-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "compound-fracture"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "tinytoma"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "astral-projection"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "key-bum"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "plan-c"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "dripping-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-enigma"
+      }
+    ],
+    "imagen": "/img/personajes/lazarus.png",
+    "retrato": "/img/retratos/lazarus.png"
+  },
+  {
+    "id": "eden",
+    "nombre": "Eden",
+    "nombreEs": "Edén",
+    "numero": 10,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Todo en él es aleatorio.",
+    "comoSeObtiene": "Completa el capítulo 4 (derrota a Mom's Heart) por primera vez.",
+    "logro": "eden",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "Aleatoria"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50 ± 1,00"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "Aleatorias"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00 ± 0,15"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50 ± 1,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0 ± 1"
+      }
+    ],
+    "rasgos": [
+      "Cada partida gasta una ficha de Eden (Eden Token)."
+    ],
+    "otrosIniciales": [
+      "1 item activo al azar",
+      "1 item pasivo al azar",
+      "Puede empezar con un trinket, una carta o una píldora al azar"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "glitch-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "blank-card"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "book-of-secrets"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "mysterious-paper"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "mystery-sack"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "undefined"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "edens-blessing"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "yellow-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "edens-soul"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "m"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "everything-jar"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "gb-bug"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "metronome"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "cracked-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-capricious"
+      }
+    ],
+    "imagen": "/img/personajes/eden.png",
+    "retrato": "/img/retratos/eden.png"
+  },
+  {
+    "id": "the-lost",
+    "nombre": "The Lost",
+    "nombreEs": "El perdido",
+    "numero": 11,
+    "anadidoEn": "rebirth",
+    "corrupto": false,
+    "resumen": "Cualquier golpe lo mata.",
+    "comoSeObtiene": "Muere en una sala de sacrificio llevando el trinket Missing Poster.",
+    "logro": "the-soul",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "Sin vida"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Velocidad de disparo",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Vuela y sus lágrimas atraviesan obstáculos.",
+      "No puede conseguir ningún tipo de corazón."
+    ],
+    "itemsIniciales": [
+      "eternal-d6"
+    ],
+    "otrosIniciales": [
+      "1 moneda"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "texto",
+        "texto": "El efecto de Holy Mantle, que bloquea un golpe por sala",
+        "logro": "holy-mantle"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "-0--baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "isaacs-heart"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "the-mind"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "the-body"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "the-soul-132"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "a-d100"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "sworn-protector"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "white-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "holy-card"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "lost-soul"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "hungry-soul"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "zodiac"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "dads-lost-coin"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "godhead"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-baleful"
+      }
+    ],
+    "imagen": "/img/personajes/the-lost.png",
+    "retrato": "/img/retratos/the-lost.png"
+  },
+  {
+    "id": "lilith",
+    "nombre": "Lilith",
+    "numero": 12,
+    "anadidoEn": "afterbirth",
+    "corrupto": false,
+    "resumen": "No dispara: lo hace su familiar por ella.",
+    "comoSeObtiene": "Completa el modo Greed (derrota a Ultra Greed) con Azazel.",
+    "logro": "lilith",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "1 corazón rojo y 2 negros"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No puede disparar lágrimas. Incubus dispara en su lugar y aprovecha sus items."
+    ],
+    "itemsIniciales": [
+      "box-of-friends",
+      "cambion-conception",
+      "incubus"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "goat-head-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "rune-bag"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "serpents-kiss"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "cambion-conception"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "succubus"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "immaculate-conception"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "incubus"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "big-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "euthanasia"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "blood-puppy"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "c-section"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "box-of-friends"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "duality"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "dark-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-harlot"
+      }
+    ],
+    "imagen": "/img/personajes/lilith.png",
+    "retrato": "/img/retratos/lilith.png"
+  },
+  {
+    "id": "keeper",
+    "nombre": "Keeper",
+    "numero": 13,
+    "anadidoEn": "afterbirth",
+    "corrupto": false,
+    "resumen": "Lento, con disparo triple y monedas en vez de corazones.",
+    "comoSeObtiene": "Dona 1000 monedas en total a la máquina de donaciones del modo Greed.",
+    "logro": "keeper",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones de moneda"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "4,20"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "1,06"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "0,85"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "-2"
+      }
+    ],
+    "rasgos": [
+      "Dispara tres lágrimas a la vez.",
+      "Se cura recogiendo monedas; los corazones se convierten en moscas azules.",
+      "Tras derrotar a Hush con él, tiene un corazón de moneda más."
+    ],
+    "otrosIniciales": [
+      "1 bomba"
+    ],
+    "inicialesConLogro": [
+      {
+        "tipo": "items",
+        "ficha": "wooden-nickel",
+        "logro": "keepers-wooden-nickel"
+      },
+      {
+        "tipo": "trinkets",
+        "ficha": "store-key",
+        "logro": "keepers-store-key"
+      },
+      {
+        "tipo": "texto",
+        "texto": "1 moneda",
+        "logro": "keepers-penny"
+      }
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "super-greed-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "keepers-wooden-nickel"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "keepers-store-key"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "deep-pockets"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "karma"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "sticky-nickels"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "keepers-penny"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "noose-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "crooked-penny"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "keepers-sack"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "keepers-box"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "rib-of-greed"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "eye-of-greed"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "sale-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-miser"
+      }
+    ],
+    "imagen": "/img/personajes/keeper.png",
+    "retrato": "/img/retratos/keeper.png"
+  },
+  {
+    "id": "apollyon",
+    "nombre": "Apollyon",
+    "nombreEs": "Apolión",
+    "numero": 14,
+    "anadidoEn": "afterbirth-plus",
+    "corrupto": false,
+    "resumen": "Se alimenta de los items que no quiere.",
+    "comoSeObtiene": "Derrota a Mega Satan por primera vez.",
+    "logro": "apollyon",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Con Void absorbe los items de la sala: los pasivos le suben estadísticas y los activos suman su efecto."
+    ],
+    "itemsIniciales": [
+      "void"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "smelter"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "locust-of-wrath"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "locust-of-pestilence"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "locust-of-famine"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "locust-of-death"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "locust-of-conquest"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "hushy"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "mort-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "void"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "lil-portal"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "worm-friend"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "brown-nugget"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "black-rune"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "apollyon-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-empty"
+      }
+    ],
+    "imagen": "/img/personajes/apollyon.png",
+    "retrato": "/img/retratos/apollyon.png"
+  },
+  {
+    "id": "the-forgotten",
+    "nombre": "The Forgotten",
+    "nombreEs": "El Olvidado",
+    "numero": 15,
+    "anadidoEn": "afterbirth-plus",
+    "corrupto": false,
+    "resumen": "Un esqueleto con un hueso y un alma encadenada.",
+    "comoSeObtiene": "Derrota al boss del primer piso en menos de 1 minuto y pon una bomba en la sala inicial para conseguir la primera pieza de la pala. Llévala a Boss Rush y complétalo para la segunda. Usa Mom's Shovel sobre la tumba de Dark Room.",
+    "logro": "the-forgotten",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones de hueso (The Soul: 1 de alma)"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "5,25"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "1,36"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Golpea con un hueso en lugar de disparar.",
+      "Puede cambiar a The Soul, que vuela y dispara lágrimas, pero no puede alejarse del cuerpo.",
+      "Cada forma tiene su propia vida."
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "marrow"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "slipped-rib"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "pointy-rib"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "jaw-bone"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "brittle-bones"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "divorce-papers"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "hallowed-ground"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "bound-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "book-of-the-dead"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "bone-spurs"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "spirit-shackles"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "finger-bone"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "dads-ring"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "bone-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-fettered"
+      }
+    ],
+    "imagen": "/img/personajes/the-forgotten.png",
+    "retrato": "/img/retratos/the-forgotten.png"
+  },
+  {
+    "id": "bethany",
+    "nombre": "Bethany",
+    "numero": 16,
+    "anadidoEn": "repentance",
+    "corrupto": false,
+    "resumen": "Usa los corazones de alma como batería.",
+    "comoSeObtiene": "Derrota a Mom's Heart o It Lives! en difícil con Lazarus sin morir ni una vez.",
+    "logro": "bethany",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Velocidad de disparo",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Los corazones de alma y negros no le dan vida: se convierten en cargas para su item activo."
+    ],
+    "itemsIniciales": [
+      "book-of-virtues"
+    ],
+    "otrosIniciales": [
+      "4 cargas de alma"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "wisp-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "book-of-virtues"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "urn-of-souls"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "blessed-penny"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "alabaster-box"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "beths-faith"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "divine-intervention"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "glowing-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "star-of-bethlehem"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "revelation"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "jar-of-wisps"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "soul-locket"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "vade-retro"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "hope-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-zealot"
+      }
+    ],
+    "imagen": "/img/personajes/bethany.png",
+    "retrato": "/img/retratos/bethany.png"
+  },
+  {
+    "id": "jacob-and-esau",
+    "nombre": "Jacob & Esau",
+    "nombreEs": "Jacob y Esaú",
+    "numero": 17,
+    "anadidoEn": "repentance",
+    "corrupto": false,
+    "resumen": "Dos personajes que se manejan a la vez.",
+    "comoSeObtiene": "Derrota a Mother por primera vez.",
+    "logro": "jacob-and-esau",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "Jacob: 3 corazones rojos. Esau: 1 rojo y 1 de alma"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "Jacob: 2,75. Esau: 3,75"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "Jacob: 3,00. Esau: 2,50"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "Jacob: 5,00. Esau: 8,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "Jacob: 1. Esau: -1"
+      }
+    ],
+    "rasgos": [
+      "Los dos se mueven a la vez y cada uno tiene sus propios items, vida y estadísticas.",
+      "Si muere uno, se acaba la partida."
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "moms-heart"
+        ],
+        "modo": "dificil",
+        "logro": "double-baby"
+      },
+      {
+        "jefes": [
+          "isaac"
+        ],
+        "logro": "the-stairway"
+      },
+      {
+        "jefes": [
+          "satan"
+        ],
+        "logro": "red-stew"
+      },
+      {
+        "jefes": [
+          "blue-baby"
+        ],
+        "logro": "birthright"
+      },
+      {
+        "jefes": [
+          "the-lamb"
+        ],
+        "logro": "damocles"
+      },
+      {
+        "condicion": "Boss Rush",
+        "logro": "rock-bottom"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "logro": "vanishing-twin"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "illusion-baby"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "suplex"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "magic-skin"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "friend-finder"
+      },
+      {
+        "jefes": [
+          "ultra-greed"
+        ],
+        "logro": "inner-child"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "genesis"
+      },
+      {
+        "condicion": "Todas las marcas en modo difícil",
+        "logro": "solomons-baby"
+      },
+      {
+        "condicion": "Llega a Home y abre el armario oculto",
+        "logro": "the-deserter"
+      }
+    ],
+    "imagen": "/img/personajes/jacob-and-esau.png",
+    "retrato": "/img/retratos/jacob-and-esau.png"
+  },
+  {
+    "id": "tainted-isaac",
+    "nombre": "Tainted Isaac",
+    "nombreEs": "Isaac corrupto",
+    "numero": 18,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Elige entre dos items en cada pedestal, pero solo puede llevar ocho.",
+    "comoSeObtiene": "Llega a Home con Isaac y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-broken",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Los pedestales alternan entre dos items.",
+      "Solo puede llevar 8 items pasivos."
+    ],
+    "otrosIniciales": [
+      "1 bomba"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "moms-lock"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-isaac"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "mega-chest"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "spindown-dice"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "dice-bag"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "glitched-crown"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-stars"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-isaac.png",
+    "retrato": "/img/retratos/tainted-isaac.png"
+  },
+  {
+    "id": "tainted-magdalene",
+    "nombre": "Tainted Magdalene",
+    "nombreEs": "Magdalena corrupto",
+    "numero": 19,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Pierde vida sola y mata a abrazos.",
+    "comoSeObtiene": "Llega a Home con Magdalene y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-dauntless",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "4 contenedores, 2 de ellos llenos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "2,63"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Los corazones que pasan de los dos primeros se le vacían poco a poco.",
+      "Al tocar a un enemigo le hace mucho daño, y los enemigos sueltan medios corazones que desaparecen enseguida.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "yum-heart"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "holy-crown"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-magdalene"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "queen-of-hearts"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "hypercoagulation"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "mothers-kiss"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "belly-jelly"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-lovers"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-magdalene.png",
+    "retrato": "/img/retratos/tainted-magdalene.png"
+  },
+  {
+    "id": "tainted-cain",
+    "nombre": "Tainted Cain",
+    "nombreEs": "Caín corrupto",
+    "numero": 20,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Fabrica sus items con lo que recoge.",
+    "comoSeObtiene": "Llega a Home con Cain y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key o Cracked Key.",
+    "logro": "the-hoarder",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "4,20"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,30"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "4,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No puede coger items: al tocarlos se deshacen en recolectables.",
+      "Con Bag of Crafting combina 8 recolectables para crear un item.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "bag-of-crafting"
+    ],
+    "otrosIniciales": [
+      "1 llave"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "gilded-key"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-cain"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "gold-pill"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "bag-of-crafting"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "lucky-sack"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "blue-key"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "wheel-of-fortune"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-cain.png",
+    "retrato": "/img/retratos/tainted-cain.png"
+  },
+  {
+    "id": "tainted-judas",
+    "nombre": "Tainted Judas",
+    "nombreEs": "Judas corrupto",
+    "numero": 21,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Atraviesa enemigos entre las sombras.",
+    "comoSeObtiene": "Llega a Home con Judas y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-deceiver",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones negros"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,23"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "4,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No puede tener corazones rojos: los contenedores se convierten en corazones negros.",
+      "Dark Arts lo vuelve intocable un momento y daña a los enemigos que atraviesa.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "dark-arts"
+    ],
+    "otrosIniciales": [
+      "3 monedas"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "your-soul"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-judas"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "black-sack"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "dark-arts"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "number-magnet"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "sanguine-bond"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-magician"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-judas.png",
+    "retrato": "/img/retratos/tainted-judas.png"
+  },
+  {
+    "id": "tainted-blue-baby",
+    "nombre": "Tainted ???",
+    "nombreEs": "Blue Baby corrupto",
+    "numero": 22,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Cambia las bombas por cacas con distintos efectos.",
+    "comoSeObtiene": "Llega a Home con ??? y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-soiled",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones de alma"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,04"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "0,90"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No usa bombas: lleva una reserva de cacas, cada una con su efecto.",
+      "No puede tener corazones rojos.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "otrosIniciales": [
+      "3 cacas",
+      "El item Hold, exclusivo de este personaje, que guarda una caca para más tarde"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "dingle-berry"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "charming-poop"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "ibs"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "ring-cap"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "the-swarm"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-emperor"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-blue-baby.png",
+    "retrato": "/img/retratos/tainted-blue-baby.png"
+  },
+  {
+    "id": "tainted-eve",
+    "nombre": "Tainted Eve",
+    "nombreEs": "Eva corrupto",
+    "numero": 23,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Convierte su sangre en coágulos que luchan por ella.",
+    "comoSeObtiene": "Llega a Home con Eve y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-curdled",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "4,20"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "1,20"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Al mantener el disparo gasta vida para crear coágulos aliados. Con Sumptorium los recupera como vida.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "sumptorium"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "strange-key"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-eve"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "horse-pill"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "sumptorium"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "lil-clot"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "heartbreak"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-empress"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-eve.png",
+    "retrato": "/img/retratos/tainted-eve.png"
+  },
+  {
+    "id": "tainted-samson",
+    "nombre": "Tainted Samson",
+    "nombreEs": "Sansón corrupto",
+    "numero": 24,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Acumula furia hasta entrar en modo berserker.",
+    "comoSeObtiene": "Llega a Home con Samson y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-savage",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,50"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "5,00"
+      },
+      {
+        "nombre": "Velocidad de disparo",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Hacer y recibir daño llena su furia. Al completarla entra en modo berserker y ataca cuerpo a cuerpo."
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "temporary-tattoo"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-samson"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "crane-game"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "berserk"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "swallowed-m80"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "larynx"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "strength"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-samson.png",
+    "retrato": "/img/retratos/tainted-samson.png"
+  },
+  {
+    "id": "tainted-azazel",
+    "nombre": "Tainted Azazel",
+    "nombreEs": "Azazel corrupto",
+    "numero": 25,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Su rayo es largo y fino, y ya no vuela.",
+    "comoSeObtiene": "Llega a Home con Azazel y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-benighted",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones negros"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "5,25"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "0,91"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No vuela.",
+      "Dispara un Brimstone fino que llega al otro lado de la sala.",
+      "Un disparo sin cargar lanza un estornudo que marca a los enemigos para que el rayo les haga más daño."
+    ],
+    "otrosIniciales": [
+      "Carta 0 - The Fool"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "wicked-crown"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-azazel"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "hell-game"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "hemoptysis"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "azazels-stump"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "azazels-rage"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-devil"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-azazel.png",
+    "retrato": "/img/retratos/tainted-azazel.png"
+  },
+  {
+    "id": "tainted-lazarus",
+    "nombre": "Tainted Lazarus",
+    "nombreEs": "Lázaro corrupto",
+    "numero": 26,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Alterna entre una forma viva y otra muerta.",
+    "comoSeObtiene": "Llega a Home con Lazarus y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-enigma",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos (forma muerta: 2 de alma)"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "4,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Cada forma tiene su propia vida, items y estadísticas. Cambia al completar una sala o al usar Flip.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "flip"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "torn-pocket"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-lazarus"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "wooden-chest"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "flip"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "torn-card"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "salvation"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "judgement"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-lazarus.png",
+    "retrato": "/img/retratos/tainted-lazarus.png"
+  },
+  {
+    "id": "tainted-eden",
+    "nombre": "Tainted Eden",
+    "nombreEs": "Edén corrupto",
+    "numero": 27,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Todo cambia cada vez que le hacen daño.",
+    "comoSeObtiene": "Llega a Home con Eden y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-capricious",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "Aleatoria"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50 ± 1,00"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "Aleatorias"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00 ± 0,15"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50 ± 1,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0 ± 1"
+      }
+    ],
+    "rasgos": [
+      "Al recibir daño se cambian al azar sus estadísticas, items, trinkets y consumibles.",
+      "Cada partida gasta una ficha de Eden (Eden Token)."
+    ],
+    "otrosIniciales": [
+      "1 item activo al azar",
+      "1 item pasivo al azar",
+      "Puede empezar con un trinket, una carta o una píldora al azar"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "nuh-uh"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-eden"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "wild-card"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "corrupted-data"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "modeling-clay"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "tmtrainer"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-world"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-eden.png",
+    "retrato": "/img/retratos/tainted-eden.png"
+  },
+  {
+    "id": "tainted-lost",
+    "nombre": "Tainted Lost",
+    "nombreEs": "El perdido corrupto",
+    "numero": 28,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Más daño, pero sin la protección de Holy Mantle.",
+    "comoSeObtiene": "Llega a Home con The Lost y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-baleful",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "Sin vida"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "4,55"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Vuela y sus lágrimas atraviesan obstáculos.",
+      "Cualquier golpe lo mata y no puede conseguir corazones.",
+      "Le salen menos items de calidad baja."
+    ],
+    "otrosIniciales": [
+      "1 moneda",
+      "Carta Holy Card"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "kids-drawing"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-the-lost"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "haunted-chest"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "ghost-bombs"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "crystal-key"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "sacred-orb"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-fool"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-lost.png",
+    "retrato": "/img/retratos/tainted-lost.png"
+  },
+  {
+    "id": "tainted-lilith",
+    "nombre": "Tainted Lilith",
+    "nombreEs": "Lilith corrupto",
+    "numero": 29,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Ataca lanzando a su bebé.",
+    "comoSeObtiene": "Llega a Home con Lilith y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-harlot",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "1 corazón rojo y 2 negros"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "0,85"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No dispara lágrimas: lanza un bebé unido por un cordón umbilical, que daña lo que toca y dispara."
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "the-twins"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-lilith"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "fools-gold"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "gello"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "adoption-papers"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "twisted-pair"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-high-priestess"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-lilith.png",
+    "retrato": "/img/retratos/tainted-lilith.png"
+  },
+  {
+    "id": "tainted-keeper",
+    "nombre": "Tainted Keeper",
+    "nombreEs": "Keeper corrupto",
+    "numero": 30,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Todo cuesta dinero.",
+    "comoSeObtiene": "Llega a Home con Keeper y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-miser",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones de moneda"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "0,99"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "-2"
+      }
+    ],
+    "rasgos": [
+      "Dispara cuatro lágrimas a la vez.",
+      "Los enemigos sueltan monedas que desaparecen enseguida, y la mayoría de items hay que pagarlos."
+    ],
+    "otrosIniciales": [
+      "1 bomba"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "keepers-bargain"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-the-keeper"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "golden-penny"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "keepers-kin"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "cursed-penny"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "strawman"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-hanged-man"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-keeper.png",
+    "retrato": "/img/retratos/tainted-keeper.png"
+  },
+  {
+    "id": "tainted-apollyon",
+    "nombre": "Tainted Apollyon",
+    "nombreEs": "Apolión corrupto",
+    "numero": 31,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Convierte items en langostas.",
+    "comoSeObtiene": "Llega a Home con Apollyon y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-empty",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "2 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "1,82"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Con Abyss convierte los items de la sala en langostas que atacan al disparar.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "abyss"
+    ],
+    "otrosIniciales": [
+      "1 langosta"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "cricket-leg"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-apollyon"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "rotten-beggar"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "abyss"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "apollyons-best-friend"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "echo-chamber"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-tower"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-apollyon.png",
+    "retrato": "/img/retratos/tainted-apollyon.png"
+  },
+  {
+    "id": "tainted-forgotten",
+    "nombre": "Tainted Forgotten",
+    "nombreEs": "El Olvidado corrupto",
+    "numero": 32,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Un alma que carga con un esqueleto invencible.",
+    "comoSeObtiene": "Llega a Home con The Forgotten y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-fettered",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones de alma (Tainted Soul)"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "5,25"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "1,36"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "Sin confirmar"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Se controla a Tainted Soul, que vuela pero no ataca.",
+      "The Forgotten no se mueve solo: hay que cogerlo y lanzarlo. Es invencible y golpea con su hueso."
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "polished-bone"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-the-forgotten"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "golden-battery"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "decap-attack"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "hollow-heart"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "isaacs-tomb"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "death"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-forgotten.png",
+    "retrato": "/img/retratos/tainted-forgotten.png"
+  },
+  {
+    "id": "tainted-bethany",
+    "nombre": "Tainted Bethany",
+    "nombreEs": "Bethany corrupto",
+    "numero": 33,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Invoca efectos de items con sangre.",
+    "comoSeObtiene": "Llega a Home con Bethany y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-zealot",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones de alma"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "3,50"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "2,73"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "No puede tener vida roja: los corazones rojos se convierten en cargas de sangre para sus activos.",
+      "Lemegeton invoca fuegos que dan el efecto de un item al azar.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "lemegeton"
+    ],
+    "otrosIniciales": [
+      "6 cargas de sangre"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "expansion-pack"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-bethany"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "confessional"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "lemegeton"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "beths-essence"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "vengeful-spirit"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-hierophant"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-bethany.png",
+    "retrato": "/img/retratos/tainted-bethany.png"
+  },
+  {
+    "id": "tainted-jacob",
+    "nombre": "Tainted Jacob",
+    "nombreEs": "Jacob corrupto",
+    "numero": 34,
+    "anadidoEn": "repentance",
+    "corrupto": true,
+    "resumen": "Huye de su hermano durante toda la partida.",
+    "comoSeObtiene": "Llega a Home con Jacob & Esau y abre el armario oculto del pasillo, antes de la habitación de Mamá, con Red Key, Cracked Key o Soul of Cain.",
+    "logro": "the-deserter",
+    "estadisticas": [
+      {
+        "nombre": "Vida",
+        "valor": "3 corazones rojos"
+      },
+      {
+        "nombre": "Daño",
+        "valor": "2,75"
+      },
+      {
+        "nombre": "Lágrimas por segundo",
+        "valor": "3,00"
+      },
+      {
+        "nombre": "Velocidad",
+        "valor": "1,00"
+      },
+      {
+        "nombre": "Alcance",
+        "valor": "6,50"
+      },
+      {
+        "nombre": "Suerte",
+        "valor": "0"
+      }
+    ],
+    "rasgos": [
+      "Dark Esau lo persigue y hace mucho daño a los enemigos que se cruzan.",
+      "Si Dark Esau lo alcanza, Jacob se vuelve un fantasma que muere de un golpe hasta el siguiente piso.",
+      "Su item activo ocupa el hueco de las cartas y píldoras, así que puede llevar otro activo normal."
+    ],
+    "itemsIniciales": [
+      "anima-sola"
+    ],
+    "desbloqueos": [
+      {
+        "jefes": [
+          "isaac",
+          "blue-baby",
+          "satan",
+          "the-lamb"
+        ],
+        "logro": "rc-remote"
+      },
+      {
+        "jefes": [
+          "hush"
+        ],
+        "condicion": "Boss Rush",
+        "logro": "soul-of-jacob"
+      },
+      {
+        "jefes": [
+          "mega-satan"
+        ],
+        "logro": "golden-trinket"
+      },
+      {
+        "jefes": [
+          "delirium"
+        ],
+        "logro": "anima-sola"
+      },
+      {
+        "jefes": [
+          "mother"
+        ],
+        "logro": "found-soul"
+      },
+      {
+        "jefes": [
+          "the-beast"
+        ],
+        "logro": "esau-jr"
+      },
+      {
+        "jefes": [
+          "ultra-greedier"
+        ],
+        "logro": "the-sun-and-the-moon"
+      }
+    ],
+    "imagen": "/img/personajes/tainted-jacob.png",
+    "retrato": "/img/retratos/tainted-jacob.png"
+  }
+]

@@ -1,0 +1,20 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import Bloque from '../../components/Bloque.astro';
+import Pendiente from '../../components/Pendiente.astro';
+import Recompensa from '../../components/Recompensa.astro';
+import { guia, rutasDe } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('logros');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+---
+
+<Detalle {ficha} {anterior} {siguiente}>
+  <Bloque titulo={t('Descripción')}>{data.descripcion || data.resumen ? <p>{data.descripcion ?? data.resumen}</p> : <Pendiente />}</Bloque>
+  <Bloque titulo={t('Cómo se consigue')}>{data.comoSeConsigue ? <p>{data.comoSeConsigue}</p> : <Pendiente />}</Bloque>
+  <Bloque titulo={t('Qué desbloquea')}><Recompensa logro={{ collection: 'logros', id: ficha.id }} conLogro={false} /></Bloque>
+</Detalle>

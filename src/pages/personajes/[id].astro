@@ -1,0 +1,67 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import Bloque from '../../components/Bloque.astro';
+import Enlaces from '../../components/Enlaces.astro';
+import Recompensa from '../../components/Recompensa.astro';
+import { guia, rutasDe, type Ficha } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('personajes');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t, buscar, buscarTodas } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+const iniciales: Ficha[] = [...(await buscarTodas(data.itemsIniciales)), ...(await buscarTodas(data.trinketsIniciales))];
+const conLogro = await Promise.all(data.inicialesConLogro.map(async (o) => ({
+  ficha: o.tipo === 'texto' ? undefined : ((await buscar<'items' | 'trinkets'>(o.ficha)) as Ficha),
+  texto: o.tipo === 'texto' ? o.texto : undefined,
+  logro: await buscar(o.logro),
+})));
+const desbloqueos = await Promise.all(data.desbloqueos.map(async (d) => ({ ...d, fichasJefes: await buscarTodas(d.jefes) })));
+const logro = data.logro && (await buscar(data.logro));
+const datos = [{ nombre: t('Tipo'), valor: t(data.corrupto ? 'Corrupto' : 'Normal') }];
+---
+
+<Detalle {ficha} {anterior} {siguiente} {datos} retrato={data.retrato} tituloEstadisticas={t('Estadísticas base')} estadisticas={data.estadisticas}>
+  <Bloque titulo={t('Cómo se obtiene')}>
+    <p>{data.comoSeObtiene}</p>
+    {logro && <Enlaces fichas={[logro]} />}
+  </Bloque>
+  {data.rasgos.length > 0 && <Bloque titulo={t('Cualidades')}><ul>{data.rasgos.map((r) => <li>{r}</li>)}</ul></Bloque>}
+  <Bloque titulo={t('Con qué empieza')}>
+    {iniciales.length > 0 && <Enlaces fichas={iniciales} />}
+    {data.otrosIniciales.length > 0 && <ul>{data.otrosIniciales.map((o) => <li>{o}</li>)}</ul>}
+    {iniciales.length + data.otrosIniciales.length === 0 && <p>{t('Empieza sin objetos.')}</p>}
+    {conLogro.length > 0 && (
+      <>
+        <h3>{t('Si has conseguido el logro')}</h3>
+        {conLogro.map((o) => (
+          <div>
+            {o.ficha ? <Enlaces fichas={[o.ficha]} /> : <p>{o.texto}</p>}
+            <Enlaces fichas={[o.logro]} discreto />
+          </div>
+        ))}
+      </>
+    )}
+  </Bloque>
+  <Bloque titulo={t('Qué desbloquea')}>
+    {desbloqueos.length === 0 ? <p>{t('No desbloquea nada.')}</p> : (
+      <table>
+        <thead><tr><th scope="col">{t('Al derrotar a')}</th><th scope="col">{t('Desbloquea')}</th></tr></thead>
+        <tbody>
+          {desbloqueos.map((d) => (
+            <tr>
+              <th scope="row">
+                {d.fichasJefes.length > 0 && <Enlaces fichas={d.fichasJefes} />}
+                {d.condicion && <span>{d.fichasJefes.length > 0 ? t('Y además: {condicion}', { condicion: d.condicion }) : d.condicion}</span>}
+                {d.fichasJefes.length > 1 && <span class="tenue modo">{t('Hay que derrotarlos a todos')}</span>}
+                {d.modo === 'dificil' && <span class="tenue modo">{t('En modo difícil')}</span>}
+              </th>
+              <td><Recompensa logro={d.logro} /></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    )}
+  </Bloque>
+</Detalle>

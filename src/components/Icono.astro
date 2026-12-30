@@ -1,0 +1,12 @@
+---
+import type { Seccion } from '../lib/secciones';
+
+// Siempre va junto al nombre de la sección, por eso es decorativo.
+interface Props { seccion: Seccion | 'progreso' }
+---
+
+<img src={`/img/secciones/${Astro.props.seccion}.png`} alt="" width="48" height="48" decoding="async" />
+
+<style>
+  img { display: block; width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+</style>

@@ -1,0 +1,49 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import Bloque from '../../components/Bloque.astro';
+import Pendiente from '../../components/Pendiente.astro';
+import Enlaces from '../../components/Enlaces.astro';
+import { guia, rutasDe } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('transformaciones');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t, buscarTodas, fichasDe } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+
+// Cada item y trinket indica a qué transformación pertenece; aquí se reúnen.
+const cuenta = (f: { data: { transformaciones: { id: string }[] } }) =>
+  f.data.transformaciones.some((forma) => forma.id === ficha.id);
+const items = (await fichasDe('items')).filter(cuenta);
+const trinkets = (await fichasDe('trinkets')).filter(cuenta);
+const consumibles = await buscarTodas(data.consumibles);
+---
+
+<Detalle {ficha} {anterior} {siguiente}>
+  <Bloque titulo={t('Descripción')}>{data.descripcion ? <p>{data.descripcion}</p> : <Pendiente />}</Bloque>
+  <Bloque titulo={t('Qué te da')}>
+    {!data.descripcion ? <Pendiente /> : <>
+    <h3>{t('Estadísticas')}</h3>
+    {data.estadisticas.length > 0
+      ? <ul>{data.estadisticas.map((e) => <li>{e.nombre}: {e.valor}</li>)}</ul>
+      : <p>{t('No cambia las estadísticas.')}</p>}
+    <h3>{t('Mejoras')}</h3>
+    {data.mejoras.length > 0
+      ? <ul>{data.mejoras.map((m) => <li>{m}</li>)}</ul>
+      : <p>{t('No da mejoras adicionales.')}</p>}
+    </>}
+  </Bloque>
+  <Bloque titulo={t('Cómo se consigue')}>
+    {data.requisito ? <p>{data.requisito}</p> : <Pendiente />}
+    {items.length > 0 && <><h3>{t('Items')}</h3><Enlaces fichas={items} /></>}
+    {trinkets.length > 0 && <><h3>{t('Trinkets')}</h3><Enlaces fichas={trinkets} /></>}
+    {consumibles.length > 0 && <><h3>{t('Consumibles')}</h3><Enlaces fichas={consumibles} /></>}
+    {data.otrasFormas.length > 0 && (
+      <>
+        <h3>{t('Otras formas')}</h3>
+        <ul>{data.otrasFormas.map((o) => <li>{o}</li>)}</ul>
+      </>
+    )}
+  </Bloque>
+</Detalle>

@@ -1,0 +1,104 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import Detalle from '../../layouts/Detalle.astro';
+import Bloque from '../../components/Bloque.astro';
+import Enlaces from '../../components/Enlaces.astro';
+import Estampa from '../../components/Estampa.astro';
+import { TIPOS_CONSUMIBLE } from '../../content.config';
+import { guia, rutasDe, type Ficha } from '../../lib/secciones';
+
+export const getStaticPaths = () => rutasDe('consumibles');
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { t, ruta, buscar } = guia(Astro.url);
+const { ficha, anterior, siguiente } = Astro.props;
+const { data } = ficha;
+const logro = data.logro && (await buscar(data.logro));
+const datos = [
+  ...(data.nombreEs && data.nombreEs !== data.nombre ? [{ nombre: t('En español'), valor: data.nombreEs }] : []),
+  { nombre: t('Tipo'), valor: t(TIPOS_CONSUMIBLE[data.tipo]) },
+];
+const tarot = data.tipo === 'tarot' || data.tipo === 'tarot-invertido';
+
+const GRUPOS = [
+  { clase: 'buena', titulo: 'Píldoras buenas' },
+  { clase: 'mala', titulo: 'Píldoras malas' },
+  { clase: 'neutra', titulo: 'Píldoras neutras' },
+] as const;
+const pildoras = await Promise.all(data.pildoras.map(async (p) => ({ ...p, logro: p.logro && (await buscar(p.logro)) })));
+const variantes = await Promise.all(data.variantes.map(async (v) => ({ ...v, logro: await buscar(v.logro) })));
+const sinergias = await Promise.all(
+  data.sinergias.map(async (s) => ({ texto: s.texto, ficha: (await buscar<typeof s.ficha.collection>(s.ficha)) as Ficha })),
+);
+---
+
+<Detalle {ficha} {anterior} {siguiente} {datos}>
+  <Bloque titulo={t('Qué hace')}>
+    <ul>{data.efectos.map((efecto) => <li>{efecto}</li>)}</ul>
+    {tarot && <p class="tenue" set:html={t('El item <a href="{url}">Tarot Cloth</a> refuerza el efecto de muchas cartas del tarot.', { url: ruta('items', 'tarot-cloth') })} />}
+  </Bloque>
+
+  {pildoras.length === 0 && (
+    <Bloque titulo={t('Cómo se desbloquea')}>
+      {logro
+        ? <><p>{logro.data.comoSeConsigue}</p><Enlaces fichas={[logro]} /></>
+        : <p>{t('Disponible desde el principio.')}</p>}
+    </Bloque>
+  )}
+
+  {pildoras.length > 0 && GRUPOS.map(({ clase, titulo }) => (
+    <Bloque titulo={t(titulo)}>
+      <dl class="fichero">
+        {pildoras.filter((p) => p.clase === clase).map((p) => (
+          <div>
+            <dt>{p.nombre}{p.nombreEs && <span class="tenue"> · {p.nombreEs}</span>}</dt>
+            <dd>{p.efecto}</dd>
+            {p.gigante && <dd class="tenue">{t('Gigante: {efecto}', { efecto: p.gigante })}</dd>}
+            {p.logro && <dd class="tenue">{t('Se desbloquea: {como}', { como: p.logro.data.comoSeConsigue ?? '' })}<Enlaces fichas={[p.logro]} discreto /></dd>}
+          </div>
+        ))}
+      </dl>
+    </Bloque>
+  ))}
+
+  {variantes.length > 0 && (
+    <Bloque titulo={t('Píldoras especiales')}>
+      <dl class="fichero">
+        {variantes.map((v) => (
+          <div>
+            <dt>{v.nombre}</dt>
+            <dd>{v.texto}</dd>
+            <dd class="tenue">{t('Se desbloquea: {como}', { como: v.logro.data.comoSeConsigue ?? '' })}<Enlaces fichas={[v.logro]} discreto /></dd>
+          </div>
+        ))}
+      </dl>
+    </Bloque>
+  )}
+
+  {sinergias.length > 0 && (
+    <Bloque titulo={t('Sinergias')}>
+      <ul class="enlaces sinergias">
+        {sinergias.map(({ ficha: f, texto }) => (
+          <li>
+            <Estampa ficha={f} tamano={40} />
+            <div><a href={ruta(f.collection, f.id)}>{f.data.nombre}</a><p>{texto}</p></div>
+          </li>
+        ))}
+      </ul>
+    </Bloque>
+  )}
+</Detalle>
+
+<style>
+  .fichero { width: 100%; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.5rem; }
+  .fichero div { padding: 0.75rem 1rem; background: var(--losa) var(--brillo); border: 2px solid var(--junta); }
+  dt { font-weight: 700; overflow-wrap: anywhere; }
+  dt span { font-weight: 400; }
+  dd { margin: 0.25rem 0 0; }
+  .sinergias { width: 100%; display: grid; }
+  /* Se puede pulsar toda la fila, no solo el nombre. */
+  .sinergias a { color: var(--hueso); font-weight: 700; text-decoration: none; }
+  .sinergias a::after { content: ''; position: absolute; inset: 0; }
+  .sinergias li:hover { background: var(--losa); }
+  .sinergias li:hover a { color: var(--acento); }
+  .sinergias li { position: relative; padding-top: 0.75rem; display: flex; gap: 0.9rem; align-items: flex-start; padding-bottom: 0.75rem; border-bottom: 1px solid var(--junta); }
+</style>
