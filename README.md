@@ -1,5 +1,7 @@
 # El Sótano
 
+> **This is a fan-made app, created only to share with other fans.** It's free, unofficial and not affiliated with the authors or publisher of The Binding of Isaac.
+
 Guía de **The Binding of Isaac: Rebirth** y sus expansiones, en español y en inglés. Es un programa para Windows que funciona sin internet.
 
 *[English below](#english)*
